@@ -296,3 +296,9 @@ main,.foot{position:relative;z-index:2}
 .ad-banner .ad-top{grid-column:1/-1}.ad-banner strong,.ad-banner .ad-body{grid-column:1}.ad-banner .ad-cta{grid-column:2;grid-row:2/4;align-self:center;margin:0}
 .grid>.ad-feed{min-height:0}
 @media (max-width:820px){.ad-banner .ad-copy{grid-template-columns:1fr}.ad-banner .ad-cta{grid-column:1;grid-row:auto;justify-self:start;margin-top:6px}}
+
+/* sponsored articles */
+.sp-banner{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;padding:16px 20px;border-radius:18px;border:1px solid color-mix(in srgb,var(--pop) 35%,var(--line));background:color-mix(in srgb,var(--pop) 8%,var(--card))}
+.sp-banner .ad-logo{height:22px}.sp-banner .muted{font-size:14px;flex-basis:100%}
+.sp-cta{display:grid;gap:10px;padding:30px;border-radius:24px;text-decoration:none;color:var(--ink);border:1px solid color-mix(in srgb,var(--pop) 40%,var(--line));background:linear-gradient(120deg,color-mix(in srgb,var(--pop) 12%,var(--card)),var(--card))}
+.sp-cta strong{font-size:clamp(22px,2.6vw,30px);letter-spacing:-.03em;line-height:1.15}.sp-cta .ad-cta{justify-self:start}

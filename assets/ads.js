@@ -11,7 +11,8 @@
   const label = `<span class="ad-label">Sponsored</span>`;
   const logo = A.logo ? `<img class="ad-logo on-dark" src="${R}${A.logo}" alt="${esc(A.advertiser)}"><img class="ad-logo on-light" src="${R}${A.logo.replace('.svg', '-dark.svg')}" alt="${esc(A.advertiser)}">` : `<strong>${esc(A.advertiser)}</strong>`;
 
-  const unit = (kind, c = next()) => `<a class="ad-unit ad-${kind}" href="${esc(A.url)}" target="_blank" rel="sponsored noopener">
+  const href = (c) => (c.article ? `${R}sponsored/${c.article}.html` : A.url);
+  const unit = (kind, c = next()) => `<a class="ad-unit ad-${kind}" href="${esc(href(c))}"${c.article ? '' : ' target="_blank"'} rel="sponsored noopener">
 <span class="ad-copy"><span class="ad-top">${logo}${label}</span><strong>${esc(c.headline)}</strong><span class="ad-body">${esc(c.body)}</span><span class="ad-cta">${esc(c.cta)} <span aria-hidden="true">→</span></span></span></a>`;
 
   document.querySelectorAll('[data-ad]').forEach((slot) => { slot.innerHTML = unit(slot.dataset.ad); });
