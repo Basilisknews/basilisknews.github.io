@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://basilisknews.github.io/sitemap.xml
+Sitemap: https://basilisknews.github.io/news-sitemap.xml
