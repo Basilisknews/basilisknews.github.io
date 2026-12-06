@@ -1,0 +1,344 @@
+{
+ "updated": "2026-12-06T17:16:12.473Z",
+ "platforms": {
+  "bluesky": {
+   "posts": 5,
+   "scored": 0,
+   "avg": null,
+   "dims": {
+    "hook": [
+     {
+      "arm": "hook",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "curiosity",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "number",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "stakes",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "headline",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "question",
+      "n": 0,
+      "avg": null
+     }
+    ],
+    "tags": [
+     {
+      "arm": "0",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "1",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "2",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "3",
+      "n": 0,
+      "avg": null
+     }
+    ],
+    "cta": [
+     {
+      "arm": "none",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "arrow",
+      "n": 0,
+      "avg": null
+     }
+    ],
+    "slot": [
+     {
+      "arm": "morning",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "noon",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "evening",
+      "n": 0,
+      "avg": null
+     }
+    ]
+   },
+   "best": []
+  },
+  "mastodon": {
+   "posts": 5,
+   "scored": 0,
+   "avg": null,
+   "dims": {
+    "lead": [
+     {
+      "arm": "headline",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "hook",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "number",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "stakes",
+      "n": 0,
+      "avg": null
+     }
+    ],
+    "body": [
+     {
+      "arm": "short",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "full",
+      "n": 0,
+      "avg": null
+     }
+    ],
+    "tags": [
+     {
+      "arm": "3",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "5",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "7",
+      "n": 0,
+      "avg": null
+     }
+    ],
+    "slot": [
+     {
+      "arm": "morning",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "noon",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "evening",
+      "n": 0,
+      "avg": null
+     }
+    ]
+   },
+   "best": []
+  },
+  "facebook": {
+   "posts": 5,
+   "scored": 0,
+   "avg": null,
+   "dims": {
+    "hook": [
+     {
+      "arm": "hook",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "curiosity",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "number",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "stakes",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "question",
+      "n": 0,
+      "avg": null
+     }
+    ],
+    "ending": [
+     {
+      "arm": "question",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "cta",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "none",
+      "n": 0,
+      "avg": null
+     }
+    ],
+    "tags": [
+     {
+      "arm": "0",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "2",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "3",
+      "n": 0,
+      "avg": null
+     }
+    ],
+    "slot": [
+     {
+      "arm": "morning",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "noon",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "evening",
+      "n": 0,
+      "avg": null
+     }
+    ]
+   },
+   "best": []
+  },
+  "instagram": {
+   "posts": 5,
+   "scored": 0,
+   "avg": null,
+   "dims": {
+    "first": [
+     {
+      "arm": "headline",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "hook",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "curiosity",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "number",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "stakes",
+      "n": 0,
+      "avg": null
+     }
+    ],
+    "ending": [
+     {
+      "arm": "question",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "save",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "bio",
+      "n": 0,
+      "avg": null
+     }
+    ],
+    "tags": [
+     {
+      "arm": "3",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "5",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "8",
+      "n": 0,
+      "avg": null
+     }
+    ],
+    "slot": [
+     {
+      "arm": "morning",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "noon",
+      "n": 0,
+      "avg": null
+     },
+     {
+      "arm": "evening",
+      "n": 0,
+      "avg": null
+     }
+    ]
+   },
+   "best": []
+  }
+ }
+}

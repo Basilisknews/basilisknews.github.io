@@ -31,6 +31,8 @@
     if (ad) { const m = ad.getAttribute('href').match(/sponsored\/([\w-]+)\.html/); hit(`c-ad-${m ? m[1] : 'other'}`); return; }
     const cta = t.closest('.sp-cta');
     if (cta) { hit(`c-cta-${page.replace('sponsored-', '')}`); return; }
+    const fol = t.closest('[data-follow]');
+    if (fol) { hit(`c-follow-${fol.dataset.follow}`); hit('c-follow'); return; }
     if (t.closest('[data-briefing]')) { hit('c-briefing'); return; }
     if (t.closest('[data-share]')) { hit('c-share'); return; }
     if (t.closest('[data-react]')) { hit('c-react'); return; }

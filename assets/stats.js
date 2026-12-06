@@ -40,7 +40,7 @@
   $('#t-ctr').textContent = total ? `${((adClicks / total) * 100).toFixed(1)}%` : '0%';
 
   // 3. engagement
-  for (const [k, sel] of [['c-briefing', '#e-brief'], ['c-story-open', '#e-open'], ['c-source', '#e-source'], ['c-share', '#e-share'], ['c-react', '#e-react']]) set(sel, await get(k));
+  for (const [k, sel] of [['c-briefing', '#e-brief'], ['c-story-open', '#e-open'], ['c-source', '#e-source'], ['c-share', '#e-share'], ['c-react', '#e-react'], ['c-follow', '#e-follow']]) set(sel, await get(k));
 
   // post lab: which versions of posts work best on each platform (assets/lab.json, written by social.js)
   try {

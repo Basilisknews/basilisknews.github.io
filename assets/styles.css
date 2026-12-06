@@ -325,3 +325,6 @@ h1.eyebrow{font-size:12px;font-weight:500;letter-spacing:.12em;line-height:1}
 
 /* Canada Builds tracker */
 .build-count{display:flex;align-items:baseline;gap:14px;margin:26px 0 8px;padding:18px 22px;border:1px solid var(--line);border-radius:18px;background:var(--card)}.build-count strong{font-size:56px;line-height:1;color:var(--c3);letter-spacing:-.03em}.build-count span{color:var(--muted)}
+
+/* Follow row (growth push) */
+.follow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:22px 0;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:var(--card)}.follow span{font-weight:600;margin-right:4px}.follow a{padding:8px 14px;border-radius:99px;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;font-size:15px;min-height:40px;display:inline-flex;align-items:center}.follow a:hover{filter:brightness(1.08)}.foot .follow{background:transparent;margin:18px 0 0}
