@@ -42,6 +42,18 @@
   // 3. engagement
   for (const [k, sel] of [['c-briefing', '#e-brief'], ['c-story-open', '#e-open'], ['c-source', '#e-source'], ['c-share', '#e-share'], ['c-react', '#e-react']]) set(sel, await get(k));
 
+  // post lab: which versions of posts work best on each platform (assets/lab.json, written by social.js)
+  try {
+    const L = await (await fetch('assets/lab.json', { cache: 'no-store' })).json();
+    const NAMES = { bluesky: 'Bluesky', mastodon: 'Mastodon', facebook: 'Facebook', instagram: 'Instagram' };
+    const DIM = { hook: 'Opening line', lead: 'Opening line', first: 'Opening line', tags: 'Hashtags', cta: 'Call to action', body: 'Summary length', ending: 'Ending' };
+    $('#lab').innerHTML = Object.entries(L.platforms).map(([net, P]) => `<h3>${NAMES[net] || net} <span class="muted small">${P.posts} posts, ${P.scored} scored${P.avg != null ? `, average score ${P.avg}` : ''}</span></h3>
+      <div class="stable"><table><thead><tr><th>Test</th><th>Option</th><th>Posts</th><th>Avg score</th></tr></thead><tbody>${Object.entries(P.dims).map(([dim, arms]) => {
+        const top = Math.max(...arms.map((a) => a.avg ?? -1));
+        return arms.map((a, i) => `<tr><td class="muted">${i ? '' : esc(DIM[dim] || dim)}</td><td>${esc(a.arm)}${a.avg != null && a.avg === top && a.n >= 3 ? ' <strong>winning</strong>' : ''}</td><td>${a.n}</td><td>${a.avg ?? '-'}</td></tr>`).join('');
+      }).join('')}</tbody></table></div>`).join('') + `<p class="muted small">Updated ${new Date(L.updated).toLocaleString('en-CA')}</p>`;
+  } catch {}
+
   // 4. every page, filled in as the counts arrive, then sorted
   const list = [];
   const tbody = $('#pages');
