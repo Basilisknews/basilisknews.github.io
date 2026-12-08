@@ -1,5 +1,7 @@
 // Reads Basilisk's anonymous counters and draws the stats page.
 // The counter service allows about 30 reads per 10 seconds, so reads are paced.
+// Whoever opens this page is the owner: never count this device's visits to the site.
+try { localStorage.setItem('bsk-notrack', '1'); } catch {}
 (async () => {
   const NS = 'basilisknews', API = 'https://abacus.jasoncameron.dev';
   const S = JSON.parse(document.getElementById('stats-data').textContent);
