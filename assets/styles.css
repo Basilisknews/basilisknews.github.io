@@ -339,3 +339,11 @@ h1.eyebrow{font-size:12px;font-weight:500;letter-spacing:.12em;line-height:1}
 @media (prefers-reduced-motion:reduce){.ad-lines path{animation:none;stroke-dashoffset:0}}
 .ad-copy{position:relative;z-index:1}
 .supporter{margin:10px 0 0;padding:12px 16px;border-left:3px solid var(--pop);background:var(--card);border-radius:0 12px 12px 0;font-size:15px}.supporter .ad-label{margin-right:8px}.supporter a{color:var(--accent);margin-left:6px}
+/* stats: readers section */
+.sbars.hours{grid-template-columns:repeat(24,1fr);gap:3px;height:160px}
+.sbars.hours .slab{font-size:10px;white-space:nowrap}
+.hbars{display:grid;gap:6px;margin:8px 0 18px}
+.hbar{display:grid;grid-template-columns:110px 1fr 48px;align-items:center;gap:10px;font-size:14px}
+.hbar i{display:block;height:12px;min-width:2px;border-radius:6px;background:var(--accent)}
+.hbar b{font-weight:600;text-align:right}
+#insights h3{margin-top:28px}

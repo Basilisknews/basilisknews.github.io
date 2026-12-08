@@ -152,6 +152,27 @@
 
   $('.ticker-track').innerHTML = [...posts.slice(0, 10), ...posts.slice(0, 10)].map((p) => `<a href="#story/${p.id}"><b>${esc(p.category)}</b>${esc(p.title)}</a>`).join('');
 
+  // Feed ranking. Most visits get the ranked feed; 1 visit in 5 gets plain newest first, so we can
+  // check the ranking really earns more clicks (compared on the stats page).
+  let arm; try { arm = sessionStorage.getItem('bsk-feed'); } catch {}
+  if (!arm) { arm = Math.random() < 0.2 ? 'latest' : 'ranked'; try { sessionStorage.setItem('bsk-feed', arm); } catch {} }
+  document.documentElement.dataset.feed = arm;
+  const interests = () => {
+    // this reader's topic interests, kept only in this browser (track.js and engage.js write them)
+    const t = store.get('bsk-taste', {}), a = store.get('ws-eng', {}).aff || {};
+    const m = {}; for (const c of CATS) m[c] = Math.max(0, (t[c] || 0) + (a[c] || 0) * 0.5);
+    const total = Object.values(m).reduce((x, y) => x + y, 0), top = Math.max(...Object.values(m));
+    return total >= 3 && top > 0 ? Object.fromEntries(CATS.map((c) => [c, m[c] / top])) : null;
+  };
+  const rank = (list) => {
+    if (arm === 'latest') return list;
+    const me = interests(), now = Date.now();
+    const score = (p) => {
+      const fresh = Math.pow(0.5, (now - new Date(p.date)) / 36e5 / 36); // half the weight every 36 hours
+      return fresh * (p.boost || 1) * (me ? 1 + 0.6 * (me[p.category] || 0) : 1) * (p.win ? 1.1 : 1);
+    };
+    return [...list].sort((a, b) => score(b) - score(a));
+  };
   let active = 'All', shown = 9, day = null;
   const saved = new Set(store.get('ws-saved', []));
   const counts = Object.fromEntries(CATS.map((c) => [c, posts.filter((p) => p.category === c).length]));
@@ -160,7 +181,7 @@
     $('.filters').innerHTML = tabs.map((c) => `<button class="chip" role="tab" data-cat="${c}" aria-selected="${c === active}" style="--cat:${catColor(c)}">${CATS.includes(c) ? '<i></i>' : ''}${c}<small>${c === 'All' ? posts.length : c === 'Saved' ? saved.size : counts[c]}</small></button>`).join('');
   };
 
-  const card = (p) => `<button class="card reveal" data-id="${p.id}" style="--cat:${catColor(p.category)}">
+  const card = (p, i) => `<button class="card reveal" data-id="${p.id}" data-pos="${i + 1}" data-cat="${esc(p.category)}" style="--cat:${catColor(p.category)}">
 <span class="tag">${esc(p.category)}</span><h3>${esc(p.title)}</h3><p>${esc(p.summary)}</p>
 <span class="meta"><span>${esc(p.source)} · ${fmt(p.date)}</span><span class="save" role="button" data-save="${p.id}" aria-pressed="${saved.has(p.id)}" aria-label="Save">${saved.has(p.id) ? '★' : '☆'}</span></span></button>`;
 
@@ -169,11 +190,11 @@
   const drawGrid = () => {
     const list = visible();
     const lead = active === 'All' && !day ? (list.find((p) => p.featured) || list[0]) : null;
-    const rest = list.filter((p) => p !== lead);
-    $('.lead-wrap').innerHTML = lead ? `<button class="lead reveal" data-id="${lead.id}" style="--cat:${catColor(lead.category)}"><div class="lead-art"><canvas></canvas></div>
+    const rest = active === 'All' && !day ? rank(list.filter((p) => p !== lead)) : list.filter((p) => p !== lead);
+    $('.lead-wrap').innerHTML = lead ? `<button class="lead reveal" data-id="${lead.id}" data-pos="0" data-cat="${esc(lead.category)}" style="--cat:${catColor(lead.category)}"><div class="lead-art"><canvas></canvas></div>
 <div class="lead-body"><p class="eyebrow"><span class="tag">${esc(lead.category)}</span>Lead story</p><h3>${esc(lead.title)}</h3><p class="muted" style="margin:0">${esc(lead.summary)}</p><span class="eyebrow">${esc(lead.source)} · ${fmt(lead.date)}</span></div></button>` : '';
     if (lead) contours($('.lead-art canvas'), { cell: 12, levels: 7, seed: 3 });
-    $('.grid').innerHTML = rest.slice(0, shown).map(card).join('') || `<div class="empty">${active === 'Saved' ? 'Star a story to keep it here.' : 'No stories here yet.'}</div>`;
+    $('.grid').innerHTML = rest.slice(0, shown).map((p, i) => card(p, i)).join('') || `<div class="empty">${active === 'Saved' ? 'Star a story to keep it here.' : 'No stories here yet.'}</div>`;
     $('.more').hidden = rest.length <= shown;
     observe(); dispatchEvent(new CustomEvent('ws:render'));
   };

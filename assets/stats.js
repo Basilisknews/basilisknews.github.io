@@ -44,11 +44,39 @@ try { localStorage.setItem('bsk-notrack', '1'); } catch {}
   // 3. engagement
   for (const [k, sel] of [['c-briefing', '#e-brief'], ['c-story-open', '#e-open'], ['c-source', '#e-source'], ['c-share', '#e-share'], ['c-react', '#e-react'], ['c-follow', '#e-follow']]) set(sel, await get(k));
 
+  // readers: assets/insights.json, written at each build by lib/insights.js
+  try {
+    const I = await (await fetch('assets/insights.json', { cache: 'no-store' })).json();
+    const pct = (a, b) => (b ? `${Math.round((a / b) * 100)}%` : '-');
+    const sum = (o) => Object.values(o || {}).reduce((a, b) => a + (typeof b === 'number' ? b : 0), 0);
+    const hr = (h) => new Date(2000, 0, 1, h).toLocaleTimeString('en-CA', { hour: 'numeric' });
+    const bars = (pairs, label) => { const m = Math.max(1, ...pairs.map((x) => x[1])); return `<div class="hbars">${pairs.map(([k, v]) => `<div class="hbar"><span>${esc(k)}</span><i style="width:${(v / m) * 100}%"></i><b>${fmt(v)}</b></div>`).join('')}</div>`; };
+    const tileH = (v, l) => `<div class="stile"><span class="eyebrow">${l}</span><strong>${v}</strong></div>`;
+    const reads = sum(Object.fromEntries(Object.entries(I.topics || {}).map(([k, o]) => [k, o.reads])));
+    const DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+    const src = Object.entries(I.sources || {}).filter(([, v]) => v).sort((a, b) => b[1] - a[1]);
+    const ft = I.feedTest || {}, r = ft.ranked || {}, l = ft.latest || {};
+    const verdict = r.seen >= 200 && l.seen >= 50 ? (r.rate > l.rate ? `The ranked feed is ahead: ${r.rate}% of cards clicked vs ${l.rate}% for newest first.` : `Newest first is ahead (${l.rate}% vs ${r.rate}%). The ranking needs work.`) : 'Not enough cards seen yet to call it.';
+    $('#insights').innerHTML = `<div class="stiles">${tileH(fmt(I.sessions), 'Visits')}${tileH(pct(I.multiPage, I.sessions), 'Read more than 1 page')}${tileH(pct(I.returning, I.returning + I.newVisitors), 'Returning readers')}${tileH(pct(I.device?.mobile, I.device?.mobile + I.device?.desktop), 'On phones')}${tileH(fmt(I.nextStory), 'Went on to another story')}</div>
+<h3>Where visits come from</h3>${src.length ? bars(src.map(([k, v]) => [k[0].toUpperCase() + k.slice(1), v])) : '<p class="muted small">No visits counted yet.</p>'}
+<h3>When readers visit <span class="muted small">their local time</span></h3>
+<div class="sbars hours">${(I.hours || []).map((v, h) => { const m = Math.max(1, ...I.hours); return `<div class="sbar" title="${hr(h)}: ${v} visits"><span class="sval">${v || ''}</span><i style="height:${(v / m) * 100}%"></i><span class="slab">${h % 3 ? '' : hr(h)}</span></div>`; }).join('')}</div>
+<p class="small">${I.bestHours?.length ? `Busiest hours: <strong>${I.bestHours.map(hr).join(', ')}</strong>. The post lab tests posting times on each platform too.` : ''} ${(I.weekdays || []).some(Boolean) ? `Busiest day: <strong>${DAYS[I.weekdays.indexOf(Math.max(...I.weekdays))]}</strong>.` : ''}</p>
+<h3>How stories are read</h3>
+<div class="stiles">${[25, 50, 75, 100].map((d) => tileH(pct(I.depth?.[d], reads), d === 100 ? 'Reached the end' : `Read ${d}%`)).join('')}</div>
+${bars(Object.entries(I.dwell || {}).map(([k, v]) => [`${k} sec`, v]))}
+<h3>Topics</h3><div class="stable"><table><thead><tr><th>Topic</th><th>Seen in feed</th><th>Click rate</th><th>Story reads</th><th>Read 30 sec+</th></tr></thead><tbody>${Object.entries(I.topics || {}).sort((a, b) => (b[1].rate ?? -1) - (a[1].rate ?? -1)).map(([t, o]) => `<tr><td>${esc(t)}</td><td>${fmt(o.seen)}</td><td>${o.rate != null ? o.rate + '%' : '-'}</td><td>${fmt(o.reads)}</td><td>${o.engagedShare != null ? o.engagedShare + '%' : '-'}</td></tr>`).join('')}</tbody></table></div>
+<h3>The home feed</h3><div class="stable"><table><thead><tr><th>Position</th><th>Seen</th><th>Clicked</th><th>Click rate</th></tr></thead><tbody>${Object.entries(I.positions || {}).map(([p, o]) => `<tr><td>${p === '1' ? '1 (lead story)' : esc(p)}</td><td>${fmt(o.seen)}</td><td>${fmt(o.clicked)}</td><td>${o.rate != null ? o.rate + '%' : '-'}</td></tr>`).join('')}</tbody></table></div>
+<p class="small"><strong>Feed test:</strong> ranked for each reader (${fmt(r.seen)} cards seen, ${r.rate ?? '-'}% clicked) vs newest first (${fmt(l.seen)} seen, ${l.rate ?? '-'}% clicked). ${verdict}</p>
+${I.topStories?.length ? `<h3>Most clicked in the feed</h3><div class="stable"><table><thead><tr><th>Story</th><th>Seen</th><th>Click rate</th></tr></thead><tbody>${I.topStories.map((x) => `<tr><td>${esc(x.title)}</td><td>${fmt(x.seen)}</td><td>${x.rate}%</td></tr>`).join('')}</tbody></table></div>` : ''}
+<p class="muted small">Numbers from ${new Date(I.updated).toLocaleString('en-CA')}.</p>`;
+  } catch {}
+
   // post lab: which versions of posts work best on each platform (assets/lab.json, written by social.js)
   try {
     const L = await (await fetch('assets/lab.json', { cache: 'no-store' })).json();
     const NAMES = { bluesky: 'Bluesky', mastodon: 'Mastodon', facebook: 'Facebook', instagram: 'Instagram' };
-    const DIM = { hook: 'Opening line', lead: 'Opening line', first: 'Opening line', tags: 'Hashtags', cta: 'Call to action', body: 'Summary length', ending: 'Ending' };
+    const DIM = { look: 'Card look', slot: 'Posting time', hook: 'Opening line', lead: 'Opening line', first: 'Opening line', tags: 'Hashtags', cta: 'Call to action', body: 'Summary length', ending: 'Ending' };
     $('#lab').innerHTML = Object.entries(L.platforms).map(([net, P]) => `<h3>${NAMES[net] || net} <span class="muted small">${P.posts} posts, ${P.scored} scored${P.avg != null ? `, average score ${P.avg}` : ''}</span></h3>
       <div class="stable"><table><thead><tr><th>Test</th><th>Option</th><th>Posts</th><th>Avg score</th></tr></thead><tbody>${Object.entries(P.dims).map(([dim, arms]) => {
         const top = Math.max(...arms.map((a) => a.avg ?? -1));

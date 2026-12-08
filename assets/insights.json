@@ -1,0 +1,179 @@
+{
+ "updated": "2026-12-08T14:12:54.500Z",
+ "sessions": 0,
+ "multiPage": 0,
+ "newVisitors": 0,
+ "returning": 0,
+ "device": {
+  "mobile": 0,
+  "desktop": 0
+ },
+ "sources": {
+  "facebook": 0,
+  "instagram": 0,
+  "bluesky": 0,
+  "mastodon": 0,
+  "google": 0,
+  "bing": 0,
+  "duckduckgo": 0,
+  "x": 0,
+  "reddit": 0,
+  "linkedin": 0,
+  "direct": 0,
+  "other": 0
+ },
+ "hours": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "weekdays": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "depth": {
+  "25": 0,
+  "50": 0,
+  "75": 0,
+  "100": 0
+ },
+ "dwell": {
+  "0-10": 0,
+  "10-30": 0,
+  "30-60": 0,
+  "60-120": 0,
+  "120+": 0
+ },
+ "nextStory": 0,
+ "topics": {
+  "Energy": {
+   "seen": 0,
+   "clicked": 0,
+   "reads": 0,
+   "engaged": 0,
+   "rate": null,
+   "engagedShare": null
+  },
+  "Transport": {
+   "seen": 0,
+   "clicked": 0,
+   "reads": 0,
+   "engaged": 0,
+   "rate": null,
+   "engagedShare": null
+  },
+  "Cities": {
+   "seen": 0,
+   "clicked": 0,
+   "reads": 0,
+   "engaged": 0,
+   "rate": null,
+   "engagedShare": null
+  },
+  "Nature": {
+   "seen": 0,
+   "clicked": 0,
+   "reads": 0,
+   "engaged": 0,
+   "rate": null,
+   "engagedShare": null
+  },
+  "Policy": {
+   "seen": 0,
+   "clicked": 0,
+   "reads": 0,
+   "engaged": 0,
+   "rate": null,
+   "engagedShare": null
+  },
+  "Business": {
+   "seen": 0,
+   "clicked": 0,
+   "reads": 0,
+   "engaged": 0,
+   "rate": null,
+   "engagedShare": null
+  },
+  "Science": {
+   "seen": 0,
+   "clicked": 0,
+   "reads": 0,
+   "engaged": 0,
+   "rate": null,
+   "engagedShare": null
+  }
+ },
+ "positions": {
+  "1": {
+   "seen": 0,
+   "clicked": 0,
+   "rate": null
+  },
+  "2": {
+   "seen": 0,
+   "clicked": 0,
+   "rate": null
+  },
+  "3": {
+   "seen": 0,
+   "clicked": 0,
+   "rate": null
+  },
+  "4-6": {
+   "seen": 0,
+   "clicked": 0,
+   "rate": null
+  },
+  "7-9": {
+   "seen": 0,
+   "clicked": 0,
+   "rate": null
+  },
+  "10+": {
+   "seen": 0,
+   "clicked": 0,
+   "rate": null
+  }
+ },
+ "feedTest": {
+  "ranked": {
+   "seen": 0,
+   "clicked": 0,
+   "rate": null
+  },
+  "latest": {
+   "seen": 0,
+   "clicked": 0,
+   "rate": null
+  }
+ },
+ "bestHours": [],
+ "topStories": [],
+ "bottomStories": []
+}
