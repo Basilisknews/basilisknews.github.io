@@ -349,3 +349,16 @@ h1.eyebrow{font-size:12px;font-weight:500;letter-spacing:.12em;line-height:1}
 #insights h3{margin-top:28px}
 .tag.teardown{--cat:#ff8a3d}
 .kit{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 10px;align-items:end;margin:8px 0 14px}.kit .eyebrow{grid-column:1/-1}.kit textarea{width:100%;font:inherit;font-size:14px;padding:10px;border-radius:10px;border:1px solid var(--line,#ffffff22);background:transparent;color:inherit;resize:vertical}
+
+/* ===== colour pass (2026-12-08): one warm colour marks what matters, blue stays the brand ===== */
+.num{color:var(--pop)}
+.pill.solid{background:var(--pop);border-color:var(--pop);color:#1a0b08}
+.pill.solid:hover{box-shadow:0 8px 30px color-mix(in srgb,var(--pop) 35%,transparent)}
+[data-theme="ice"] .pill.solid{color:#fff}
+.progress{background:var(--pop)}
+.build-count strong{color:var(--pop)}
+/* easier long reads: narrower column, slightly larger text, more room between paragraphs */
+.article .lede,.article .take,.prose{max-width:680px}
+.prose{font-size:20px;line-height:1.72}.prose p{margin:0 0 24px}
+.take p{font-size:19px;line-height:1.6}
+@media (max-width:600px){.prose{font-size:18.5px}}

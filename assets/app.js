@@ -5,6 +5,8 @@
   const ROOT = window.WS_ROOT || '';
   const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
   const esc = (s = '') => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  // figures in headlines (1,046 km, $2.1 billion, 40%) get the warm highlight colour; plain years like 2026 do not
+  const hotNum = (s = '') => String(s).split(/((?<![\w$.])(?:US)?\$?\d[\d,]*(?:\.\d+)?(?:\s?(?:%|per cent|km|kilometres|MW|GW|GWh|MWh|kW|kWh|TWh|billion|million|tonnes|bn|years?))?)(?![\w])/).map((part, i, arr) => (i % 2 && !/^(19|20)\d\d$/.test(part) && !/(Bill|Phase|Route|Highway|Section|No\.|Unit|Line)\s$/.test(arr[i - 1]) ? `<span class="num">${esc(part)}</span>` : esc(part))).join('');
   const fmt = (d) => new Date(d).toLocaleDateString('en-CA', { month: 'short', day: 'numeric' });
   const cssVar = (n) => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
   const CATS = ['Energy', 'Transport', 'Cities', 'Nature', 'Policy', 'Business', 'Science'];
@@ -182,7 +184,7 @@
   };
 
   const card = (p, i) => `<button class="card reveal" data-id="${p.id}" data-pos="${i + 1}" data-cat="${esc(p.category)}" style="--cat:${catColor(p.category)}">
-<span class="tag">${esc(p.category)}</span><h3>${esc(p.title)}</h3><p>${esc(p.summary)}</p>
+<span class="tag">${esc(p.category)}</span><h3>${hotNum(p.title)}</h3><p>${esc(p.summary)}</p>
 <span class="meta"><span>${esc(p.source)} · ${fmt(p.date)}</span><span class="save" role="button" data-save="${p.id}" aria-pressed="${saved.has(p.id)}" aria-label="Save">${saved.has(p.id) ? '★' : '☆'}</span></span></button>`;
 
   const visible = () => posts.filter((p) => (active === 'All' || (active === 'Saved' ? saved.has(p.id) : p.category === active)) && (!day || new Date(p.date).toDateString() === day));
@@ -192,7 +194,7 @@
     const lead = active === 'All' && !day ? (list.find((p) => p.featured) || list[0]) : null;
     const rest = active === 'All' && !day ? rank(list.filter((p) => p !== lead)) : list.filter((p) => p !== lead);
     $('.lead-wrap').innerHTML = lead ? `<button class="lead reveal" data-id="${lead.id}" data-pos="0" data-cat="${esc(lead.category)}" style="--cat:${catColor(lead.category)}"><div class="lead-art"><canvas></canvas></div>
-<div class="lead-body"><p class="eyebrow"><span class="tag">${esc(lead.category)}</span>Lead story</p><h3>${esc(lead.title)}</h3><p class="muted" style="margin:0">${esc(lead.summary)}</p><span class="eyebrow">${esc(lead.source)} · ${fmt(lead.date)}</span></div></button>` : '';
+<div class="lead-body"><p class="eyebrow"><span class="tag">${esc(lead.category)}</span>Lead story</p><h3>${hotNum(lead.title)}</h3><p class="muted" style="margin:0">${esc(lead.summary)}</p><span class="eyebrow">${esc(lead.source)} · ${fmt(lead.date)}</span></div></button>` : '';
     if (lead) contours($('.lead-art canvas'), { cell: 12, levels: 7, seed: 3 });
     $('.grid').innerHTML = rest.slice(0, shown).map((p, i) => card(p, i)).join('') || `<div class="empty">${active === 'Saved' ? 'Star a story to keep it here.' : 'No stories here yet.'}</div>`;
     $('.more').hidden = rest.length <= shown;
@@ -231,7 +233,7 @@ ${CATS.map((c) => { const n = per[i].filter((p) => p.category === c).length; ret
     const p = posts[i], prev = posts[i - 1], next = posts[i + 1];
     rp.style.setProperty('--cat', catColor(p.category));
     rp.innerHTML = `<button class="x" data-close aria-label="Close">✕</button>
-<p class="eyebrow"><span class="tag">${esc(p.category)}</span>${fmt(p.date)} · ${esc(p.source)}</p><h2>${esc(p.title)}</h2><p class="lede">${esc(p.summary)}</p>
+<p class="eyebrow"><span class="tag">${esc(p.category)}</span>${fmt(p.date)} · ${esc(p.source)}</p><h2>${hotNum(p.title)}</h2><p class="lede">${esc(p.summary)}</p>
 ${p.take ? `<div class="take"><span class="eyebrow">Our take</span><p>${esc(p.take)}</p></div>` : ''}
 <div class="article-actions"><a class="pill solid" href="${esc(p.link)}" target="_blank" rel="noopener">Full story at ${esc(p.source)} ↗</a><button class="pill" data-share data-url="news/${p.slug}.html">Share</button><button class="pill" data-save="${p.id}" aria-pressed="${saved.has(p.id)}">${saved.has(p.id) ? '★ Saved' : '☆ Save'}</button></div>
 <div class="nextprev">${prev ? `<a class="pill" href="#story/${prev.id}">← Newer</a>` : '<span></span>'}${next ? `<a class="pill" href="#story/${next.id}">Older →</a>` : ''}</div>`;

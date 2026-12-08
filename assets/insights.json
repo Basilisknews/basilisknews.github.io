@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:14:13.911Z",
+ "updated": "2026-12-08T22:50:07.868Z",
  "sessions": 7,
  "multiPage": 0,
  "newVisitors": 6,
@@ -19,6 +19,10 @@
   "x": 0,
   "reddit": 0,
   "linkedin": 0,
+  "groups": 0,
+  "shares": 0,
+  "ads": 0,
+  "email": 0,
   "direct": 0,
   "other": 0
  },
