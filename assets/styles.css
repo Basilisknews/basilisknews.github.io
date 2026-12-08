@@ -350,13 +350,14 @@ h1.eyebrow{font-size:12px;font-weight:500;letter-spacing:.12em;line-height:1}
 .tag.teardown{--cat:#ff8a3d}
 .kit{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 10px;align-items:end;margin:8px 0 14px}.kit .eyebrow{grid-column:1/-1}.kit textarea{width:100%;font:inherit;font-size:14px;padding:10px;border-radius:10px;border:1px solid var(--line,#ffffff22);background:transparent;color:inherit;resize:vertical}
 
-/* ===== colour pass (2026-12-08): one warm colour marks what matters, blue stays the brand ===== */
-.num{color:var(--pop)}
-.pill.solid{background:var(--pop);border-color:var(--pop);color:#1a0b08}
-.pill.solid:hover{box-shadow:0 8px 30px color-mix(in srgb,var(--pop) 35%,transparent)}
-[data-theme="ice"] .pill.solid{color:#fff}
-.progress{background:var(--pop)}
-.build-count strong{color:var(--pop)}
+/* ===== calm colour pass (2026-12-08): navy and blue only on the default and light looks ===== */
+/* topic colours become shades of the one brand blue, so the hero glow, topic rings, dots and chips stop competing */
+:root,[data-theme="arctic"]{--c1:#7fd6ff;--c2:#93c9f5;--c3:#a9dcff;--c4:#6fb6e8;--c5:#8cc4ee;--c6:#b5d8f5;--c7:#9ccfff}
+[data-theme="ice"]{--c1:#1b3cff;--c2:#2f55e0;--c3:#3d6be8;--c4:#1d4fc4;--c5:#4a74f0;--c6:#2a47b8;--c7:#5580f2}
+/* figures in headlines stand out in the brand blue, not a new colour */
+.num{color:var(--accent)}
+.build-count strong{color:var(--accent)}
+.hero:before{opacity:.6}
 /* easier long reads: narrower column, slightly larger text, more room between paragraphs */
 .article .lede,.article .take,.prose{max-width:680px}
 .prose{font-size:20px;line-height:1.72}.prose p{margin:0 0 24px}
