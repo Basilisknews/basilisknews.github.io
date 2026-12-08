@@ -6,14 +6,28 @@
   if (!A || !A.creatives?.length) return;
   const R = window.WS_ROOT || '';
   const esc = (s = '') => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  let n = Math.floor(Math.random() * A.creatives.length);
-  const next = () => A.creatives[n++ % A.creatives.length];
+  // Pick ads that fit this page's topic, never the same one twice on a page, weighted toward
+  // the ones people click most (weights are worked out daily by build.js from the counts).
+  const ctx = window.WS_CTX || 'home';
+  const fits = A.creatives.filter((c) => (c.context || ['any']).some((x) => x === 'any' || x === ctx));
+  const pool = fits.length ? fits : A.creatives, used = new Set();
+  const w = (c) => (A.weights?.[c.id] ?? 1) * ((c.context || []).includes(ctx) ? 1.6 : 1); // topic match gets a boost
+  const next = () => {
+    let left = pool.filter((c) => !used.has(c.id)); if (!left.length) { used.clear(); left = pool; }
+    let r = Math.random() * left.reduce((a, c) => a + w(c), 0);
+    const c = left.find((x) => (r -= w(x)) <= 0) || left[0];
+    used.add(c.id);
+    const hit = (k) => (window.BSK_HIT ? window.BSK_HIT(k) : setTimeout(() => window.BSK_HIT?.(k), 800));
+    hit(`a-imp-${c.id}`); hit('a-imp');
+    return c;
+  };
   const label = `<span class="ad-label">Sponsored</span>`;
   const logo = A.logo ? `<img class="ad-logo on-dark" src="${R}${A.logo}" alt="${esc(A.advertiser)}"><img class="ad-logo on-light" src="${R}${A.logo.replace('.svg', '-dark.svg')}" alt="${esc(A.advertiser)}">` : `<strong>${esc(A.advertiser)}</strong>`;
 
   const href = (c) => (c.article ? `${R}sponsored/${c.article}.html` : A.url);
-  const unit = (kind, c = next()) => `<a class="ad-unit ad-${kind}" href="${esc(href(c))}"${c.article ? '' : ' target="_blank"'} rel="sponsored noopener">
-<span class="ad-copy"><span class="ad-top">${logo}${label}</span><strong>${esc(c.headline)}</strong><span class="ad-body">${esc(c.body)}</span><span class="ad-cta">${esc(c.cta)} <span aria-hidden="true">→</span></span></span></a>`;
+  const unit = (kind, c = next()) => `<a class="ad-unit ad-${kind}" data-ad-id="${esc(c.id || '')}" href="${esc(href(c))}"${c.article ? '' : ' target="_blank"'} rel="sponsored noopener">
+<svg class="ad-lines" viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 C 80 40, 160 100, 240 70 S 360 40, 400 60"/><path d="M0 90 C 90 60, 170 120, 250 90 S 360 60, 400 80"/></svg>
+<span class="ad-copy"><span class="ad-top">${logo}${label}</span>${c.kicker ? `<span class="ad-kicker">${esc(c.kicker)}</span>` : ''}<strong>${esc(c.headline)}</strong><span class="ad-body">${esc(c.body)}</span><span class="ad-cta">${esc(c.cta)} <span aria-hidden="true">→</span></span></span></a>`;
 
   document.querySelectorAll('[data-ad]').forEach((slot) => { slot.innerHTML = unit(slot.dataset.ad); });
 

@@ -28,7 +28,7 @@
   document.addEventListener('click', (e) => {
     const t = e.target;
     const ad = t.closest('.ad-unit');
-    if (ad) { const m = ad.getAttribute('href').match(/sponsored\/([\w-]+)\.html/); hit(`c-ad-${m ? m[1] : 'other'}`); return; }
+    if (ad) { const m = ad.getAttribute('href').match(/sponsored\/([\w-]+)\.html/); hit(`c-ad-${m ? m[1] : 'other'}`); if (ad.dataset.adId) hit(`a-clk-${ad.dataset.adId}`); return; }
     const cta = t.closest('.sp-cta');
     if (cta) { hit(`c-cta-${page.replace('sponsored-', '')}`); return; }
     const fol = t.closest('[data-follow]');
