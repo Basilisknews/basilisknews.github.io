@@ -48,7 +48,7 @@
   ss.set('bsk-pages', String(pages));
   if (pages === 1) {
     hit('sess'); hit(`s-${day}`); // visits per day, for the 1,500 a day goal
-    const fromCode = { bs: 'bluesky', md: 'mastodon', fb: 'facebook', ig: 'instagram', gr: 'groups', rd: 'reddit', ad: 'ads', nl: 'email' }[ref.slice(0, 2)];
+    const fromCode = { bs: 'bluesky', md: 'mastodon', fb: 'facebook', ig: 'instagram', gr: 'groups', rd: 'reddit', ad: 'ads', nl: 'email', sh: 'shares' }[ref.slice(0, 2)];
     let host = ''; try { host = document.referrer ? new URL(document.referrer).hostname : ''; } catch {}
     const src = fromCode || (!host ? 'direct'
       : /facebook\.|fb\.(com|me)/.test(host) ? 'facebook' : /instagram\./.test(host) ? 'instagram' : /bsky\./.test(host) ? 'bluesky'
@@ -121,6 +121,7 @@
     const fol = t.closest('[data-follow]');
     if (fol) { hit(`c-follow-${fol.dataset.follow}`); hit('c-follow'); return; }
     if (t.closest('[data-briefing]')) { hit('c-briefing'); return; }
+    const sl = t.closest('[data-sharelink]'); if (sl) { hit('c-share'); hit(`c-share-${sl.dataset.sharelink}`); return; }
     if (t.closest('[data-share]')) { hit('c-share'); return; }
     if (t.closest('[data-react]')) { hit('c-react'); return; }
     const a = t.closest('a[target="_blank"]');
