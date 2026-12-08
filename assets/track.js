@@ -47,8 +47,8 @@
   const pages = +(ss.get('bsk-pages') || 0) + 1;
   ss.set('bsk-pages', String(pages));
   if (pages === 1) {
-    hit('sess');
-    const fromCode = { bs: 'bluesky', md: 'mastodon', fb: 'facebook', ig: 'instagram' }[ref.slice(0, 2)];
+    hit('sess'); hit(`s-${day}`); // visits per day, for the 1,500 a day goal
+    const fromCode = { bs: 'bluesky', md: 'mastodon', fb: 'facebook', ig: 'instagram', gr: 'groups', rd: 'reddit', ad: 'ads', nl: 'email' }[ref.slice(0, 2)];
     let host = ''; try { host = document.referrer ? new URL(document.referrer).hostname : ''; } catch {}
     const src = fromCode || (!host ? 'direct'
       : /facebook\.|fb\.(com|me)/.test(host) ? 'facebook' : /instagram\./.test(host) ? 'instagram' : /bsky\./.test(host) ? 'bluesky'

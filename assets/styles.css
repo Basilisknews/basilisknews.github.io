@@ -348,3 +348,4 @@ h1.eyebrow{font-size:12px;font-weight:500;letter-spacing:.12em;line-height:1}
 .hbar b{font-weight:600;text-align:right}
 #insights h3{margin-top:28px}
 .tag.teardown{--cat:#ff8a3d}
+.kit{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 10px;align-items:end;margin:8px 0 14px}.kit .eyebrow{grid-column:1/-1}.kit textarea{width:100%;font:inherit;font-size:14px;padding:10px;border-radius:10px;border:1px solid var(--line,#ffffff22);background:transparent;color:inherit;resize:vertical}
