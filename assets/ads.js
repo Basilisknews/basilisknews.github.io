@@ -9,8 +9,11 @@
   // Pick ads that fit this page's topic, never the same one twice on a page, weighted toward
   // the ones people click most (weights are worked out daily by build.js from the counts).
   const ctx = window.WS_CTX || 'home';
-  const fits = A.creatives.filter((c) => (c.context || ['any']).some((x) => x === 'any' || x === ctx));
-  const pool = fits.length ? fits : A.creatives, used = new Set();
+  // A page about the U.S. shows U.S. ads, a Canadian page shows Canadian ones; home and world pages show both.
+  const region = window.WS_REGION || '';
+  const inRegion = (c) => !region || region === 'Global' || !c.region || c.region.includes(region);
+  const fits = A.creatives.filter((c) => inRegion(c) && (c.context || ['any']).some((x) => x === 'any' || x === ctx));
+  const pool = fits.length ? fits : A.creatives.filter(inRegion).length ? A.creatives.filter(inRegion) : A.creatives, used = new Set();
   const w = (c) => (A.weights?.[c.id] ?? 1) * ((c.context || []).includes(ctx) ? 1.6 : 1); // topic match gets a boost
   const next = () => {
     let left = pool.filter((c) => !used.has(c.id)); if (!left.length) { used.clear(); left = pool; }
