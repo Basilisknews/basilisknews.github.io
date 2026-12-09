@@ -1,0 +1,51 @@
+{
+ "updated": "2026-12-09T15:07:18.391Z",
+ "reels": [
+  {
+   "day": "2026-12-09",
+   "headline": "U.S. passes 300 GW of solar capacity after 10.4 GW in Q3",
+   "hook": "The U.S. just hit a solar milestone. Big one.",
+   "length": 14,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "day": "2026-12-08",
+   "headline": "Hydrogen truck completes 1,046 km Vancouver to Calgary test",
+   "hook": "A truck just crossed the Rockies. The fuel? Hydrogen.",
+   "length": 14,
+   "ig": {
+    "views": 5,
+    "reach": 4,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 2352
+   },
+   "fb": {
+    "post_video_avg_time_watched": 25265,
+    "post_video_view_time": 25265,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 3,
+    "fb_reels_replay_count": 2,
+    "post_video_followers": 0
+   }
+  }
+ ]
+}

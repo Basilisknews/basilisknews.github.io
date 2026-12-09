@@ -18,6 +18,7 @@ try { localStorage.setItem('bsk-notrack', '1'); } catch {}
   };
   const set = (sel, v) => { const el = $(sel); if (el) el.textContent = fmt(v); };
 
+  const draw = async (get) => {
   // 1. headline numbers and the last 14 days
   const days = [...Array(14)].map((_, i) => { const d = new Date(); d.setDate(d.getDate() - (13 - i)); return d.toLocaleDateString('en-CA'); });
   const total = await get('v-total'); set('#t-total', total);
@@ -51,6 +52,34 @@ try { localStorage.setItem('bsk-notrack', '1'); } catch {}
 
   // 3. engagement
   for (const [k, sel] of [['c-briefing', '#e-brief'], ['c-story-open', '#e-open'], ['c-source', '#e-source'], ['c-share', '#e-share'], ['c-react', '#e-react'], ['c-follow', '#e-follow']]) set(sel, await get(k));
+
+  // 4. every page, filled in as the counts arrive, then sorted
+  const list = [];
+  const tbody = $('#pages');
+  for (const p of S.pages) {
+    const v = (await get(p.key)) || 0;
+    list.push({ ...p, v });
+    list.sort((a, b) => b.v - a.v);
+    tbody.innerHTML = list.filter((x) => x.v > 0).slice(0, 25).map((x) => `<tr><td><a href="${x.href}">${esc(x.title)}</a></td><td class="muted">${esc(x.kind)}</td><td>${fmt(x.v)}</td></tr>`).join('') || '<tr><td colspan="3" class="muted">No page views yet.</td></tr>';
+    $('#pages-status').textContent = `Checked ${list.length} of ${S.pages.length} pages`;
+  }
+    $('#pages-status').textContent = `All ${S.pages.length} pages checked`;
+  };
+  const when = (d) => new Date(d).toLocaleString('en-CA', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+  // instant: the snapshot saved at the last site update
+  try {
+    const C = await (await fetch('assets/counts.json', { cache: 'no-store' })).json();
+    await draw(async (k) => C.values[k] ?? 0);
+    $('#updated').textContent = `Numbers from ${when(C.updated)}, refreshing live…`;
+  } catch {}
+
+  // Reels: views, reach, likes and watch time for each daily Reel (assets/reels.json, written by social.js)
+  try {
+    const R = await (await fetch('assets/reels.json', { cache: 'no-store' })).json();
+    const sec = (ms) => (ms ? `${(ms / 1000).toFixed(1)}s` : '-');
+    $('#reels').innerHTML = R.reels.length ? `<div class="stable"><table><thead><tr><th>Day</th><th>Reel</th><th>Instagram views</th><th>Reach</th><th>Likes</th><th>Shares</th><th>Saves</th><th>Avg watch</th><th>Facebook plays</th></tr></thead><tbody>${R.reels.map((x) => `<tr><td class="muted">${esc(x.day.slice(5))}</td><td>${esc(x.hook || x.headline)}</td><td>${fmt(x.ig?.views)}</td><td>${fmt(x.ig?.reach)}</td><td>${fmt(x.ig?.likes)}</td><td>${fmt(x.ig?.shares)}</td><td>${fmt(x.ig?.saved)}</td><td>${sec(x.ig?.ig_reels_avg_watch_time)}${x.length ? ` of ${x.length}s` : ''}</td><td>${fmt(x.fb?.fb_reels_total_plays)}</td></tr>`).join('')}</tbody></table></div>
+<p class="muted small">Avg watch is how long people kept watching before swiping on. Under 3 seconds means the hook isn't stopping them. Updated ${when(R.updated)}.</p>` : '<p class="muted small">No Reels yet.</p>';
+  } catch {}
 
   // readers: assets/insights.json, written at each build by lib/insights.js
   try {
@@ -92,16 +121,6 @@ ${I.topStories?.length ? `<h3>Most clicked in the feed</h3><div class="stable"><
       }).join('')}</tbody></table></div>`).join('') + `<p class="muted small">Updated ${new Date(L.updated).toLocaleString('en-CA')}</p>`;
   } catch {}
 
-  // 4. every page, filled in as the counts arrive, then sorted
-  const list = [];
-  const tbody = $('#pages');
-  for (const p of S.pages) {
-    const v = (await get(p.key)) || 0;
-    list.push({ ...p, v });
-    list.sort((a, b) => b.v - a.v);
-    tbody.innerHTML = list.filter((x) => x.v > 0).slice(0, 25).map((x) => `<tr><td><a href="${x.href}">${esc(x.title)}</a></td><td class="muted">${esc(x.kind)}</td><td>${fmt(x.v)}</td></tr>`).join('') || '<tr><td colspan="3" class="muted">No page views yet.</td></tr>';
-    $('#pages-status').textContent = `Checked ${list.length} of ${S.pages.length} pages`;
-  }
-  $('#pages-status').textContent = `All ${S.pages.length} pages checked`;
-  $('#updated').textContent = `Updated ${new Date().toLocaleTimeString('en-CA', { hour: 'numeric', minute: '2-digit' })}`;
+  await draw(get);
+  $('#updated').textContent = `Updated live ${new Date().toLocaleTimeString('en-CA', { hour: 'numeric', minute: '2-digit' })}`;
 })();
