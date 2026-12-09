@@ -48,13 +48,13 @@
   ss.set('bsk-pages', String(pages));
   if (pages === 1) {
     hit('sess'); hit(`s-${day}`); // visits per day, for the 1,500 a day goal
-    const fromCode = { bs: 'bluesky', md: 'mastodon', fb: 'facebook', ig: 'instagram', gr: 'groups', rd: 'reddit', ad: 'ads', nl: 'email', sh: 'shares' }[ref.slice(0, 2)];
+    const fromCode = { bs: 'bluesky', md: 'mastodon', fb: 'facebook', ig: 'instagram', gr: 'groups', rd: 'reddit', ad: 'ads', nl: 'email', sh: 'shares', yt: 'youtube' }[ref.slice(0, 2)];
     let host = ''; try { host = document.referrer ? new URL(document.referrer).hostname : ''; } catch {}
     const src = fromCode || (!host ? 'direct'
       : /facebook\.|fb\.(com|me)/.test(host) ? 'facebook' : /instagram\./.test(host) ? 'instagram' : /bsky\./.test(host) ? 'bluesky'
       : /mastodon|mstdn|mas\.to|fosstodon|hachyderm/.test(host) ? 'mastodon' : /google\./.test(host) ? 'google' : /bing\./.test(host) ? 'bing'
       : /duckduckgo\./.test(host) ? 'duckduckgo' : /(^|\.)(t\.co|x\.com|twitter\.com)$/.test(host) ? 'x' : /reddit\./.test(host) ? 'reddit'
-      : /linkedin\./.test(host) ? 'linkedin' : host === location.hostname ? 'direct' : 'other');
+      : /linkedin\./.test(host) ? 'linkedin' : /youtube\.|youtu\.be/.test(host) ? 'youtube' : host === location.hostname ? 'direct' : 'other');
     hit(`src-${src}`);
     hit(`dev-${matchMedia('(max-width: 760px), (pointer: coarse)').matches ? 'mobile' : 'desktop'}`);
     hit(`hr-${String(now.getHours()).padStart(2, '0')}`); hit(`wd-${now.getDay()}`);
@@ -115,7 +115,7 @@
     if (t.closest('[data-save]')) { const p = window.WS_DATA?.posts.find((x) => x.id === t.closest('[data-save]').dataset.save); if (p) taste(p.category, 2); }
     if (t.closest('[data-next], .next-read, .fy-card')) hit('nx');
     const ad = t.closest('.ad-unit');
-    if (ad) { const m = ad.getAttribute('href').match(/sponsored\/([\w-]+)\.html/); hit(`c-ad-${m ? m[1] : 'other'}`); if (ad.dataset.adId) hit(`a-clk-${ad.dataset.adId}`); return; }
+    if (ad) { const m = ad.getAttribute('href').match(/sponsored\/([\w-]+)\.html/); hit(`c-ad-${ad.dataset.adArticle || (m ? m[1] : 'other')}`); if (ad.dataset.adId) hit(`a-clk-${ad.dataset.adId}`); return; }
     const cta = t.closest('.sp-cta');
     if (cta) { hit(`c-cta-${page.replace('sponsored-', '')}`); return; }
     const fol = t.closest('[data-follow]');

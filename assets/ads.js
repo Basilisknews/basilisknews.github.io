@@ -27,8 +27,9 @@
   const label = `<span class="ad-label">Sponsored</span>`;
   const logo = A.logo ? `<img class="ad-logo on-dark" src="${R}${A.logo}" alt="${esc(A.advertiser)}"><img class="ad-logo on-light" src="${R}${A.logo.replace('.svg', '-dark.svg')}" alt="${esc(A.advertiser)}">` : `<strong>${esc(A.advertiser)}</strong>`;
 
-  const href = (c) => (c.article ? `${R}sponsored/${c.article}.html` : A.url);
-  const unit = (kind, c = next()) => `<a class="ad-unit ad-${kind}" data-ad-id="${esc(c.id || '')}" href="${esc(href(c))}"${c.article ? '' : ' target="_blank"'} rel="sponsored noopener">
+  // every ad goes straight to serpentine.ca (his call, 2026-12-09), tagged so Serpentine can see the visits came from Basilisk
+  const href = (c) => `${A.url}?utm_source=basilisk&utm_medium=display&utm_campaign=${encodeURIComponent(c.id || 'ad')}`;
+  const unit = (kind, c = next()) => `<a class="ad-unit ad-${kind}" data-ad-id="${esc(c.id || '')}" data-ad-article="${esc(c.article || 'other')}" href="${esc(href(c))}" target="_blank" rel="sponsored noopener">
 <svg class="ad-lines" viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 C 80 40, 160 100, 240 70 S 360 40, 400 60"/><path d="M0 90 C 90 60, 170 120, 250 90 S 360 60, 400 80"/></svg>
 <span class="ad-copy"><span class="ad-top">${logo}${label}</span>${c.kicker ? `<span class="ad-kicker">${esc(c.kicker)}</span>` : ''}<strong>${esc(c.headline)}</strong><span class="ad-body">${esc(c.body)}</span><span class="ad-cta">${esc(c.cta)} <span aria-hidden="true">→</span></span></span></a>`;
 
