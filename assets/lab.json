@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-08T17:16:08.587Z",
+ "updated": "2026-12-09T01:30:00.686Z",
  "platforms": {
   "bluesky": {
-   "posts": 17,
-   "scored": 2,
-   "avg": 2,
+   "posts": 18,
+   "scored": 6,
+   "avg": 0.7,
    "dims": {
     "hook": [
      {
       "arm": "hook",
-      "n": 1,
-      "avg": 1
+      "n": 2,
+      "avg": 0.5
      },
      {
       "arm": "curiosity",
-      "n": 0,
-      "avg": null
+      "n": 1,
+      "avg": 0
      },
      {
       "arm": "number",
-      "n": 0,
-      "avg": null
+      "n": 2,
+      "avg": 0
      },
      {
       "arm": "stakes",
@@ -40,36 +40,21 @@
     ],
     "tags": [
      {
-      "arm": "0",
+      "arm": "max",
       "n": 0,
       "avg": null
-     },
-     {
-      "arm": "1",
-      "n": 0,
-      "avg": null
-     },
-     {
-      "arm": "2",
-      "n": 1,
-      "avg": 1
-     },
-     {
-      "arm": "3",
-      "n": 1,
-      "avg": 3
      }
     ],
     "cta": [
      {
       "arm": "none",
-      "n": 0,
-      "avg": null
+      "n": 3,
+      "avg": 0
      },
      {
       "arm": "arrow",
-      "n": 2,
-      "avg": 2
+      "n": 3,
+      "avg": 1.3
      }
     ],
     "look": [
@@ -87,16 +72,21 @@
     "slot": [
      {
       "arm": "morning",
+      "n": 3,
+      "avg": 0
+     },
+     {
+      "arm": "noon",
+      "n": 3,
+      "avg": 1.3
+     },
+     {
+      "arm": "evening",
       "n": 0,
       "avg": null
      },
      {
-      "arm": "noon",
-      "n": 2,
-      "avg": 2
-     },
-     {
-      "arm": "evening",
+      "arm": "late",
       "n": 0,
       "avg": null
      }
@@ -122,28 +112,38 @@
       "cta": "arrow",
       "slot": "noon"
      }
+    },
+    {
+     "headline": "Red Dog zinc mine in Alaska gets the state's largest solar farm",
+     "score": 0,
+     "arms": {
+      "hook": "number",
+      "tags": 2,
+      "cta": "none",
+      "slot": "morning"
+     }
     }
    ]
   },
   "mastodon": {
-   "posts": 16,
-   "scored": 2,
+   "posts": 18,
+   "scored": 6,
    "avg": 0,
    "dims": {
     "lead": [
      {
       "arm": "headline",
-      "n": 0,
-      "avg": null
+      "n": 2,
+      "avg": 0
      },
      {
       "arm": "hook",
-      "n": 0,
-      "avg": null
+      "n": 1,
+      "avg": 0
      },
      {
       "arm": "number",
-      "n": 1,
+      "n": 2,
       "avg": 0
      },
      {
@@ -155,28 +155,18 @@
     "body": [
      {
       "arm": "short",
-      "n": 1,
+      "n": 2,
       "avg": 0
      },
      {
       "arm": "full",
-      "n": 1,
+      "n": 4,
       "avg": 0
      }
     ],
     "tags": [
      {
-      "arm": "3",
-      "n": 1,
-      "avg": 0
-     },
-     {
-      "arm": "5",
-      "n": 1,
-      "avg": 0
-     },
-     {
-      "arm": "7",
+      "arm": "max",
       "n": 0,
       "avg": null
      }
@@ -184,7 +174,7 @@
     "slot": [
      {
       "arm": "morning",
-      "n": 1,
+      "n": 4,
       "avg": 0
      },
      {
@@ -194,6 +184,11 @@
      },
      {
       "arm": "evening",
+      "n": 1,
+      "avg": 0
+     },
+     {
+      "arm": "late",
       "n": 0,
       "avg": null
      }
@@ -219,13 +214,23 @@
       "tags": 3,
       "slot": "noon"
      }
+    },
+    {
+     "headline": "AI tools could speed up clean energy grid interconnection queues",
+     "score": 0,
+     "arms": {
+      "lead": "headline",
+      "body": "full",
+      "tags": 3,
+      "slot": "morning"
+     }
     }
    ]
   },
   "facebook": {
-   "posts": 16,
-   "scored": 2,
-   "avg": 8.5,
+   "posts": 18,
+   "scored": 6,
+   "avg": 9.2,
    "dims": {
     "hook": [
      {
@@ -235,13 +240,13 @@
      },
      {
       "arm": "curiosity",
-      "n": 0,
-      "avg": null
+      "n": 1,
+      "avg": 22
      },
      {
       "arm": "number",
-      "n": 1,
-      "avg": 13
+      "n": 2,
+      "avg": 8
      },
      {
       "arm": "stakes",
@@ -250,20 +255,20 @@
      },
      {
       "arm": "question",
-      "n": 0,
-      "avg": null
+      "n": 2,
+      "avg": 6.5
      }
     ],
     "ending": [
      {
       "arm": "question",
-      "n": 0,
-      "avg": null
+      "n": 2,
+      "avg": 16
      },
      {
       "arm": "cta",
-      "n": 0,
-      "avg": null
+      "n": 2,
+      "avg": 3
      },
      {
       "arm": "none",
@@ -273,17 +278,7 @@
     ],
     "tags": [
      {
-      "arm": "0",
-      "n": 2,
-      "avg": 8.5
-     },
-     {
-      "arm": "2",
-      "n": 0,
-      "avg": null
-     },
-     {
-      "arm": "3",
+      "arm": "max",
       "n": 0,
       "avg": null
      }
@@ -291,22 +286,37 @@
     "slot": [
      {
       "arm": "morning",
-      "n": 0,
-      "avg": null
+      "n": 1,
+      "avg": 22
      },
      {
       "arm": "noon",
-      "n": 2,
-      "avg": 8.5
+      "n": 4,
+      "avg": 7.5
      },
      {
       "arm": "evening",
+      "n": 1,
+      "avg": 3
+     },
+     {
+      "arm": "late",
       "n": 0,
       "avg": null
      }
     ]
    },
    "best": [
+    {
+     "headline": "Washington state to push heat pumps when home air conditioners break",
+     "score": 22,
+     "arms": {
+      "hook": "curiosity",
+      "ending": "question",
+      "tags": 3,
+      "slot": "morning"
+     }
+    },
     {
      "headline": "This week, Canada built: 3 wins",
      "score": 13,
@@ -318,20 +328,20 @@
      }
     },
     {
-     "headline": "Bannock County, Idaho overturns its ban on utility-scale renewables",
-     "score": 4,
+     "headline": "AI tools could speed up clean energy grid interconnection queues",
+     "score": 10,
      "arms": {
-      "hook": "stakes",
-      "ending": "none",
-      "tags": 0,
+      "hook": "question",
+      "ending": "question",
+      "tags": 2,
       "slot": "noon"
      }
     }
    ]
   },
   "instagram": {
-   "posts": 16,
-   "scored": 2,
+   "posts": 18,
+   "scored": 6,
    "avg": 0,
    "dims": {
     "first": [
@@ -342,8 +352,8 @@
      },
      {
       "arm": "hook",
-      "n": 0,
-      "avg": null
+      "n": 2,
+      "avg": 0
      },
      {
       "arm": "curiosity",
@@ -357,40 +367,30 @@
      },
      {
       "arm": "stakes",
-      "n": 0,
-      "avg": null
+      "n": 2,
+      "avg": 0
      }
     ],
     "ending": [
      {
       "arm": "question",
-      "n": 0,
-      "avg": null
+      "n": 2,
+      "avg": 0
      },
      {
       "arm": "save",
-      "n": 1,
+      "n": 2,
       "avg": 0
      },
      {
       "arm": "bio",
-      "n": 1,
+      "n": 2,
       "avg": 0
      }
     ],
     "tags": [
      {
-      "arm": "3",
-      "n": 0,
-      "avg": null
-     },
-     {
-      "arm": "5",
-      "n": 2,
-      "avg": 0
-     },
-     {
-      "arm": "8",
+      "arm": "max",
       "n": 0,
       "avg": null
      }
@@ -410,16 +410,21 @@
     "slot": [
      {
       "arm": "morning",
-      "n": 1,
+      "n": 3,
       "avg": 0
      },
      {
       "arm": "noon",
-      "n": 1,
+      "n": 2,
       "avg": 0
      },
      {
       "arm": "evening",
+      "n": 1,
+      "avg": 0
+     },
+     {
+      "arm": "late",
       "n": 0,
       "avg": null
      }
@@ -442,6 +447,16 @@
      "arms": {
       "first": "curiosity",
       "ending": "save",
+      "tags": 5,
+      "slot": "morning"
+     }
+    },
+    {
+     "headline": "Recent reports put Canada on a path toward 5°C of warming",
+     "score": 0,
+     "arms": {
+      "first": "stakes",
+      "ending": "question",
       "tags": 5,
       "slot": "morning"
      }
