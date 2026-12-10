@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10T01:30:01.343Z",
+ "updated": "2026-12-10T13:00:00.258Z",
  "platforms": {
   "bluesky": {
-   "posts": 20,
+   "posts": 23,
    "scored": 12,
    "avg": 0.7,
    "dims": {
@@ -126,7 +126,7 @@
    ]
   },
   "mastodon": {
-   "posts": 21,
+   "posts": 24,
    "scored": 12,
    "avg": 0.4,
    "dims": {
@@ -228,7 +228,7 @@
    ]
   },
   "facebook": {
-   "posts": 20,
+   "posts": 23,
    "scored": 12,
    "avg": 8.9,
    "dims": {
@@ -340,7 +340,7 @@
    ]
   },
   "instagram": {
-   "posts": 21,
+   "posts": 24,
    "scored": 12,
    "avg": 0,
    "dims": {

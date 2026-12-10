@@ -1,10 +1,48 @@
 {
- "updated": "2026-12-10T01:30:03.080Z",
+ "updated": "2026-12-10T13:01:01.869Z",
  "reels": [
+  {
+   "day": "2026-12-10",
+   "headline": "Carney sets 2050 deadline for Canada's new climate goals",
+   "hook": "Carney just set Canada's new climate deadline. How far away is it?",
+   "lines": [
+    "Ottawa.",
+    "Investment: fast.",
+    "Emissions: slower."
+   ],
+   "style": "question",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "privacy": "public"
+   }
+  },
   {
    "day": "2026-12-09",
    "headline": "U.S. passes 300 GW of solar capacity after 10.4 GW in Q3",
    "hook": "The U.S. just hit a solar milestone. Big one.",
+   "lines": [
+    "One quarter.",
+    "10.4 GW added.",
+    "Past 300 GW."
+   ],
    "ig": {
     "views": 0,
     "reach": 0,
@@ -32,6 +70,11 @@
    "day": "2026-12-08",
    "headline": "Hydrogen truck completes 1,046 km Vancouver to Calgary test",
    "hook": "A truck just crossed the Rockies. The fuel? Hydrogen.",
+   "lines": [
+    "Vancouver.",
+    "Over the mountains.",
+    "Into Calgary."
+   ],
    "length": 14,
    "ig": {
     "views": 5,
