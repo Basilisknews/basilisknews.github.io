@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:22:05.119Z",
+ "updated": "2026-12-10T01:30:03.080Z",
  "reels": [
   {
    "day": "2026-12-09",
@@ -23,8 +23,8 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 0,
-    "likes": 0,
+    "views": 2,
+    "likes": 1,
     "privacy": "public"
    }
   },

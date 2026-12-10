@@ -14,7 +14,7 @@ try { localStorage.setItem('bsk-notrack', '1'); } catch {}
   const get = async (k) => {
     const wait = Math.max(0, last + 380 - Date.now()); last = Date.now() + wait;
     if (wait) await new Promise((r) => setTimeout(r, wait));
-    try { const r = await fetch(`${API}/get/${NS}/${k.toLowerCase().replace(/[^a-z0-9_.-]+/g, '-').slice(0, 60)}`); return r.ok ? (await r.json()).value ?? 0 : 0; } catch { return null; }
+    try { const r = await fetch(`${API}/get/${NS}/${k.toLowerCase().replace(/[^a-z0-9_.-]+/g, '-').slice(0, 60)}`); return r.status === 404 ? 0 : r.ok ? (await r.json()).value ?? 0 : null; } catch { return null; }
   };
   const set = (sel, v) => { const el = $(sel); if (el) el.textContent = fmt(v); };
 
@@ -67,8 +67,9 @@ try { localStorage.setItem('bsk-notrack', '1'); } catch {}
   };
   const when = (d) => new Date(d).toLocaleString('en-CA', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
   // instant: the snapshot saved at the last site update
+  let C = null;
   try {
-    const C = await (await fetch('assets/counts.json', { cache: 'no-store' })).json();
+    C = await (await fetch('assets/counts.json', { cache: 'no-store' })).json();
     await draw(async (k) => C.values[k] ?? 0);
     $('#updated').textContent = `Numbers from ${when(C.updated)}, refreshing live…`;
   } catch {}
@@ -121,6 +122,7 @@ ${I.topStories?.length ? `<h3>Most clicked in the feed</h3><div class="stable"><
       }).join('')}</tbody></table></div>`).join('') + `<p class="muted small">Updated ${new Date(L.updated).toLocaleString('en-CA')}</p>`;
   } catch {}
 
-  await draw(get);
+  // live refresh: any read the counter service refuses keeps its saved number instead of dropping to 0
+  await draw(async (k) => (await get(k)) ?? C?.values?.[k] ?? 0);
   $('#updated').textContent = `Updated live ${new Date().toLocaleTimeString('en-CA', { hour: 'numeric', minute: '2-digit' })}`;
 })();

@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T01:22:03.249Z",
+ "updated": "2026-12-10T01:30:01.343Z",
  "platforms": {
   "bluesky": {
    "posts": 20,
-   "scored": 11,
+   "scored": 12,
    "avg": 0.7,
    "dims": {
     "hook": [
@@ -14,7 +14,7 @@
      },
      {
       "arm": "curiosity",
-      "n": 1,
+      "n": 2,
       "avg": 0
      },
      {
@@ -48,8 +48,8 @@
     "cta": [
      {
       "arm": "none",
-      "n": 5,
-      "avg": 0.6
+      "n": 6,
+      "avg": 0.5
      },
      {
       "arm": "arrow",
@@ -82,8 +82,8 @@
      },
      {
       "arm": "evening",
-      "n": 1,
-      "avg": 3
+      "n": 2,
+      "avg": 1.5
      },
      {
       "arm": "late",
