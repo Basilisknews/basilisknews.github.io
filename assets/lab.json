@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-09T15:07:15.631Z",
+ "updated": "2026-12-10T01:22:03.249Z",
  "platforms": {
   "bluesky": {
-   "posts": 19,
-   "scored": 6,
+   "posts": 20,
+   "scored": 11,
    "avg": 0.7,
    "dims": {
     "hook": [
@@ -19,7 +19,7 @@
      },
      {
       "arm": "number",
-      "n": 2,
+      "n": 3,
       "avg": 0
      },
      {
@@ -29,13 +29,13 @@
      },
      {
       "arm": "headline",
-      "n": 1,
-      "avg": 3
+      "n": 4,
+      "avg": 1.8
      },
      {
       "arm": "question",
-      "n": 0,
-      "avg": null
+      "n": 1,
+      "avg": 0
      }
     ],
     "tags": [
@@ -48,13 +48,13 @@
     "cta": [
      {
       "arm": "none",
-      "n": 3,
-      "avg": 0
+      "n": 5,
+      "avg": 0.6
      },
      {
       "arm": "arrow",
-      "n": 3,
-      "avg": 1.3
+      "n": 6,
+      "avg": 0.8
      }
     ],
     "look": [
@@ -72,18 +72,18 @@
     "slot": [
      {
       "arm": "morning",
-      "n": 3,
-      "avg": 0
+      "n": 4,
+      "avg": 0.3
      },
      {
       "arm": "noon",
-      "n": 3,
-      "avg": 1.3
+      "n": 6,
+      "avg": 0.7
      },
      {
       "arm": "evening",
-      "n": 0,
-      "avg": null
+      "n": 1,
+      "avg": 3
      },
      {
       "arm": "late",
@@ -104,6 +104,16 @@
      }
     },
     {
+     "headline": "Precision agriculture tech helps African farmers adapt to climate",
+     "score": 3,
+     "arms": {
+      "hook": "headline",
+      "tags": 2,
+      "cta": "none",
+      "slot": "evening"
+     }
+    },
+    {
      "headline": "Bannock County, Idaho overturns its ban on utility-scale renewables",
      "score": 1,
      "arms": {
@@ -112,56 +122,46 @@
       "cta": "arrow",
       "slot": "noon"
      }
-    },
-    {
-     "headline": "Red Dog zinc mine in Alaska gets the state's largest solar farm",
-     "score": 0,
-     "arms": {
-      "hook": "number",
-      "tags": 2,
-      "cta": "none",
-      "slot": "morning"
-     }
     }
    ]
   },
   "mastodon": {
    "posts": 21,
-   "scored": 6,
-   "avg": 0,
+   "scored": 12,
+   "avg": 0.4,
    "dims": {
     "lead": [
      {
       "arm": "headline",
-      "n": 2,
+      "n": 4,
       "avg": 0
      },
      {
       "arm": "hook",
-      "n": 1,
-      "avg": 0
+      "n": 3,
+      "avg": 1.7
      },
      {
       "arm": "number",
-      "n": 2,
+      "n": 3,
       "avg": 0
      },
      {
       "arm": "stakes",
-      "n": 1,
+      "n": 2,
       "avg": 0
      }
     ],
     "body": [
      {
       "arm": "short",
-      "n": 2,
+      "n": 5,
       "avg": 0
      },
      {
       "arm": "full",
-      "n": 4,
-      "avg": 0
+      "n": 7,
+      "avg": 0.7
      }
     ],
     "tags": [
@@ -174,17 +174,17 @@
     "slot": [
      {
       "arm": "morning",
-      "n": 4,
+      "n": 5,
       "avg": 0
      },
      {
       "arm": "noon",
-      "n": 1,
-      "avg": 0
+      "n": 3,
+      "avg": 1.7
      },
      {
       "arm": "evening",
-      "n": 1,
+      "n": 4,
       "avg": 0
      },
      {
@@ -195,6 +195,16 @@
     ]
    },
    "best": [
+    {
+     "headline": "Ottawa weighs lifting its Arctic offshore oil and gas ban",
+     "score": 5,
+     "arms": {
+      "lead": "hook",
+      "body": "full",
+      "tags": 7,
+      "slot": "noon"
+     }
+    },
     {
      "headline": "Bannock County, Idaho overturns its ban on utility-scale renewables",
      "score": 0,
@@ -214,29 +224,19 @@
       "tags": 3,
       "slot": "noon"
      }
-    },
-    {
-     "headline": "AI tools could speed up clean energy grid interconnection queues",
-     "score": 0,
-     "arms": {
-      "lead": "headline",
-      "body": "full",
-      "tags": 3,
-      "slot": "morning"
-     }
     }
    ]
   },
   "facebook": {
-   "posts": 18,
-   "scored": 6,
-   "avg": 9.2,
+   "posts": 20,
+   "scored": 12,
+   "avg": 8.9,
    "dims": {
     "hook": [
      {
       "arm": "hook",
-      "n": 0,
-      "avg": null
+      "n": 3,
+      "avg": 10.3
      },
      {
       "arm": "curiosity",
@@ -245,8 +245,8 @@
      },
      {
       "arm": "number",
-      "n": 2,
-      "avg": 8
+      "n": 4,
+      "avg": 8.5
      },
      {
       "arm": "stakes",
@@ -255,25 +255,25 @@
      },
      {
       "arm": "question",
-      "n": 2,
-      "avg": 6.5
+      "n": 3,
+      "avg": 5.3
      }
     ],
     "ending": [
      {
       "arm": "question",
-      "n": 2,
-      "avg": 16
+      "n": 3,
+      "avg": 14.7
      },
      {
       "arm": "cta",
-      "n": 2,
-      "avg": 3
+      "n": 5,
+      "avg": 6.8
      },
      {
       "arm": "none",
-      "n": 2,
-      "avg": 8.5
+      "n": 4,
+      "avg": 7.3
      }
     ],
     "tags": [
@@ -286,8 +286,8 @@
     "slot": [
      {
       "arm": "morning",
-      "n": 1,
-      "avg": 22
+      "n": 4,
+      "avg": 10.8
      },
      {
       "arm": "noon",
@@ -296,8 +296,8 @@
      },
      {
       "arm": "evening",
-      "n": 1,
-      "avg": 3
+      "n": 4,
+      "avg": 8.5
      },
      {
       "arm": "late",
@@ -318,6 +318,16 @@
      }
     },
     {
+     "headline": "Ottawa weighs lifting its Arctic offshore oil and gas ban",
+     "score": 16,
+     "arms": {
+      "hook": "hook",
+      "ending": "cta",
+      "tags": 3,
+      "slot": "evening"
+     }
+    },
+    {
      "headline": "This week, Canada built: 3 wins",
      "score": 13,
      "arms": {
@@ -326,22 +336,12 @@
       "tags": 0,
       "slot": "noon"
      }
-    },
-    {
-     "headline": "AI tools could speed up clean energy grid interconnection queues",
-     "score": 10,
-     "arms": {
-      "hook": "question",
-      "ending": "question",
-      "tags": 2,
-      "slot": "noon"
-     }
     }
    ]
   },
   "instagram": {
    "posts": 21,
-   "scored": 6,
+   "scored": 12,
    "avg": 0,
    "dims": {
     "first": [
@@ -352,39 +352,39 @@
      },
      {
       "arm": "hook",
-      "n": 2,
+      "n": 3,
       "avg": 0
      },
      {
       "arm": "curiosity",
-      "n": 1,
+      "n": 3,
       "avg": 0
      },
      {
       "arm": "number",
-      "n": 0,
-      "avg": null
+      "n": 1,
+      "avg": 0
      },
      {
       "arm": "stakes",
-      "n": 2,
+      "n": 4,
       "avg": 0
      }
     ],
     "ending": [
      {
       "arm": "question",
-      "n": 2,
+      "n": 4,
       "avg": 0
      },
      {
       "arm": "save",
-      "n": 2,
+      "n": 3,
       "avg": 0
      },
      {
       "arm": "bio",
-      "n": 2,
+      "n": 5,
       "avg": 0
      }
     ],
@@ -410,17 +410,17 @@
     "slot": [
      {
       "arm": "morning",
-      "n": 3,
+      "n": 4,
       "avg": 0
      },
      {
       "arm": "noon",
-      "n": 2,
+      "n": 3,
       "avg": 0
      },
      {
       "arm": "evening",
-      "n": 1,
+      "n": 5,
       "avg": 0
      },
      {

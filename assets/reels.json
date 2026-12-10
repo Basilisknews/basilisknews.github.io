@@ -1,11 +1,10 @@
 {
- "updated": "2026-12-09T15:07:18.391Z",
+ "updated": "2026-12-10T01:22:05.119Z",
  "reels": [
   {
    "day": "2026-12-09",
    "headline": "U.S. passes 300 GW of solar capacity after 10.4 GW in Q3",
    "hook": "The U.S. just hit a solar milestone. Big one.",
-   "length": 14,
    "ig": {
     "views": 0,
     "reach": 0,
@@ -16,12 +15,17 @@
     "ig_reels_avg_watch_time": 0
    },
    "fb": {
-    "post_video_avg_time_watched": 0,
-    "post_video_view_time": 0,
-    "blue_reels_play_count": 0,
-    "fb_reels_total_plays": 0,
-    "fb_reels_replay_count": 0,
+    "post_video_avg_time_watched": 26590,
+    "post_video_view_time": 26590,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 3,
+    "fb_reels_replay_count": 2,
     "post_video_followers": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "privacy": "public"
    }
   },
   {
