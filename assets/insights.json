@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10T11:40:42.299Z",
- "sessions": 32,
+ "updated": "2026-12-11T23:27:24.077Z",
+ "sessions": 69,
  "multiPage": 1,
- "newVisitors": 31,
+ "newVisitors": 64,
  "returning": 0,
  "device": {
-  "mobile": 14,
-  "desktop": 19
+  "mobile": 21,
+  "desktop": 48
  },
  "sources": {
   "facebook": 0,

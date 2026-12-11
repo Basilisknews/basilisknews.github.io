@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:01:01.869Z",
+ "updated": "2026-12-11T22:00:08.344Z",
  "reels": [
   {
    "day": "2026-12-10",
@@ -12,19 +12,241 @@
    ],
    "style": "question",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1161
+   },
+   "fb": {
+    "post_video_avg_time_watched": 8590,
+    "post_video_view_time": 8590,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 1,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 164,
+    "likes": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "day": "2026-12-10",
+   "headline": "Los Angeles approves $5B commercial waste contracts, RecycLA 2.0",
+   "hook": "Los Angeles just picked who hauls its business trash. The price? Wild.",
+   "lines": [
+    "Every business.",
+    "Same haulers.",
+    "More food scraps."
+   ],
+   "style": "reveal",
+   "ig": {
+    "views": 9,
+    "reach": 6,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 4607
+   },
+   "fb": {
+    "post_video_avg_time_watched": 7786,
+    "post_video_view_time": 7786,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 1,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 40,
+    "likes": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "day": "2026-12-10",
+   "headline": "Michigan cleared to spend last $51M on EV chargers off highways",
+   "hook": "Michigan's EV chargers are moving off the highway. With how much?",
+   "lines": [
+    "Michigan.",
+    "Beyond the highways.",
+    "Federal cash, unlocked."
+   ],
+   "style": "stakes",
+   "ig": {
+    "views": 2,
+    "reach": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 1046
+   },
+   "fb": {
+    "post_video_avg_time_watched": 4016,
+    "post_video_view_time": 4016,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 1,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 1,
+    "likes": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "day": "2026-12-10",
+   "headline": "Ameren Missouri seeks 675 MW of batteries and 550 MW of solar",
+   "hook": "Missouri wants more batteries than solar panels. By how much?",
+   "lines": [
+    "Missouri.",
+    "Four battery sites.",
+    "Two solar farms."
+   ],
+   "style": "versus",
+   "ig": {
+    "views": 21,
+    "reach": 18,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 1077
+   },
+   "fb": {
+    "post_video_avg_time_watched": 6744,
+    "post_video_view_time": 6744,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 1,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "day": "2026-12-10",
+   "headline": "Maine opens first competitive solicitation for 360 MW of batteries",
+   "hook": "Maine is shopping for its first big grid batteries. How much?",
+   "lines": [
+    "Maine.",
+    "First open bid.",
+    "Grid batteries."
+   ],
+   "style": "record",
+   "fb": {
+    "post_video_avg_time_watched": 1947,
+    "post_video_view_time": 1947,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 1,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 1,
+    "likes": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "day": "2026-12-10",
+   "headline": "Pennsylvania Democrats launch 100-day solar strategy",
+   "hook": "Pennsylvania just launched a solar sprint. How long does it last?",
+   "lines": [
+    "A Philadelphia school.",
+    "Lawmakers on stage.",
+    "Solar, fast."
+   ],
+   "style": "question",
+   "ig": {
+    "views": 1,
+    "reach": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 1043
+   },
+   "fb": {
+    "post_video_avg_time_watched": 7452,
+    "post_video_view_time": 7452,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 1,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "day": "2026-12-10",
+   "headline": "East Coast states search for a path forward on offshore wind",
+   "hook": "America's first offshore wind farm is tiny. Count the turbines.",
+   "lines": [
+    "Rhode Island coast.",
+    "Still spinning.",
+    "States want more."
+   ],
+   "style": "reveal",
+   "ig": {
+    "views": 10,
+    "reach": 6,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 820
    },
    "fb": {
     "post_video_avg_time_watched": 0,
     "post_video_view_time": 0,
     "blue_reels_play_count": 0,
     "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 4,
+    "likes": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "day": "2026-12-10",
+   "headline": "Tesla installs 372 Megapacks for 1.4 GWh Dutch grid battery",
+   "hook": "Tesla is building the Netherlands' biggest battery. Count the boxes.",
+   "lines": [
+    "A port town.",
+    "Giant Megapacks.",
+    "Online next year."
+   ],
+   "style": "record",
+   "ig": {
+    "views": 6,
+    "reach": 6,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 4702
+   },
+   "fb": {
+    "post_video_avg_time_watched": 5976,
+    "post_video_view_time": 5976,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 1,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
    },

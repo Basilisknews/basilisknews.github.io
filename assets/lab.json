@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-10T13:00:00.258Z",
+ "updated": "2026-12-11T23:30:00.254Z",
  "platforms": {
   "bluesky": {
-   "posts": 23,
-   "scored": 12,
+   "posts": 27,
+   "scored": 19,
    "avg": 0.7,
    "dims": {
     "hook": [
      {
       "arm": "hook",
-      "n": 2,
-      "avg": 0.5
+      "n": 3,
+      "avg": 0.3
      },
      {
       "arm": "curiosity",
-      "n": 2,
+      "n": 3,
       "avg": 0
      },
      {
       "arm": "number",
-      "n": 3,
+      "n": 5,
       "avg": 0
      },
      {
@@ -29,8 +29,8 @@
      },
      {
       "arm": "headline",
-      "n": 4,
-      "avg": 1.8
+      "n": 7,
+      "avg": 1.9
      },
      {
       "arm": "question",
@@ -41,20 +41,20 @@
     "tags": [
      {
       "arm": "max",
-      "n": 0,
-      "avg": null
+      "n": 1,
+      "avg": 5
      }
     ],
     "cta": [
      {
       "arm": "none",
-      "n": 6,
-      "avg": 0.5
+      "n": 8,
+      "avg": 0.4
      },
      {
       "arm": "arrow",
-      "n": 6,
-      "avg": 0.8
+      "n": 11,
+      "avg": 1
      }
     ],
     "look": [
@@ -65,25 +65,25 @@
      },
      {
       "arm": "bright",
-      "n": 0,
-      "avg": null
+      "n": 1,
+      "avg": 5
      }
     ],
     "slot": [
      {
       "arm": "morning",
-      "n": 4,
-      "avg": 0.3
+      "n": 8,
+      "avg": 0.9
      },
      {
       "arm": "noon",
-      "n": 6,
-      "avg": 0.7
+      "n": 8,
+      "avg": 0.5
      },
      {
       "arm": "evening",
-      "n": 2,
-      "avg": 1.5
+      "n": 3,
+      "avg": 1
      },
      {
       "arm": "late",
@@ -93,6 +93,17 @@
     ]
    },
    "best": [
+    {
+     "headline": "27 pollutants found downstream of B.C. Elk Valley coal mines",
+     "score": 5,
+     "arms": {
+      "hook": "headline",
+      "tags": "max",
+      "cta": "arrow",
+      "look": "bright",
+      "slot": "morning"
+     }
+    },
     {
      "headline": "This week, Canada built: 3 wins",
      "score": 3,
@@ -112,29 +123,19 @@
       "cta": "none",
       "slot": "evening"
      }
-    },
-    {
-     "headline": "Bannock County, Idaho overturns its ban on utility-scale renewables",
-     "score": 1,
-     "arms": {
-      "hook": "hook",
-      "tags": 2,
-      "cta": "arrow",
-      "slot": "noon"
-     }
     }
    ]
   },
   "mastodon": {
-   "posts": 24,
-   "scored": 12,
-   "avg": 0.4,
+   "posts": 28,
+   "scored": 21,
+   "avg": 1.2,
    "dims": {
     "lead": [
      {
       "arm": "headline",
-      "n": 4,
-      "avg": 0
+      "n": 9,
+      "avg": 2.2
      },
      {
       "arm": "hook",
@@ -148,44 +149,44 @@
      },
      {
       "arm": "stakes",
-      "n": 2,
+      "n": 6,
       "avg": 0
      }
     ],
     "body": [
      {
       "arm": "short",
-      "n": 5,
-      "avg": 0
+      "n": 9,
+      "avg": 1.8
      },
      {
       "arm": "full",
-      "n": 7,
-      "avg": 0.7
+      "n": 12,
+      "avg": 0.8
      }
     ],
     "tags": [
      {
       "arm": "max",
-      "n": 0,
-      "avg": null
+      "n": 3,
+      "avg": 1
      }
     ],
     "slot": [
      {
       "arm": "morning",
-      "n": 5,
-      "avg": 0
+      "n": 11,
+      "avg": 0.6
      },
      {
       "arm": "noon",
-      "n": 3,
-      "avg": 1.7
+      "n": 5,
+      "avg": 1
      },
      {
       "arm": "evening",
-      "n": 4,
-      "avg": 0
+      "n": 5,
+      "avg": 2.6
      },
      {
       "arm": "late",
@@ -195,6 +196,16 @@
     ]
    },
    "best": [
+    {
+     "headline": "New England offshore wind stalls, and states look to Canada for help",
+     "score": 13,
+     "arms": {
+      "lead": "headline",
+      "body": "short",
+      "tags": 7,
+      "slot": "evening"
+     }
+    },
     {
      "headline": "Ottawa weighs lifting its Arctic offshore oil and gas ban",
      "score": 5,
@@ -206,47 +217,37 @@
      }
     },
     {
-     "headline": "Bannock County, Idaho overturns its ban on utility-scale renewables",
-     "score": 0,
+     "headline": "The toxic health toll of burning plastic waste",
+     "score": 4,
      "arms": {
-      "lead": "stakes",
+      "lead": "headline",
       "body": "full",
-      "tags": 5,
-      "slot": "morning"
-     }
-    },
-    {
-     "headline": "Union Pacific expands battery-powered locomotives in rail yards in 2027",
-     "score": 0,
-     "arms": {
-      "lead": "number",
-      "body": "short",
       "tags": 3,
-      "slot": "noon"
+      "slot": "morning"
      }
     }
    ]
   },
   "facebook": {
-   "posts": 23,
-   "scored": 12,
-   "avg": 8.9,
+   "posts": 27,
+   "scored": 18,
+   "avg": 9.4,
    "dims": {
     "hook": [
      {
       "arm": "hook",
-      "n": 3,
-      "avg": 10.3
+      "n": 4,
+      "avg": 13
      },
      {
       "arm": "curiosity",
-      "n": 1,
-      "avg": 22
+      "n": 2,
+      "avg": 14.5
      },
      {
       "arm": "number",
-      "n": 4,
-      "avg": 8.5
+      "n": 5,
+      "avg": 10
      },
      {
       "arm": "stakes",
@@ -255,25 +256,25 @@
      },
      {
       "arm": "question",
-      "n": 3,
-      "avg": 5.3
+      "n": 6,
+      "avg": 5.8
      }
     ],
     "ending": [
      {
       "arm": "question",
-      "n": 3,
-      "avg": 14.7
+      "n": 6,
+      "avg": 14.5
      },
      {
       "arm": "cta",
-      "n": 5,
-      "avg": 6.8
+      "n": 7,
+      "avg": 6.3
      },
      {
       "arm": "none",
-      "n": 4,
-      "avg": 7.3
+      "n": 5,
+      "avg": 7.8
      }
     ],
     "tags": [
@@ -286,18 +287,18 @@
     "slot": [
      {
       "arm": "morning",
-      "n": 4,
-      "avg": 10.8
+      "n": 5,
+      "avg": 12.8
      },
      {
       "arm": "noon",
-      "n": 4,
-      "avg": 7.5
+      "n": 7,
+      "avg": 8.4
      },
      {
       "arm": "evening",
-      "n": 4,
-      "avg": 8.5
+      "n": 6,
+      "avg": 7.8
      },
      {
       "arm": "late",
@@ -318,6 +319,16 @@
      }
     },
     {
+     "headline": "The toxic health toll of burning plastic waste",
+     "score": 21,
+     "arms": {
+      "hook": "hook",
+      "ending": "question",
+      "tags": 2,
+      "slot": "morning"
+     }
+    },
+    {
      "headline": "Ottawa weighs lifting its Arctic offshore oil and gas ban",
      "score": 16,
      "arms": {
@@ -326,80 +337,70 @@
       "tags": 3,
       "slot": "evening"
      }
-    },
-    {
-     "headline": "This week, Canada built: 3 wins",
-     "score": 13,
-     "arms": {
-      "hook": "number",
-      "ending": "none",
-      "tags": 0,
-      "slot": "noon"
-     }
     }
    ]
   },
   "instagram": {
-   "posts": 24,
-   "scored": 12,
-   "avg": 0,
+   "posts": 28,
+   "scored": 21,
+   "avg": 0.1,
    "dims": {
     "first": [
      {
       "arm": "headline",
-      "n": 1,
+      "n": 3,
       "avg": 0
      },
      {
       "arm": "hook",
-      "n": 3,
+      "n": 4,
       "avg": 0
      },
      {
       "arm": "curiosity",
-      "n": 3,
+      "n": 4,
       "avg": 0
      },
      {
       "arm": "number",
-      "n": 1,
-      "avg": 0
+      "n": 5,
+      "avg": 0.4
      },
      {
       "arm": "stakes",
-      "n": 4,
+      "n": 5,
       "avg": 0
      }
     ],
     "ending": [
      {
       "arm": "question",
-      "n": 4,
-      "avg": 0
+      "n": 8,
+      "avg": 0.1
      },
      {
       "arm": "save",
-      "n": 3,
+      "n": 5,
       "avg": 0
      },
      {
       "arm": "bio",
-      "n": 5,
-      "avg": 0
+      "n": 8,
+      "avg": 0.1
      }
     ],
     "tags": [
      {
       "arm": "max",
-      "n": 0,
-      "avg": null
+      "n": 2,
+      "avg": 0.5
      }
     ],
     "look": [
      {
       "arm": "dark",
-      "n": 0,
-      "avg": null
+      "n": 2,
+      "avg": 0.5
      },
      {
       "arm": "bright",
@@ -410,17 +411,17 @@
     "slot": [
      {
       "arm": "morning",
-      "n": 4,
-      "avg": 0
+      "n": 8,
+      "avg": 0.3
      },
      {
       "arm": "noon",
-      "n": 3,
+      "n": 5,
       "avg": 0
      },
      {
       "arm": "evening",
-      "n": 5,
+      "n": 8,
       "avg": 0
      },
      {
@@ -432,6 +433,27 @@
    },
    "best": [
     {
+     "headline": "Precision agriculture tech helps African farmers adapt to climate",
+     "score": 1,
+     "arms": {
+      "first": "number",
+      "ending": "bio",
+      "tags": 5,
+      "slot": "morning"
+     }
+    },
+    {
+     "headline": "27 pollutants found downstream of B.C. Elk Valley coal mines",
+     "score": 1,
+     "arms": {
+      "first": "number",
+      "ending": "question",
+      "tags": "max",
+      "look": "dark",
+      "slot": "morning"
+     }
+    },
+    {
      "headline": "This week, Canada built: 3 wins",
      "score": 0,
      "arms": {
@@ -439,26 +461,6 @@
       "ending": "bio",
       "tags": 5,
       "slot": "noon"
-     }
-    },
-    {
-     "headline": "Red Dog zinc mine in Alaska gets the state's largest solar farm",
-     "score": 0,
-     "arms": {
-      "first": "curiosity",
-      "ending": "save",
-      "tags": 5,
-      "slot": "morning"
-     }
-    },
-    {
-     "headline": "Recent reports put Canada on a path toward 5°C of warming",
-     "score": 0,
-     "arms": {
-      "first": "stakes",
-      "ending": "question",
-      "tags": 5,
-      "slot": "morning"
      }
     }
    ]
