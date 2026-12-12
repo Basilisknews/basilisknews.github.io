@@ -1,6 +1,138 @@
 {
- "updated": "2026-12-12T02:31:24.102Z",
+ "updated": "2026-12-12T17:15:46.996Z",
  "reels": [
+  {
+   "day": "2026-12-12",
+   "headline": "U.S. solar passes 300 GW as solar and storage lead 2026 additions",
+   "hook": "Solar and batteries just took over U.S. power growth. What share?",
+   "lines": [
+    "300 GW passed.",
+    "Every state.",
+    "One record year."
+   ],
+   "style": "record",
+   "ig": {
+    "views": 15,
+    "reach": 13,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 1885
+   },
+   "fb": {
+    "post_video_avg_time_watched": 5847,
+    "post_video_view_time": 5847,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 1,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 3,
+    "likes": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "day": "2026-12-12",
+   "headline": "Geely E5 electric SUV lands in Vancouver, Canada pricing due 2027",
+   "hook": "A new Chinese EV just landed in Vancouver. When's the price out?",
+   "lines": [
+    "First ship.",
+    "Compact SUV.",
+    "Price? Secret."
+   ],
+   "style": "reveal",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 126,
+    "likes": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "day": "2026-12-12",
+   "headline": "Alberta grid outlook leans on gas as data centers drive demand to 2050",
+   "hook": "Alberta's data center boom leans on gas. How much solar is coming?",
+   "lines": [
+    "Alberta.",
+    "Data centers.",
+    "To 2050."
+   ],
+   "style": "versus",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "day": "2026-12-12",
+   "headline": "New York Power Authority targets 2.8 GW of battery storage",
+   "hook": "New York wants a fleet of giant batteries. How much power?",
+   "lines": [
+    "New York.",
+    "Public power.",
+    "Batteries. Lots."
+   ],
+   "style": "question",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 1,
+    "likes": 0,
+    "privacy": "public"
+   }
+  },
   {
    "day": "2026-12-11",
    "headline": "Quebec extends Roulez vert EV rebate, $3,000 for EVs under $40,000",
@@ -29,7 +161,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 57,
+    "views": 74,
     "likes": 0,
     "privacy": "public"
    }
@@ -45,24 +177,24 @@
    ],
    "style": "stakes",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 7,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1623
    },
    "fb": {
-    "post_video_avg_time_watched": 0,
-    "post_video_view_time": 0,
-    "blue_reels_play_count": 0,
-    "fb_reels_total_plays": 0,
+    "post_video_avg_time_watched": 7987,
+    "post_video_view_time": 7987,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 1,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
    },
    "yt": {
-    "views": 0,
+    "views": 57,
     "likes": 0,
     "privacy": "public"
    }
@@ -95,7 +227,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 166,
+    "views": 169,
     "likes": 0,
     "privacy": "public"
    }
@@ -210,13 +342,13 @@
    ],
    "style": "record",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 4,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1195
    },
    "fb": {
     "post_video_avg_time_watched": 1947,
@@ -227,7 +359,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 1,
+    "views": 3,
     "likes": 0,
     "privacy": "public"
    }
@@ -326,7 +458,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "privacy": "public"
    }

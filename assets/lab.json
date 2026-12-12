@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-12T02:30:00.751Z",
+ "updated": "2026-12-12T17:15:34.081Z",
  "platforms": {
   "bluesky": {
-   "posts": 28,
-   "scored": 20,
-   "avg": 0.9,
+   "posts": 29,
+   "scored": 23,
+   "avg": 1.5,
    "dims": {
     "hook": [
      {
@@ -24,13 +24,13 @@
      },
      {
       "arm": "stakes",
-      "n": 0,
-      "avg": null
+      "n": 2,
+      "avg": 2.5
      },
      {
       "arm": "headline",
-      "n": 7,
-      "avg": 1.9
+      "n": 8,
+      "avg": 3
      },
      {
       "arm": "question",
@@ -41,8 +41,8 @@
     "tags": [
      {
       "arm": "max",
-      "n": 2,
-      "avg": 4.5
+      "n": 5,
+      "avg": 5
      }
     ],
     "cta": [
@@ -53,15 +53,15 @@
      },
      {
       "arm": "arrow",
-      "n": 12,
-      "avg": 1.3
+      "n": 15,
+      "avg": 2.1
      }
     ],
     "look": [
      {
       "arm": "dark",
-      "n": 1,
-      "avg": 4
+      "n": 4,
+      "avg": 5
      },
      {
       "arm": "bright",
@@ -82,8 +82,8 @@
      },
      {
       "arm": "evening",
-      "n": 3,
-      "avg": 1
+      "n": 6,
+      "avg": 3.2
      },
      {
       "arm": "late",
@@ -93,6 +93,17 @@
     ]
    },
    "best": [
+    {
+     "headline": "U.S. passes 300 GW of solar capacity after 10.4 GW in Q3",
+     "score": 11,
+     "arms": {
+      "hook": "headline",
+      "tags": "max",
+      "cta": "arrow",
+      "look": "dark",
+      "slot": "evening"
+     }
+    },
     {
      "headline": "27 pollutants found downstream of B.C. Elk Valley coal mines",
      "score": 5,
@@ -114,34 +125,24 @@
       "look": "dark",
       "slot": "noon"
      }
-    },
-    {
-     "headline": "This week, Canada built: 3 wins",
-     "score": 3,
-     "arms": {
-      "hook": "headline",
-      "tags": 3,
-      "cta": "arrow",
-      "slot": "noon"
-     }
     }
    ]
   },
   "mastodon": {
-   "posts": 29,
-   "scored": 21,
-   "avg": 1.2,
+   "posts": 30,
+   "scored": 24,
+   "avg": 1,
    "dims": {
     "lead": [
      {
       "arm": "headline",
-      "n": 9,
-      "avg": 2.2
+      "n": 11,
+      "avg": 1.8
      },
      {
       "arm": "hook",
-      "n": 3,
-      "avg": 1.7
+      "n": 4,
+      "avg": 1.3
      },
      {
       "arm": "number",
@@ -157,26 +158,26 @@
     "body": [
      {
       "arm": "short",
-      "n": 9,
-      "avg": 1.8
+      "n": 11,
+      "avg": 1.5
      },
      {
       "arm": "full",
-      "n": 12,
-      "avg": 0.8
+      "n": 13,
+      "avg": 0.7
      }
     ],
     "tags": [
      {
       "arm": "max",
-      "n": 3,
-      "avg": 1
+      "n": 6,
+      "avg": 0.5
      }
     ],
     "slot": [
      {
       "arm": "morning",
-      "n": 11,
+      "n": 12,
       "avg": 0.6
      },
      {
@@ -191,8 +192,8 @@
      },
      {
       "arm": "late",
-      "n": 0,
-      "avg": null
+      "n": 2,
+      "avg": 0
      }
     ]
    },
@@ -230,20 +231,20 @@
    ]
   },
   "facebook": {
-   "posts": 28,
-   "scored": 20,
-   "avg": 9.1,
+   "posts": 32,
+   "scored": 23,
+   "avg": 8.2,
    "dims": {
     "hook": [
      {
       "arm": "hook",
-      "n": 6,
-      "avg": 10.7
+      "n": 7,
+      "avg": 10
      },
      {
       "arm": "curiosity",
-      "n": 2,
-      "avg": 14.5
+      "n": 4,
+      "avg": 7.3
      },
      {
       "arm": "number",
@@ -264,8 +265,8 @@
     "ending": [
      {
       "arm": "question",
-      "n": 7,
-      "avg": 14.1
+      "n": 9,
+      "avg": 11.7
      },
      {
       "arm": "cta",
@@ -274,22 +275,22 @@
      },
      {
       "arm": "none",
-      "n": 5,
-      "avg": 7.8
+      "n": 6,
+      "avg": 6.5
      }
     ],
     "tags": [
      {
       "arm": "max",
-      "n": 2,
-      "avg": 6
+      "n": 5,
+      "avg": 3.6
      }
     ],
     "slot": [
      {
       "arm": "morning",
-      "n": 5,
-      "avg": 12.8
+      "n": 7,
+      "avg": 9.1
      },
      {
       "arm": "noon",
@@ -303,7 +304,7 @@
      },
      {
       "arm": "late",
-      "n": 2,
+      "n": 3,
       "avg": 6
      }
     ]
@@ -342,19 +343,19 @@
    ]
   },
   "instagram": {
-   "posts": 29,
-   "scored": 21,
+   "posts": 33,
+   "scored": 24,
    "avg": 0.1,
    "dims": {
     "first": [
      {
       "arm": "headline",
-      "n": 3,
+      "n": 4,
       "avg": 0
      },
      {
       "arm": "hook",
-      "n": 4,
+      "n": 5,
       "avg": 0
      },
      {
@@ -364,8 +365,8 @@
      },
      {
       "arm": "number",
-      "n": 5,
-      "avg": 0.4
+      "n": 6,
+      "avg": 0.3
      },
      {
       "arm": "stakes",
@@ -376,7 +377,7 @@
     "ending": [
      {
       "arm": "question",
-      "n": 8,
+      "n": 11,
       "avg": 0.1
      },
      {
@@ -393,8 +394,8 @@
     "tags": [
      {
       "arm": "max",
-      "n": 2,
-      "avg": 0.5
+      "n": 5,
+      "avg": 0.2
      }
     ],
     "look": [
@@ -405,15 +406,15 @@
      },
      {
       "arm": "bright",
-      "n": 0,
-      "avg": null
+      "n": 3,
+      "avg": 0
      }
     ],
     "slot": [
      {
       "arm": "morning",
-      "n": 8,
-      "avg": 0.3
+      "n": 10,
+      "avg": 0.2
      },
      {
       "arm": "noon",
@@ -427,8 +428,8 @@
      },
      {
       "arm": "late",
-      "n": 0,
-      "avg": null
+      "n": 1,
+      "avg": 0
      }
     ]
    },
