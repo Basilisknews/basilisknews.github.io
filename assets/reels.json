@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:01:51.034Z",
+ "updated": "2026-12-12T22:46:48.626Z",
  "reels": [
   {
    "key": "450c75b2b4af",
@@ -50,13 +50,13 @@
    ],
    "style": "reveal",
    "ig": {
-    "views": 3,
-    "reach": 2,
+    "views": 4,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1137
+    "ig_reels_avg_watch_time": 1245
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -87,12 +87,12 @@
    "style": "versus",
    "ig": {
     "views": 1,
-    "reach": 0,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 649
    },
    "fb": {
     "post_video_avg_time_watched": 6426,
@@ -168,7 +168,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 4,
+    "views": 49,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -189,12 +189,12 @@
    "bsky": true,
    "ig": {
     "views": 3,
-    "reach": 2,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 553
+    "ig_reels_avg_watch_time": 570
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -205,7 +205,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 3,
+    "views": 34,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -242,8 +242,8 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 123,
-    "likes": 0,
+    "views": 168,
+    "likes": 1,
     "comments": 0,
     "privacy": "public"
    }
@@ -299,13 +299,13 @@
    "ask": "Would you want one in your town?",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1566
+    "ig_reels_avg_watch_time": 2369
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -361,13 +361,13 @@
    "ask": "Should Canada build one next?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1612
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -421,6 +421,99 @@
     "Grid down? Still on."
    ],
    "ask": "Should your town have one?",
+   "bsky": true,
+   "ig": {
+    "views": 3,
+    "reach": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 3016
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "8f87deb9a21a-q",
+   "day": "2026-12-12",
+   "headline": "Maryland power bills could rise $10 to $20 a month from data centers",
+   "kind": "question",
+   "hook": "Should AI data centers raise your power bill? Maryland homes might pay.",
+   "lines": [
+    "Every home.",
+    "Every month.",
+    "AI's power hunger."
+   ],
+   "ask": "Who should pay for data centers?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "7116c68bca97",
+   "day": "2026-12-12",
+   "headline": "DC Circuit rejects DOE bid to overturn Campbell coal plant ruling",
+   "kind": "fact",
+   "hook": "A court just blocked a coal plant rescue. How many plants hang on it?",
+   "lines": [
+    "Appeals court.",
+    "Emergency orders.",
+    "Rejected."
+   ],
+   "style": "stakes",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "03dbf5fd59ac",
+   "day": "2026-12-12",
+   "headline": "Geothermal heating and cooling can cut costs for U.S. schools",
+   "kind": "fact",
+   "hook": "Schools can heat with the ground below. Credits last until?",
+   "lines": [
+    "Schools.",
+    "Cities.",
+    "Underground heat."
+   ],
+   "style": "question",
    "bsky": true,
    "ig": {
     "views": 0,
