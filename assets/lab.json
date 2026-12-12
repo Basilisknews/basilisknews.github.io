@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-11T23:30:00.254Z",
+ "updated": "2026-12-12T02:30:00.751Z",
  "platforms": {
   "bluesky": {
-   "posts": 27,
-   "scored": 19,
-   "avg": 0.7,
+   "posts": 28,
+   "scored": 20,
+   "avg": 0.9,
    "dims": {
     "hook": [
      {
@@ -34,15 +34,15 @@
      },
      {
       "arm": "question",
-      "n": 1,
-      "avg": 0
+      "n": 2,
+      "avg": 2
      }
     ],
     "tags": [
      {
       "arm": "max",
-      "n": 1,
-      "avg": 5
+      "n": 2,
+      "avg": 4.5
      }
     ],
     "cta": [
@@ -53,15 +53,15 @@
      },
      {
       "arm": "arrow",
-      "n": 11,
-      "avg": 1
+      "n": 12,
+      "avg": 1.3
      }
     ],
     "look": [
      {
       "arm": "dark",
-      "n": 0,
-      "avg": null
+      "n": 1,
+      "avg": 4
      },
      {
       "arm": "bright",
@@ -77,8 +77,8 @@
      },
      {
       "arm": "noon",
-      "n": 8,
-      "avg": 0.5
+      "n": 9,
+      "avg": 0.9
      },
      {
       "arm": "evening",
@@ -105,6 +105,17 @@
      }
     },
     {
+     "headline": "Energy Dome CO2 battery in Sardinia stores power for 10 hours",
+     "score": 4,
+     "arms": {
+      "hook": "question",
+      "tags": "max",
+      "cta": "arrow",
+      "look": "dark",
+      "slot": "noon"
+     }
+    },
+    {
      "headline": "This week, Canada built: 3 wins",
      "score": 3,
      "arms": {
@@ -113,21 +124,11 @@
       "cta": "arrow",
       "slot": "noon"
      }
-    },
-    {
-     "headline": "Precision agriculture tech helps African farmers adapt to climate",
-     "score": 3,
-     "arms": {
-      "hook": "headline",
-      "tags": 2,
-      "cta": "none",
-      "slot": "evening"
-     }
     }
    ]
   },
   "mastodon": {
-   "posts": 28,
+   "posts": 29,
    "scored": 21,
    "avg": 1.2,
    "dims": {
@@ -229,15 +230,15 @@
    ]
   },
   "facebook": {
-   "posts": 27,
-   "scored": 18,
-   "avg": 9.4,
+   "posts": 28,
+   "scored": 20,
+   "avg": 9.1,
    "dims": {
     "hook": [
      {
       "arm": "hook",
-      "n": 4,
-      "avg": 13
+      "n": 6,
+      "avg": 10.7
      },
      {
       "arm": "curiosity",
@@ -263,13 +264,13 @@
     "ending": [
      {
       "arm": "question",
-      "n": 6,
-      "avg": 14.5
+      "n": 7,
+      "avg": 14.1
      },
      {
       "arm": "cta",
-      "n": 7,
-      "avg": 6.3
+      "n": 8,
+      "avg": 5.5
      },
      {
       "arm": "none",
@@ -280,8 +281,8 @@
     "tags": [
      {
       "arm": "max",
-      "n": 0,
-      "avg": null
+      "n": 2,
+      "avg": 6
      }
     ],
     "slot": [
@@ -302,8 +303,8 @@
      },
      {
       "arm": "late",
-      "n": 0,
-      "avg": null
+      "n": 2,
+      "avg": 6
      }
     ]
    },
@@ -341,7 +342,7 @@
    ]
   },
   "instagram": {
-   "posts": 28,
+   "posts": 29,
    "scored": 21,
    "avg": 0.1,
    "dims": {

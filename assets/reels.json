@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-11T22:00:08.344Z",
+ "updated": "2026-12-12T02:31:24.102Z",
  "reels": [
+  {
+   "day": "2026-12-11",
+   "headline": "Quebec extends Roulez vert EV rebate, $3,000 for EVs under $40,000",
+   "hook": "Quebec just boosted its rebate on cheap EVs. How much now?",
+   "lines": [
+    "Quebec.",
+    "Under $40,000.",
+    "Gas tax? Down."
+   ],
+   "style": "question",
+   "ig": {
+    "views": 5,
+    "reach": 5,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 917
+   },
+   "fb": {
+    "post_video_avg_time_watched": 1660,
+    "post_video_view_time": 1660,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 1,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 57,
+    "likes": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "day": "2026-12-11",
+   "headline": "Rystad forecasts 159 GW of battery storage and 462 GW of solar in 2027",
+   "hook": "AI data centers are eating America's new power. How much?",
+   "lines": [
+    "Server farms.",
+    "Everywhere.",
+    "Hungry for power."
+   ],
+   "style": "stakes",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "privacy": "public"
+   }
+  },
   {
    "day": "2026-12-10",
    "headline": "Carney sets 2050 deadline for Canada's new climate goals",
@@ -29,7 +95,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 164,
+    "views": 166,
     "likes": 0,
     "privacy": "public"
    }
@@ -62,7 +128,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 40,
+    "views": 41,
     "likes": 0,
     "privacy": "public"
    }
@@ -143,6 +209,15 @@
     "Grid batteries."
    ],
    "style": "record",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
    "fb": {
     "post_video_avg_time_watched": 1947,
     "post_video_view_time": 1947,
@@ -201,13 +276,13 @@
    ],
    "style": "reveal",
    "ig": {
-    "views": 10,
-    "reach": 6,
+    "views": 11,
+    "reach": 11,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 820
+    "ig_reels_avg_watch_time": 681
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -218,7 +293,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "privacy": "public"
    }
