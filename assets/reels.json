@@ -1,9 +1,11 @@
 {
- "updated": "2026-12-12T17:15:46.996Z",
+ "updated": "2026-12-12T20:31:40.164Z",
  "reels": [
   {
+   "key": "450c75b2b4af",
    "day": "2026-12-12",
    "headline": "U.S. solar passes 300 GW as solar and storage lead 2026 additions",
+   "kind": "fact",
    "hook": "Solar and batteries just took over U.S. power growth. What share?",
    "lines": [
     "300 GW passed.",
@@ -12,13 +14,13 @@
    ],
    "style": "record",
    "ig": {
-    "views": 15,
-    "reach": 13,
+    "views": 17,
+    "reach": 15,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1885
+    "ig_reels_avg_watch_time": 1714
    },
    "fb": {
     "post_video_avg_time_watched": 5847,
@@ -29,14 +31,16 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 3,
+    "views": 72,
     "likes": 0,
     "privacy": "public"
    }
   },
   {
+   "key": "e7d2d8739c3a",
    "day": "2026-12-12",
    "headline": "Geely E5 electric SUV lands in Vancouver, Canada pricing due 2027",
+   "kind": "fact",
    "hook": "A new Chinese EV just landed in Vancouver. When's the price out?",
    "lines": [
     "First ship.",
@@ -45,13 +49,13 @@
    ],
    "style": "reveal",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 3,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1137
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -68,8 +72,10 @@
    }
   },
   {
+   "key": "098bb5db0555",
    "day": "2026-12-12",
    "headline": "Alberta grid outlook leans on gas as data centers drive demand to 2050",
+   "kind": "fact",
    "hook": "Alberta's data center boom leans on gas. How much solar is coming?",
    "lines": [
     "Alberta.",
@@ -87,10 +93,10 @@
     "ig_reels_avg_watch_time": 0
    },
    "fb": {
-    "post_video_avg_time_watched": 0,
-    "post_video_view_time": 0,
-    "blue_reels_play_count": 0,
-    "fb_reels_total_plays": 0,
+    "post_video_avg_time_watched": 6426,
+    "post_video_view_time": 6426,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 1,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
    },
@@ -101,8 +107,10 @@
    }
   },
   {
+   "key": "6fde5dea8920",
    "day": "2026-12-12",
    "headline": "New York Power Authority targets 2.8 GW of battery storage",
+   "kind": "fact",
    "hook": "New York wants a fleet of giant batteries. How much power?",
    "lines": [
     "New York.",
@@ -110,6 +118,142 @@
     "Batteries. Lots."
    ],
    "style": "question",
+   "ig": {
+    "views": 2,
+    "reach": 2,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 1145
+   },
+   "fb": {
+    "post_video_avg_time_watched": 5196,
+    "post_video_view_time": 5196,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 1,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 25,
+    "likes": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "a9dbc6e18858",
+   "day": "2026-12-12",
+   "headline": "Idaho Power lines up 200 MW solar and 100 MW storage for 2028 gap",
+   "kind": "fact",
+   "hook": "Idaho is racing a power shortfall with sun and batteries. When?",
+   "lines": [
+    "Near Boise.",
+    "Solar farm.",
+    "Plus batteries."
+   ],
+   "style": "stakes",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 4,
+    "likes": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "e205d398abc7-q",
+   "day": "2026-12-12",
+   "headline": "Quebec extends Roulez vert EV rebate, $3,000 for EVs under $40,000",
+   "kind": "question",
+   "hook": "Would you buy an EV under $40,000? Quebec just sweetened the deal.",
+   "lines": [
+    "Quebec.",
+    "Cheaper EVs.",
+    "Bigger rebate."
+   ],
+   "ask": "Would that get you into an EV?",
+   "bsky": true,
+   "ig": {
+    "views": 2,
+    "reach": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 567
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 3,
+    "likes": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "e7d2d8739c3a-q",
+   "day": "2026-12-12",
+   "headline": "Geely E5 electric SUV lands in Vancouver, Canada pricing due 2027",
+   "kind": "question",
+   "hook": "Would you buy a Chinese EV? One just landed in Vancouver.",
+   "lines": [
+    "First shipment.",
+    "Compact SUV.",
+    "Price? Not yet."
+   ],
+   "ask": "What price would get you in one?",
+   "bsky": true,
+   "ig": {
+    "views": 1,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 14,
+    "likes": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "098bb5db0555-q",
+   "day": "2026-12-12",
+   "headline": "Alberta grid outlook leans on gas as data centers drive demand to 2050",
+   "kind": "question",
+   "hook": "Gas or solar for Alberta's data centers? The grid just picked.",
+   "lines": [
+    "Data centers.",
+    "Demand soars.",
+    "Solar's share?"
+   ],
+   "ask": "Is that enough solar for Alberta?",
+   "bsky": true,
    "ig": {
     "views": 0,
     "reach": 0,
@@ -128,14 +272,140 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 1,
+    "views": 35,
     "likes": 0,
     "privacy": "public"
    }
   },
   {
+   "key": "6fde5dea8920-q",
+   "day": "2026-12-12",
+   "headline": "New York Power Authority targets 2.8 GW of battery storage",
+   "kind": "question",
+   "hook": "Can giant batteries keep New York's lights on? The state is betting big.",
+   "lines": [
+    "New York.",
+    "Public power.",
+    "Huge batteries."
+   ],
+   "ask": "Would you want one in your town?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "a9dbc6e18858-q",
+   "day": "2026-12-12",
+   "headline": "Idaho Power lines up 200 MW solar and 100 MW storage for 2028 gap",
+   "kind": "question",
+   "hook": "Idaho could run short of power. Its fix? Sunshine.",
+   "lines": [
+    "Ada County.",
+    "Solar farm.",
+    "Plus batteries."
+   ],
+   "ask": "Solar or gas to fill the gap?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "c62d039006c8-q",
+   "day": "2026-12-12",
+   "headline": "CATL opens 6.9 GWh battery cell factory in Indonesia",
+   "kind": "question",
+   "hook": "Should Canada build battery factories like this? CATL just opened one.",
+   "lines": [
+    "Indonesia.",
+    "EV cells.",
+    "Grid storage."
+   ],
+   "ask": "Should Canada build one next?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "a759dc5b7aec-q",
+   "day": "2026-12-12",
+   "headline": "Rystad forecasts 159 GW of battery storage and 462 GW of solar in 2027",
+   "kind": "question",
+   "hook": "Is solar unstoppable now? Look at next year's forecast.",
+   "lines": [
+    "Worldwide.",
+    "Next year.",
+    "Solar alone."
+   ],
+   "ask": "Will your roof be part of it?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "e205d398abc7",
    "day": "2026-12-11",
    "headline": "Quebec extends Roulez vert EV rebate, $3,000 for EVs under $40,000",
+   "kind": "fact",
    "hook": "Quebec just boosted its rebate on cheap EVs. How much now?",
    "lines": [
     "Quebec.",
@@ -161,14 +431,16 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 74,
+    "views": 71,
     "likes": 0,
     "privacy": "public"
    }
   },
   {
+   "key": "a759dc5b7aec",
    "day": "2026-12-11",
    "headline": "Rystad forecasts 159 GW of battery storage and 462 GW of solar in 2027",
+   "kind": "fact",
    "hook": "AI data centers are eating America's new power. How much?",
    "lines": [
     "Server farms.",
@@ -194,14 +466,16 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 57,
+    "views": 58,
     "likes": 0,
     "privacy": "public"
    }
   },
   {
+   "key": "631645b87c65",
    "day": "2026-12-10",
    "headline": "Carney sets 2050 deadline for Canada's new climate goals",
+   "kind": "fact",
    "hook": "Carney just set Canada's new climate deadline. How far away is it?",
    "lines": [
     "Ottawa.",
@@ -233,8 +507,10 @@
    }
   },
   {
+   "key": "91a39217d9fc",
    "day": "2026-12-10",
    "headline": "Los Angeles approves $5B commercial waste contracts, RecycLA 2.0",
+   "kind": "fact",
    "hook": "Los Angeles just picked who hauls its business trash. The price? Wild.",
    "lines": [
     "Every business.",
@@ -266,8 +542,10 @@
    }
   },
   {
+   "key": "58b1470deb3b",
    "day": "2026-12-10",
    "headline": "Michigan cleared to spend last $51M on EV chargers off highways",
+   "kind": "fact",
    "hook": "Michigan's EV chargers are moving off the highway. With how much?",
    "lines": [
     "Michigan.",
@@ -299,8 +577,10 @@
    }
   },
   {
+   "key": "86a6eaee82b9",
    "day": "2026-12-10",
    "headline": "Ameren Missouri seeks 675 MW of batteries and 550 MW of solar",
+   "kind": "fact",
    "hook": "Missouri wants more batteries than solar panels. By how much?",
    "lines": [
     "Missouri.",
@@ -332,8 +612,10 @@
    }
   },
   {
+   "key": "aaa1d36dbc82",
    "day": "2026-12-10",
    "headline": "Maine opens first competitive solicitation for 360 MW of batteries",
+   "kind": "fact",
    "hook": "Maine is shopping for its first big grid batteries. How much?",
    "lines": [
     "Maine.",
@@ -342,13 +624,13 @@
    ],
    "style": "record",
    "ig": {
-    "views": 4,
-    "reach": 4,
+    "views": 6,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1195
+    "ig_reels_avg_watch_time": 1041
    },
    "fb": {
     "post_video_avg_time_watched": 1947,
@@ -365,8 +647,10 @@
    }
   },
   {
+   "key": "3895d63ae1c2",
    "day": "2026-12-10",
    "headline": "Pennsylvania Democrats launch 100-day solar strategy",
+   "kind": "fact",
    "hook": "Pennsylvania just launched a solar sprint. How long does it last?",
    "lines": [
     "A Philadelphia school.",
@@ -398,8 +682,10 @@
    }
   },
   {
+   "key": "c758356a079f",
    "day": "2026-12-10",
    "headline": "East Coast states search for a path forward on offshore wind",
+   "kind": "fact",
    "hook": "America's first offshore wind farm is tiny. Count the turbines.",
    "lines": [
     "Rhode Island coast.",
@@ -425,14 +711,16 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 5,
+    "views": 4,
     "likes": 0,
     "privacy": "public"
    }
   },
   {
+   "key": "7e56341c9932",
    "day": "2026-12-10",
    "headline": "Tesla installs 372 Megapacks for 1.4 GWh Dutch grid battery",
+   "kind": "fact",
    "hook": "Tesla is building the Netherlands' biggest battery. Count the boxes.",
    "lines": [
     "A port town.",
@@ -458,14 +746,16 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 1,
+    "views": 3,
     "likes": 0,
     "privacy": "public"
    }
   },
   {
+   "key": "38679689b8e5",
    "day": "2026-12-09",
    "headline": "U.S. passes 300 GW of solar capacity after 10.4 GW in Q3",
+   "kind": "fact",
    "hook": "The U.S. just hit a solar milestone. Big one.",
    "lines": [
     "One quarter.",
@@ -496,8 +786,10 @@
    }
   },
   {
+   "key": "21a12b16f5fe",
    "day": "2026-12-08",
    "headline": "Hydrogen truck completes 1,046 km Vancouver to Calgary test",
+   "kind": "fact",
    "hook": "A truck just crossed the Rockies. The fuel? Hydrogen.",
    "lines": [
     "Vancouver.",
