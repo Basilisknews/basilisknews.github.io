@@ -74,6 +74,30 @@ try { localStorage.setItem('bsk-notrack', '1'); } catch {}
     $('#updated').textContent = `Numbers from ${when(C.updated)}, refreshing live…`;
   } catch {}
 
+  // Social accounts: followers and last-7-day numbers per network (assets/socials.json, written by tools/social-stats.mjs)
+  try {
+    const S = await (await fetch('assets/socials.json', { cache: 'no-store' })).json();
+    const NAMES = { youtube: 'YouTube', instagram: 'Instagram', facebook: 'Facebook', bluesky: 'Bluesky', mastodon: 'Mastodon' };
+    const nets = Object.entries(S.networks);
+    const first = S.history[0] || {}, last = S.history[S.history.length - 1] || {};
+    const growth = (k) => (S.history.length > 1 && first[k] != null && last[k] != null ? last[k] - first[k] : null);
+    const tot = (f) => nets.reduce((n, [, v]) => n + (v.ok ? Number(f(v)) || 0 : 0), 0);
+    const g = (n) => (n == null ? '' : ` <span class="muted small">${n >= 0 ? '+' : ''}${n} since ${esc(S.history[0].day.slice(5))}</span>`);
+    const views = (v) => v.week?.views ?? v.week?.videoViews;
+    const f = (n) => (n == null ? '-' : fmt(n));
+    $('#socials').innerHTML = `<div class="stiles">${[
+      ['Followers, all networks', tot((v) => v.followers)],
+      ['Posts, last 7 days', tot((v) => v.week?.posts)],
+      ['Views, last 7 days', tot(views)],
+      ['Likes, last 7 days', tot((v) => v.week?.likes)],
+      ['Comments, last 7 days', tot((v) => v.week?.comments)],
+    ].map(([k, n]) => `<div class="stile"><span class="eyebrow">${k}</span><strong>${fmt(n)}</strong></div>`).join('')}</div>
+<div class="stable"><table><thead><tr><th>Network</th><th>Followers</th><th>Posts (7 days)</th><th>Views (7 days)</th><th>Reach (7 days)</th><th>Likes</th><th>Comments</th><th>Shares</th><th>Profile visits</th><th>All-time posts</th></tr></thead><tbody>${nets.map(([k, v]) => v.ok
+      ? `<tr><td><a href="${esc(v.url || '#')}" target="_blank" rel="noopener">${NAMES[k] || k}</a> <span class="muted small">${esc(v.name || '')}</span></td><td>${f(v.followers)}${g(growth(k))}</td><td>${f(v.week?.posts)}</td><td>${f(views(v))}</td><td>${f(v.week?.reach)}</td><td>${f(v.week?.likes)}</td><td>${f(v.week?.comments)}</td><td>${f(v.week?.shares ?? v.week?.reposts)}</td><td>${f(v.week?.profileViews)}</td><td>${f(v.posts)}</td></tr>`
+      : `<tr><td>${NAMES[k] || k}</td><td colspan="9" class="muted small">Couldn't read it: ${esc(v.error || '')}</td></tr>`).join('')}</tbody></table></div>
+<p class="muted small">Views: YouTube counts views of this week's Shorts, Instagram all views, Facebook video views. Blank means the network doesn't share that number. Updated ${when(S.updated)}</p>`;
+  } catch {}
+
   // Reels: views, reach, likes and watch time for each daily Reel (assets/reels.json, written by social.js)
   try {
     const R = await (await fetch('assets/reels.json', { cache: 'no-store' })).json();
