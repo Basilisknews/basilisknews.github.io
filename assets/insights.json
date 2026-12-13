@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-13T17:52:53.141Z",
- "sessions": 144,
+ "updated": "2026-12-13T19:59:23.576Z",
+ "sessions": 145,
  "multiPage": 4,
- "newVisitors": 136,
+ "newVisitors": 137,
  "returning": 3,
  "device": {
   "mobile": 40,
-  "desktop": 104
+  "desktop": 105
  },
  "sources": {
   "facebook": 19,
   "instagram": 0,
-  "bluesky": 23,
+  "bluesky": 24,
   "mastodon": 17,
   "google": 1,
   "bing": 0,
@@ -41,136 +41,136 @@
   6,
   2,
   6,
-  5,
+  6,
   8,
   8,
   7,
-  0,
-  0,
+  16,
+  12,
   8,
-  0,
-  0,
-  0,
-  0
+  10,
+  8,
+  3,
+  2
  ],
  "weekdays": [
+  28,
   0,
-  0,
-  0,
-  0,
-  0,
-  0,
-  0
+  11,
+  17,
+  31,
+  17,
+  50
  ],
  "depth": {
-  "25": 0,
-  "50": 0,
-  "75": 0,
-  "100": 0
+  "25": 26,
+  "50": 24,
+  "75": 19,
+  "100": 14
  },
  "dwell": {
-  "0-10": 0,
-  "10-30": 0,
-  "30-60": 0,
-  "60-120": 0,
+  "0-10": 25,
+  "10-30": 11,
+  "30-60": 5,
+  "60-120": 1,
   "120+": 0
  },
  "nextStory": 0,
  "topics": {
   "Energy": {
-   "seen": 0,
+   "seen": 3,
    "clicked": 0,
-   "reads": 0,
-   "engaged": 0,
-   "rate": null,
-   "engagedShare": null
+   "reads": 66,
+   "engaged": 3,
+   "rate": 0,
+   "engagedShare": 5
   },
   "Transport": {
-   "seen": 0,
+   "seen": 3,
    "clicked": 0,
-   "reads": 0,
-   "engaged": 0,
-   "rate": null,
-   "engagedShare": null
+   "reads": 33,
+   "engaged": 3,
+   "rate": 0,
+   "engagedShare": 9
   },
   "Cities": {
    "seen": 0,
    "clicked": 0,
-   "reads": 0,
+   "reads": 3,
    "engaged": 0,
    "rate": null,
-   "engagedShare": null
+   "engagedShare": 0
   },
   "Nature": {
-   "seen": 0,
+   "seen": 2,
    "clicked": 0,
-   "reads": 0,
+   "reads": 1,
    "engaged": 0,
-   "rate": null,
-   "engagedShare": null
+   "rate": 0,
+   "engagedShare": 0
   },
   "Policy": {
-   "seen": 0,
+   "seen": 2,
    "clicked": 0,
-   "reads": 0,
+   "reads": 9,
    "engaged": 0,
-   "rate": null,
-   "engagedShare": null
+   "rate": 0,
+   "engagedShare": 0
   },
   "Business": {
-   "seen": 0,
+   "seen": 1,
    "clicked": 0,
-   "reads": 0,
+   "reads": 17,
    "engaged": 0,
-   "rate": null,
-   "engagedShare": null
+   "rate": 0,
+   "engagedShare": 0
   },
   "Science": {
    "seen": 0,
    "clicked": 0,
-   "reads": 0,
+   "reads": 2,
    "engaged": 0,
    "rate": null,
-   "engagedShare": null
+   "engagedShare": 0
   }
  },
  "positions": {
   "1": {
-   "seen": 0,
+   "seen": 2,
    "clicked": 0,
-   "rate": null
+   "rate": 0
   },
   "2": {
-   "seen": 0,
+   "seen": 1,
    "clicked": 0,
-   "rate": null
+   "rate": 0
   },
   "3": {
-   "seen": 0,
+   "seen": 2,
    "clicked": 0,
-   "rate": null
+   "rate": 0
   },
   "4-6": {
-   "seen": 0,
+   "seen": 3,
    "clicked": 0,
-   "rate": null
+   "rate": 0
   },
   "7-9": {
-   "seen": 0,
+   "seen": 1,
    "clicked": 0,
-   "rate": null
+   "rate": 0
   },
   "10+": {
-   "seen": 0,
+   "seen": 1,
    "clicked": 0,
-   "rate": null
+   "rate": 0
   }
  },
  "feedTest": {
   "ranked": {
-   "seen": 0,
+   "seen": 8,
    "clicked": 0,
-   "rate": null
+   "rate": 0
   },
   "latest": {
    "seen": 0,
@@ -179,9 +179,9 @@
   }
  },
  "bestHours": [
+  17,
   8,
-  7,
-  3
+  18
  ],
  "topStories": [],
  "bottomStories": []

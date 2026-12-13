@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:47:11.056Z",
+ "updated": "2026-12-13T20:02:10.757Z",
  "reels": [
   {
    "key": "0d72203b2789-q",
@@ -89,13 +89,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 4,
-    "reach": 4,
+    "views": 6,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1924
+    "ig_reels_avg_watch_time": 1804
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -126,13 +126,13 @@
    "ask": "Real fix or expensive detour?",
    "bsky": true,
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 4,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 678
+    "ig_reels_avg_watch_time": 725
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -158,12 +158,12 @@
    "bsky": true,
    "ig": {
     "views": 17,
-    "reach": 15,
+    "reach": 16,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2601
+    "ig_reels_avg_watch_time": 2630
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -220,12 +220,12 @@
    "bsky": true,
    "ig": {
     "views": 5,
-    "reach": 2,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1061
+    "ig_reels_avg_watch_time": 1157
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -250,13 +250,13 @@
    "ask": "Is your state keeping up?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 532
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -312,13 +312,13 @@
    "ask": "Would you trust it?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1073
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -343,13 +343,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 640
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -372,6 +372,130 @@
     "Kids breathing it."
    ],
    "ask": "Should dairies face tougher rules?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "905916dd9857-q",
+   "day": "2026-12-13",
+   "headline": "New South Wales picks 7.1GW of renewables and 12.3GWh storage in record tenders",
+   "kind": "question",
+   "hook": "Should Canada copy this? An Aussie state just bought record storage.",
+   "lines": [
+    "New South Wales.",
+    "Long-lasting batteries.",
+    "Record round."
+   ],
+   "ask": "Should Canada copy this?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "2ec6c9f60985",
+   "day": "2026-12-13",
+   "headline": "Wrightbus lists new battery supplier a year after 43 hydrogen buses withdrawn",
+   "kind": "fact",
+   "hook": "A town just lost a whole fleet of hydrogen buses. How many?",
+   "lines": [
+    "Crawley.",
+    "Parked.",
+    "New supplier now."
+   ],
+   "style": "stakes",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "07fa5af3816f-q",
+   "day": "2026-12-13",
+   "headline": "SpaceX solar cell factory in Bastrop, Texas could reach 30 GW by 2031",
+   "kind": "question",
+   "hook": "Rockets to solar panels? SpaceX just ordered the factory gear.",
+   "lines": [
+    "Texas.",
+    "New cell tech.",
+    "Line one."
+   ],
+   "ask": "Would you buy SpaceX solar?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "e347d3dc013e",
+   "day": "2026-12-13",
+   "headline": "51% of U.S. commercial and industrial firms plan onsite power, Bloom survey finds",
+   "kind": "fact",
+   "hook": "Companies are done waiting for the grid. How many now?",
+   "lines": [
+    "Factories.",
+    "Offices.",
+    "Their own power."
+   ],
+   "style": "stakes",
    "bsky": true,
    "ig": {
     "views": 0,
@@ -529,7 +653,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 44,
+    "views": 43,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -558,7 +682,7 @@
     "ig_reels_avg_watch_time": 1560
    },
    "yt": {
-    "views": 59,
+    "views": 57,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -578,13 +702,13 @@
    "ask": "Would that get you into an EV?",
    "bsky": true,
    "ig": {
-    "views": 8,
-    "reach": 7,
+    "views": 10,
+    "reach": 8,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1643
+    "ig_reels_avg_watch_time": 1617
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -595,7 +719,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 46,
+    "views": 47,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -632,7 +756,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 211,
+    "views": 208,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -690,12 +814,12 @@
    "bsky": true,
    "ig": {
     "views": 13,
-    "reach": 8,
+    "reach": 9,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2561
+    "ig_reels_avg_watch_time": 2577
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -720,13 +844,13 @@
    "ask": "Solar or gas to fill the gap?",
    "bsky": true,
    "ig": {
-    "views": 10,
-    "reach": 10,
+    "views": 14,
+    "reach": 14,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1479
+    "ig_reels_avg_watch_time": 1240
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -813,13 +937,13 @@
    "ask": "Should your town have one?",
    "bsky": true,
    "ig": {
-    "views": 53,
-    "reach": 50,
+    "views": 55,
+    "reach": 52,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2224
+    "ig_reels_avg_watch_time": 2207
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -1053,9 +1177,9 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 107,
+    "views": 124,
     "likes": 0,
-    "comments": 1,
+    "comments": 2,
     "privacy": "public"
    }
   },
@@ -1073,13 +1197,13 @@
    "style": "versus",
    "bsky": true,
    "ig": {
-    "views": 4,
-    "reach": 4,
+    "views": 7,
+    "reach": 7,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1118
+    "ig_reels_avg_watch_time": 1064
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -1090,7 +1214,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 77,
+    "views": 67,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1110,13 +1234,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 20,
-    "reach": 19,
+    "views": 21,
+    "reach": 21,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1908
+    "ig_reels_avg_watch_time": 2006
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -1164,7 +1288,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 66,
+    "views": 62,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1201,7 +1325,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 64,
+    "views": 65,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1221,12 +1345,12 @@
    "style": "reveal",
    "ig": {
     "views": 17,
-    "reach": 14,
+    "reach": 15,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 5250
+    "ig_reels_avg_watch_time": 4948
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -1237,7 +1361,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 56,
+    "views": 58,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
