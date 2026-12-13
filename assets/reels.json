@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:32:34.420Z",
+ "updated": "2026-12-13T17:47:11.056Z",
  "reels": [
   {
    "key": "0d72203b2789-q",
@@ -32,7 +32,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 2,
+    "views": 73,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -90,12 +90,12 @@
    "bsky": true,
    "ig": {
     "views": 4,
-    "reach": 3,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1980
+    "ig_reels_avg_watch_time": 1924
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -106,7 +106,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 3,
+    "views": 28,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -126,13 +126,13 @@
    "ask": "Real fix or expensive detour?",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 563
+    "ig_reels_avg_watch_time": 678
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -157,13 +157,13 @@
    "ask": "Hydrogen or battery buses?",
    "bsky": true,
    "ig": {
-    "views": 9,
-    "reach": 7,
+    "views": 17,
+    "reach": 15,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 3363
+    "ig_reels_avg_watch_time": 2601
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -188,13 +188,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1244
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -219,13 +219,13 @@
    "ask": "Grid or make your own?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 5,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1061
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -248,6 +248,130 @@
     "Texas deals."
    ],
    "ask": "Is your state keeping up?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "b3f9b6b30d8c-q",
+   "day": "2026-12-13",
+   "headline": "Trump signs BAAJA into law as storage, renewables and oil all claim wins",
+   "kind": "question",
+   "hook": "Can one law please everyone? Batteries and oil both say they won.",
+   "lines": [
+    "Signed.",
+    "Batteries cheer.",
+    "Oil cheers too."
+   ],
+   "ask": "Who really won?",
+   "bsky": true,
+   "ig": {
+    "views": 1,
+    "reach": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 586
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "22305bd14621-q",
+   "day": "2026-12-13",
+   "headline": "Texas draft permits would let treated oilfield wastewater into Pecos River",
+   "kind": "question",
+   "hook": "Treated oil waste in a river? Texas just drafted the permits.",
+   "lines": [
+    "Pecos River.",
+    "Oilfield water.",
+    "Treated first."
+   ],
+   "ask": "Would you trust it?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "8b2d2065149b",
+   "day": "2026-12-13",
+   "headline": "Google-backed Broadwing gas plant with carbon capture starts construction in Illinois",
+   "kind": "fact",
+   "hook": "Google just backed a gas plant that traps its own carbon. How big?",
+   "lines": [
+    "Decatur, Illinois.",
+    "Gas plus capture.",
+    "Shovels in."
+   ],
+   "style": "question",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "fb5bcc1ff661-q",
+   "day": "2026-12-13",
+   "headline": "Are California dairy factory farms skirting air pollution laws?",
+   "kind": "question",
+   "hook": "Is your milk worth this air? A California town is asking.",
+   "lines": [
+    "Pixley.",
+    "Dairy country.",
+    "Kids breathing it."
+   ],
+   "ask": "Should dairies face tougher rules?",
    "bsky": true,
    "ig": {
     "views": 0,
@@ -388,13 +512,13 @@
    ],
    "style": "question",
    "ig": {
-    "views": 5,
-    "reach": 5,
+    "views": 6,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 983
+    "ig_reels_avg_watch_time": 922
    },
    "fb": {
     "post_video_avg_time_watched": 5196,
@@ -425,13 +549,13 @@
    "style": "stakes",
    "bsky": true,
    "ig": {
-    "views": 4,
-    "reach": 4,
+    "views": 5,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1703
+    "ig_reels_avg_watch_time": 1560
    },
    "yt": {
     "views": 59,
@@ -454,13 +578,13 @@
    "ask": "Would that get you into an EV?",
    "bsky": true,
    "ig": {
-    "views": 7,
-    "reach": 6,
+    "views": 8,
+    "reach": 7,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1787
+    "ig_reels_avg_watch_time": 1643
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -508,7 +632,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 208,
+    "views": 211,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -545,7 +669,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 78,
+    "views": 79,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -565,7 +689,7 @@
    "ask": "Would you want one in your town?",
    "bsky": true,
    "ig": {
-    "views": 10,
+    "views": 13,
     "reach": 8,
     "likes": 0,
     "comments": 0,
@@ -596,13 +720,13 @@
    "ask": "Solar or gas to fill the gap?",
    "bsky": true,
    "ig": {
-    "views": 9,
-    "reach": 9,
+    "views": 10,
+    "reach": 10,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1570
+    "ig_reels_avg_watch_time": 1479
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -689,13 +813,13 @@
    "ask": "Should your town have one?",
    "bsky": true,
    "ig": {
-    "views": 52,
-    "reach": 48,
+    "views": 53,
+    "reach": 50,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2289
+    "ig_reels_avg_watch_time": 2224
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -892,7 +1016,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 58,
+    "views": 59,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -912,13 +1036,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 12,
-    "reach": 10,
+    "views": 13,
+    "reach": 12,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1970
+    "ig_reels_avg_watch_time": 1996
    },
    "fb": {
     "post_video_avg_time_watched": 6933,
@@ -929,7 +1053,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 88,
+    "views": 107,
     "likes": 0,
     "comments": 1,
     "privacy": "public"
@@ -966,7 +1090,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 76,
+    "views": 77,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -986,13 +1110,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 19,
-    "reach": 17,
+    "views": 20,
+    "reach": 19,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2030
+    "ig_reels_avg_watch_time": 1908
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -1003,7 +1127,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 24,
+    "views": 25,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1040,7 +1164,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 65,
+    "views": 66,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1077,7 +1201,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 52,
+    "views": 64,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1096,13 +1220,13 @@
    ],
    "style": "reveal",
    "ig": {
-    "views": 15,
-    "reach": 13,
+    "views": 17,
+    "reach": 14,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 5544
+    "ig_reels_avg_watch_time": 5250
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -1473,7 +1597,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 8,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public"

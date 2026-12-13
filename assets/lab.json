@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-13T16:02:49.713Z",
+ "updated": "2026-12-13T17:45:00.481Z",
  "platforms": {
   "bluesky": {
-   "posts": 35,
+   "posts": 36,
    "scored": 24,
    "avg": 1.6,
    "dims": {
@@ -129,7 +129,7 @@
    ]
   },
   "mastodon": {
-   "posts": 36,
+   "posts": 37,
    "scored": 25,
    "avg": 1.2,
    "dims": {
@@ -231,7 +231,7 @@
    ]
   },
   "facebook": {
-   "posts": 35,
+   "posts": 36,
    "scored": 24,
    "avg": 7.8,
    "dims": {
