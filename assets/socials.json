@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T13:39:55.710Z",
+ "updated": "2026-12-13T15:47:37.102Z",
  "networks": {
   "youtube": {
    "ok": true,
@@ -11,7 +11,7 @@
    "totalViews": 937,
    "week": {
     "posts": 29,
-    "views": 1419,
+    "views": 1549,
     "likes": 2,
     "comments": 1
    }
@@ -22,13 +22,13 @@
    "url": "https://www.instagram.com/basilisknews/",
    "followers": 1,
    "followersLabel": "followers",
-   "posts": 89,
+   "posts": 93,
    "week": {
-    "posts": 82,
+    "posts": 84,
     "likes": 8,
     "comments": 0,
-    "reach": 353,
-    "views": 468,
+    "reach": 384,
+    "views": 504,
     "profileViews": 0
    }
   },
@@ -39,8 +39,8 @@
    "followers": 1,
    "followersLabel": "followers",
    "week": {
-    "posts": 117,
-    "likes": 30,
+    "posts": 123,
+    "likes": 28,
     "comments": 0,
     "shares": 0,
     "profileViews": 0,
@@ -53,10 +53,10 @@
    "url": "https://bsky.app/profile/basilisknews.bsky.social",
    "followers": 5,
    "followersLabel": "followers",
-   "posts": 80,
+   "posts": 84,
    "week": {
-    "posts": 65,
-    "likes": 43,
+    "posts": 67,
+    "likes": 44,
     "reposts": 6,
     "comments": 10
    }
@@ -67,11 +67,11 @@
    "url": "https://mastodon.social/@Basilisknews",
    "followers": 2,
    "followersLabel": "followers",
-   "posts": 59,
+   "posts": 63,
    "week": {
     "posts": 40,
-    "likes": 9,
-    "reposts": 11,
+    "likes": 7,
+    "reposts": 10,
     "comments": 2
    }
   }
