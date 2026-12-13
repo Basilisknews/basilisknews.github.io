@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:46:48.626Z",
+ "updated": "2026-12-13T01:01:31.749Z",
  "reels": [
   {
    "key": "450c75b2b4af",
@@ -50,13 +50,13 @@
    ],
    "style": "reveal",
    "ig": {
-    "views": 4,
-    "reach": 3,
+    "views": 5,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1245
+    "ig_reels_avg_watch_time": 1071
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -67,7 +67,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 143,
+    "views": 146,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -139,7 +139,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 25,
+    "views": 38,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -168,7 +168,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 49,
+    "views": 52,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -188,13 +188,13 @@
    "ask": "Would that get you into an EV?",
    "bsky": true,
    "ig": {
-    "views": 3,
-    "reach": 3,
+    "views": 4,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 570
+    "ig_reels_avg_watch_time": 1112
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -205,7 +205,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 34,
+    "views": 28,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -242,7 +242,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 168,
+    "views": 166,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -263,7 +263,7 @@
    "bsky": true,
    "ig": {
     "views": 0,
-    "reach": 0,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -279,7 +279,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 35,
+    "views": 75,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -361,13 +361,13 @@
    "ask": "Should Canada build one next?",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 7,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1612
+    "ig_reels_avg_watch_time": 3653
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -423,13 +423,13 @@
    "ask": "Should your town have one?",
    "bsky": true,
    "ig": {
-    "views": 3,
-    "reach": 1,
+    "views": 9,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 3016
+    "ig_reels_avg_watch_time": 3766
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -454,13 +454,13 @@
    "ask": "Who should pay for data centers?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 5651
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -485,6 +485,130 @@
    "style": "stakes",
    "bsky": true,
    "ig": {
+    "views": 1,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 5377,
+    "post_video_view_time": 5377,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 1,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "03dbf5fd59ac",
+   "day": "2026-12-12",
+   "headline": "Geothermal heating and cooling can cut costs for U.S. schools",
+   "kind": "fact",
+   "hook": "Schools can heat with the ground below. Credits last until?",
+   "lines": [
+    "Schools.",
+    "Cities.",
+    "Underground heat."
+   ],
+   "style": "question",
+   "bsky": true,
+   "ig": {
+    "views": 1,
+    "reach": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 6556
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "c62d039006c8",
+   "day": "2026-12-12",
+   "headline": "CATL opens 6.9 GWh battery cell factory in Indonesia",
+   "kind": "fact",
+   "hook": "CATL just opened a giant battery factory in Indonesia. How big?",
+   "lines": [
+    "Indonesia.",
+    "EVs.",
+    "Grid batteries."
+   ],
+   "style": "question",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 1938,
+    "post_video_view_time": 1938,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 1,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "d6ecf332a3c4",
+   "day": "2026-12-12",
+   "headline": "Adex Groep converts 160 tonne demolition excavator to electric",
+   "kind": "fact",
+   "hook": "A giant wrecking machine now runs on electricity. How heavy is it?",
+   "lines": [
+    "Netherlands.",
+    "Old Caterpillar.",
+    "Plugged in."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "ig": {
+    "views": 3,
+    "reach": 3,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 1282
+   },
+   "fb": {
+    "post_video_avg_time_watched": 5090,
+    "post_video_view_time": 5090,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 1,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "7d5b592ce05c",
+   "day": "2026-12-12",
+   "headline": "Thompson Rivers University opens low-carbon district energy system",
+   "kind": "fact",
+   "hook": "A B.C. campus just opened a low-carbon powerhouse. Its deadline?",
+   "lines": [
+    "Kamloops.",
+    "One campus.",
+    "Zero carbon."
+   ],
+   "style": "stakes",
+   "bsky": true,
+   "ig": {
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -500,18 +624,24 @@
     "fb_reels_total_plays": 0,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
+   },
+   "yt": {
+    "views": 19,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
    }
   },
   {
-   "key": "03dbf5fd59ac",
+   "key": "5728e4dbe9f2",
    "day": "2026-12-12",
-   "headline": "Geothermal heating and cooling can cut costs for U.S. schools",
+   "headline": "Lithium-ion battery recycling plant opens in Israel",
    "kind": "fact",
-   "hook": "Schools can heat with the ground below. Credits last until?",
+   "hook": "Israel just opened a plant that eats old batteries. How much?",
    "lines": [
-    "Schools.",
-    "Cities.",
-    "Underground heat."
+    "Old EV packs.",
+    "Shredded.",
+    "Reused."
    ],
    "style": "question",
    "bsky": true,
@@ -531,6 +661,12 @@
     "fb_reels_total_plays": 0,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
    }
   },
   {
@@ -762,13 +898,13 @@
    ],
    "style": "record",
    "ig": {
-    "views": 6,
-    "reach": 6,
+    "views": 8,
+    "reach": 8,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1041
+    "ig_reels_avg_watch_time": 974
    },
    "fb": {
     "post_video_avg_time_watched": 1947,
