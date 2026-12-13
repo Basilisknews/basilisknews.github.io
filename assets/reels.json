@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:56:46.553Z",
+ "updated": "2026-12-13T04:01:42.481Z",
  "reels": [
   {
    "key": "450c75b2b4af",
@@ -67,7 +67,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 146,
+    "views": 147,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -139,7 +139,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 38,
+    "views": 40,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -168,7 +168,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 56,
+    "views": 58,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -205,7 +205,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 42,
+    "views": 41,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -242,7 +242,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 199,
+    "views": 204,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -262,7 +262,7 @@
    "ask": "Is that enough solar for Alberta?",
    "bsky": true,
    "ig": {
-    "views": 1,
+    "views": 2,
     "reach": 2,
     "likes": 0,
     "comments": 0,
@@ -279,7 +279,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 69,
+    "views": 76,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -299,13 +299,13 @@
    "ask": "Would you want one in your town?",
    "bsky": true,
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2369
+    "ig_reels_avg_watch_time": 1886
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -424,12 +424,12 @@
    "bsky": true,
    "ig": {
     "views": 17,
-    "reach": 14,
+    "reach": 15,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 3143
+    "ig_reels_avg_watch_time": 2980
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -485,7 +485,7 @@
    "style": "stakes",
    "bsky": true,
    "ig": {
-    "views": 1,
+    "views": 2,
     "reach": 1,
     "likes": 0,
     "comments": 0,
@@ -516,13 +516,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 6556
+    "ig_reels_avg_watch_time": 3678
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -578,13 +578,13 @@
    "style": "reveal",
    "bsky": true,
    "ig": {
-    "views": 12,
-    "reach": 11,
+    "views": 15,
+    "reach": 13,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 4284
+    "ig_reels_avg_watch_time": 3754
    },
    "fb": {
     "post_video_avg_time_watched": 5090,
@@ -609,7 +609,7 @@
    "style": "stakes",
    "bsky": true,
    "ig": {
-    "views": 4,
+    "views": 5,
     "reach": 4,
     "likes": 0,
     "comments": 0,
@@ -626,7 +626,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 23,
+    "views": 45,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -646,13 +646,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 2,
-    "reach": 1,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 4371
+    "ig_reels_avg_watch_time": 2346
    },
    "fb": {
     "post_video_avg_time_watched": 6933,
@@ -663,7 +663,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 30,
+    "views": 39,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -720,13 +720,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 893
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -737,7 +737,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 8,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -756,6 +756,79 @@
    ],
    "style": "reveal",
    "bsky": true,
+   "ig": {
+    "views": 1,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 9,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "41998fb26004",
+   "day": "2026-12-12",
+   "headline": "Hyundai Nexo hydrogen car sets 912-mile range record, beating Toyota",
+   "kind": "fact",
+   "hook": "A hydrogen SUV just beat Toyota's record. How far did it go?",
+   "lines": [
+    "One tank.",
+    "No stops.",
+    "Guinness watching."
+   ],
+   "style": "record",
+   "bsky": true,
+   "ig": {
+    "views": 15,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 4,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "812d3172a362",
+   "day": "2026-12-12",
+   "headline": "Germany's hydrogen truck exit: working station draws zero bids",
+   "kind": "fact",
+   "hook": "A working hydrogen station went up for sale. Nobody bid.",
+   "lines": [
+    "Northern Germany.",
+    "Serviced. Working.",
+    "Buyer must haul it away."
+   ],
+   "style": "reveal",
    "ig": {
     "views": 0,
     "reach": 0,
@@ -846,7 +919,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 48,
+    "views": 49,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1134,7 +1207,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
