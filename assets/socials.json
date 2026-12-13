@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:59:12.730Z",
+ "updated": "2026-12-13T22:06:57.733Z",
  "networks": {
   "youtube": {
    "ok": true,
@@ -11,7 +11,7 @@
    "totalViews": 1418,
    "week": {
     "posts": 29,
-    "views": 1635,
+    "views": 1607,
     "likes": 2,
     "comments": 2
    }
@@ -22,13 +22,13 @@
    "url": "https://www.instagram.com/basilisknews/",
    "followers": 1,
    "followersLabel": "followers",
-   "posts": 102,
+   "posts": 107,
    "week": {
-    "posts": 90,
+    "posts": 94,
     "likes": 8,
     "comments": 0,
-    "reach": 411,
-    "views": 555,
+    "reach": 443,
+    "views": 600,
     "profileViews": 0
    }
   },
@@ -39,7 +39,7 @@
    "followers": 1,
    "followersLabel": "followers",
    "week": {
-    "posts": 137,
+    "posts": 146,
     "likes": 26,
     "comments": 0,
     "shares": 0,
@@ -53,9 +53,9 @@
    "url": "https://bsky.app/profile/basilisknews.bsky.social",
    "followers": 5,
    "followersLabel": "followers",
-   "posts": 95,
+   "posts": 100,
    "week": {
-    "posts": 73,
+    "posts": 77,
     "likes": 50,
     "reposts": 6,
     "comments": 12
@@ -70,7 +70,7 @@
    "posts": 66,
    "week": {
     "posts": 40,
-    "likes": 7,
+    "likes": 8,
     "reposts": 8,
     "comments": 2
    }

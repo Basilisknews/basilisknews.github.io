@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:02:10.757Z",
+ "updated": "2026-12-13T22:02:21.814Z",
  "reels": [
   {
    "key": "0d72203b2789-q",
@@ -106,7 +106,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 28,
+    "views": 29,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -126,13 +126,13 @@
    "ask": "Real fix or expensive detour?",
    "bsky": true,
    "ig": {
-    "views": 4,
-    "reach": 4,
+    "views": 7,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 725
+    "ig_reels_avg_watch_time": 1650
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -281,13 +281,13 @@
    "ask": "Who really won?",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 6,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 586
+    "ig_reels_avg_watch_time": 1492
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -405,13 +405,13 @@
    "ask": "Should Canada copy this?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 3,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 7748
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -436,13 +436,13 @@
    "style": "stakes",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 4,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 5742
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -516,6 +516,130 @@
    }
   },
   {
+   "key": "516e7f2d96fc-q",
+   "day": "2026-12-13",
+   "headline": "Nissan invests $1.4 billion in Tennessee and Mississippi plants, no EVs",
+   "kind": "question",
+   "hook": "Gas V6 or EV? Nissan just picked one with its money.",
+   "lines": [
+    "New Xterra.",
+    "Gas engines.",
+    "Hybrids too."
+   ],
+   "ask": "Did Nissan pick right?",
+   "bsky": true,
+   "ig": {
+    "views": 11,
+    "reach": 7,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 4598
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "905916dd9857",
+   "day": "2026-12-13",
+   "headline": "New South Wales picks 7.1GW of renewables and 12.3GWh storage in record tenders",
+   "kind": "fact",
+   "hook": "One Aussie state just picked a record load of clean power. How much?",
+   "lines": [
+    "New South Wales.",
+    "Wind and sun.",
+    "Big batteries too."
+   ],
+   "style": "record",
+   "bsky": true,
+   "ig": {
+    "views": 2,
+    "reach": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 2083
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "07fa5af3816f",
+   "day": "2026-12-13",
+   "headline": "SpaceX solar cell factory in Bastrop, Texas could reach 30 GW by 2031",
+   "kind": "fact",
+   "hook": "SpaceX is now building solar cells in Texas. How big by 2031?",
+   "lines": [
+    "Bastrop, Texas.",
+    "First line.",
+    "Then way more."
+   ],
+   "style": "question",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "18c1ec150e06",
+   "day": "2026-12-13",
+   "headline": "America's first offshore wind project marks 10 years of power",
+   "kind": "fact",
+   "hook": "America's first ocean wind farm is still spinning. How long now?",
+   "lines": [
+    "Out at sea.",
+    "Salt. Storms.",
+    "Still turning."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
    "key": "450c75b2b4af",
    "day": "2026-12-12",
    "headline": "U.S. solar passes 300 GW as solar and storage lead 2026 additions",
@@ -545,7 +669,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 72,
+    "views": 67,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -581,7 +705,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 160,
+    "views": 157,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -793,7 +917,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 79,
+    "views": 78,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -937,13 +1061,13 @@
    "ask": "Should your town have one?",
    "bsky": true,
    "ig": {
-    "views": 55,
-    "reach": 52,
+    "views": 70,
+    "reach": 66,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2207
+    "ig_reels_avg_watch_time": 2042
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -968,13 +1092,13 @@
    "ask": "Who should pay for data centers?",
    "bsky": true,
    "ig": {
-    "views": 8,
-    "reach": 8,
+    "views": 9,
+    "reach": 9,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1958
+    "ig_reels_avg_watch_time": 2158
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -1140,7 +1264,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 59,
+    "views": 56,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1160,13 +1284,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 13,
-    "reach": 12,
+    "views": 14,
+    "reach": 13,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1996
+    "ig_reels_avg_watch_time": 2018
    },
    "fb": {
     "post_video_avg_time_watched": 6933,
@@ -1197,13 +1321,13 @@
    "style": "versus",
    "bsky": true,
    "ig": {
-    "views": 7,
-    "reach": 7,
+    "views": 8,
+    "reach": 8,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1064
+    "ig_reels_avg_watch_time": 1033
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -1251,7 +1375,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 25,
+    "views": 23,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1288,7 +1412,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 62,
+    "views": 64,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1325,7 +1449,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 65,
+    "views": 68,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1344,13 +1468,13 @@
    ],
    "style": "reveal",
    "ig": {
-    "views": 17,
-    "reach": 15,
+    "views": 18,
+    "reach": 16,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 4948
+    "ig_reels_avg_watch_time": 5188
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -1361,7 +1485,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 58,
+    "views": 55,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
