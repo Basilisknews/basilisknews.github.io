@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-13T09:32:28.705Z",
- "sessions": 129,
+ "updated": "2026-12-13T13:40:10.382Z",
+ "sessions": 135,
  "multiPage": 2,
- "newVisitors": 123,
+ "newVisitors": 129,
  "returning": 1,
  "device": {
   "mobile": 31,
-  "desktop": 98
+  "desktop": 104
  },
  "sources": {
   "facebook": 19,
   "instagram": 0,
   "bluesky": 16,
-  "mastodon": 15,
-  "google": 0,
+  "mastodon": 16,
+  "google": 1,
   "bing": 0,
   "duckduckgo": 0,
   "x": 0,
   "reddit": 0,
   "linkedin": 0,
-  "youtube": 59,
+  "youtube": 63,
   "groups": 0,
   "shares": 2,
   "ads": 0,
@@ -32,10 +32,10 @@
   1,
   2,
   9,
-  1,
   4,
-  3,
-  7,
+  6,
+  4,
+  9,
   11,
   8,
   5,
@@ -54,7 +54,7 @@
   2
  ],
  "weekdays": [
-  10,
+  18,
   0,
   11,
   17,
@@ -80,7 +80,7 @@
   "Energy": {
    "seen": 0,
    "clicked": 0,
-   "reads": 61,
+   "reads": 62,
    "engaged": 3,
    "rate": null,
    "engagedShare": 5
@@ -88,7 +88,7 @@
   "Transport": {
    "seen": 1,
    "clicked": 0,
-   "reads": 28,
+   "reads": 30,
    "engaged": 2,
    "rate": 0,
    "engagedShare": 7
@@ -120,7 +120,7 @@
   "Business": {
    "seen": 0,
    "clicked": 0,
-   "reads": 10,
+   "reads": 14,
    "engaged": 0,
    "rate": null,
    "engagedShare": 0

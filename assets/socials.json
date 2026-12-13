@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T11:39:41.113Z",
+ "updated": "2026-12-13T13:39:55.710Z",
  "networks": {
   "youtube": {
    "ok": true,
@@ -7,11 +7,11 @@
    "url": "https://www.youtube.com/channel/UCwdwvx7GdrHvz0-kiviQ6mw",
    "followers": 1,
    "followersLabel": "subscribers",
-   "posts": 26,
+   "posts": 29,
    "totalViews": 937,
    "week": {
-    "posts": 26,
-    "views": 1397,
+    "posts": 29,
+    "views": 1419,
     "likes": 2,
     "comments": 1
    }
@@ -22,13 +22,13 @@
    "url": "https://www.instagram.com/basilisknews/",
    "followers": 1,
    "followersLabel": "followers",
-   "posts": 82,
+   "posts": 89,
    "week": {
-    "posts": 75,
+    "posts": 82,
     "likes": 8,
     "comments": 0,
-    "reach": 343,
-    "views": 452,
+    "reach": 353,
+    "views": 468,
     "profileViews": 0
    }
   },
@@ -39,7 +39,7 @@
    "followers": 1,
    "followersLabel": "followers",
    "week": {
-    "posts": 106,
+    "posts": 117,
     "likes": 30,
     "comments": 0,
     "shares": 0,
@@ -51,14 +51,14 @@
    "ok": true,
    "name": "@basilisknews.bsky.social",
    "url": "https://bsky.app/profile/basilisknews.bsky.social",
-   "followers": 4,
+   "followers": 5,
    "followersLabel": "followers",
-   "posts": 70,
+   "posts": 80,
    "week": {
-    "posts": 58,
-    "likes": 40,
+    "posts": 65,
+    "likes": 43,
     "reposts": 6,
-    "comments": 7
+    "comments": 10
    }
   },
   "mastodon": {
@@ -67,10 +67,10 @@
    "url": "https://mastodon.social/@Basilisknews",
    "followers": 2,
    "followersLabel": "followers",
-   "posts": 52,
+   "posts": 59,
    "week": {
     "posts": 40,
-    "likes": 8,
+    "likes": 9,
     "reposts": 11,
     "comments": 2
    }
@@ -90,7 +90,7 @@
    "youtube": 1,
    "instagram": 1,
    "facebook": 1,
-   "bluesky": 4,
+   "bluesky": 5,
    "mastodon": 2
   }
  ]
