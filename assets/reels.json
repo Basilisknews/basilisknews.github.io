@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:02:21.814Z",
+ "updated": "2026-12-14T04:01:00.585Z",
  "reels": [
   {
    "key": "0d72203b2789-q",
@@ -32,7 +32,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 73,
+    "views": 77,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -89,13 +89,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 6,
-    "reach": 5,
+    "views": 7,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1804
+    "ig_reels_avg_watch_time": 2557
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -126,13 +126,13 @@
    "ask": "Real fix or expensive detour?",
    "bsky": true,
    "ig": {
-    "views": 7,
-    "reach": 5,
+    "views": 8,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1650
+    "ig_reels_avg_watch_time": 1478
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -157,13 +157,13 @@
    "ask": "Hydrogen or battery buses?",
    "bsky": true,
    "ig": {
-    "views": 17,
-    "reach": 16,
+    "views": 19,
+    "reach": 18,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2630
+    "ig_reels_avg_watch_time": 2559
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -250,13 +250,13 @@
    "ask": "Is your state keeping up?",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 532
+    "ig_reels_avg_watch_time": 568
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -281,13 +281,13 @@
    "ask": "Who really won?",
    "bsky": true,
    "ig": {
-    "views": 6,
-    "reach": 4,
+    "views": 7,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1492
+    "ig_reels_avg_watch_time": 1315
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -312,13 +312,13 @@
    "ask": "Would you trust it?",
    "bsky": true,
    "ig": {
-    "views": 3,
-    "reach": 3,
+    "views": 7,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1073
+    "ig_reels_avg_watch_time": 1601
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -343,13 +343,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 11,
+    "reach": 11,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 640
+    "ig_reels_avg_watch_time": 961
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -383,10 +383,10 @@
     "ig_reels_avg_watch_time": 0
    },
    "fb": {
-    "post_video_avg_time_watched": 0,
-    "post_video_view_time": 0,
-    "blue_reels_play_count": 0,
-    "fb_reels_total_plays": 0,
+    "post_video_avg_time_watched": 7002,
+    "post_video_view_time": 7002,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 1,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
    }
@@ -405,13 +405,13 @@
    "ask": "Should Canada copy this?",
    "bsky": true,
    "ig": {
-    "views": 3,
-    "reach": 1,
+    "views": 4,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 7748
+    "ig_reels_avg_watch_time": 3904
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -436,13 +436,13 @@
    "style": "stakes",
    "bsky": true,
    "ig": {
-    "views": 4,
-    "reach": 4,
+    "views": 5,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 5742
+    "ig_reels_avg_watch_time": 5432
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -529,13 +529,13 @@
    "ask": "Did Nissan pick right?",
    "bsky": true,
    "ig": {
-    "views": 11,
-    "reach": 7,
+    "views": 22,
+    "reach": 22,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 4598
+    "ig_reels_avg_watch_time": 2671
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -560,13 +560,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 2,
-    "reach": 1,
+    "views": 5,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2083
+    "ig_reels_avg_watch_time": 2105
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -591,13 +591,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 403
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -622,13 +622,43 @@
    "style": "reveal",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 8,
+    "reach": 6,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 2474
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "516e7f2d96fc",
+   "day": "2026-12-13",
+   "headline": "Nissan invests $1.4 billion in Tennessee and Mississippi plants, no EVs",
+   "kind": "fact",
+   "hook": "Nissan just bet big on U.S. factories. How many EVs? Zero.",
+   "lines": [
+    "Tennessee.",
+    "Mississippi.",
+    "V6 trucks."
+   ],
+   "style": "reveal",
+   "ig": {
+    "views": 17,
+    "reach": 16,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 4463
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -705,7 +735,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 157,
+    "views": 159,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -741,7 +771,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -843,7 +873,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 47,
+    "views": 44,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -880,7 +910,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 208,
+    "views": 209,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -1301,7 +1331,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 124,
+    "views": 159,
     "likes": 0,
     "comments": 2,
     "privacy": "public"
@@ -1321,13 +1351,13 @@
    "style": "versus",
    "bsky": true,
    "ig": {
-    "views": 8,
-    "reach": 8,
+    "views": 10,
+    "reach": 10,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1033
+    "ig_reels_avg_watch_time": 975
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -1338,7 +1368,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 67,
+    "views": 68,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1358,13 +1388,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 21,
-    "reach": 21,
+    "views": 29,
+    "reach": 27,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2006
+    "ig_reels_avg_watch_time": 2256
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -1412,7 +1442,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 64,
+    "views": 67,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1449,7 +1479,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 68,
+    "views": 71,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1468,13 +1498,13 @@
    ],
    "style": "reveal",
    "ig": {
-    "views": 18,
-    "reach": 16,
+    "views": 20,
+    "reach": 18,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 5188
+    "ig_reels_avg_watch_time": 4836
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -1557,7 +1587,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 50,
+    "views": 51,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1593,7 +1623,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 169,
+    "views": 170,
     "likes": 0,
     "comments": 0,
     "privacy": "public"

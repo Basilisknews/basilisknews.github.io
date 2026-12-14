@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:06:57.733Z",
+ "updated": "2026-12-14T04:32:10.225Z",
  "networks": {
   "youtube": {
    "ok": true,
@@ -8,10 +8,10 @@
    "followers": 1,
    "followersLabel": "subscribers",
    "posts": 29,
-   "totalViews": 1418,
+   "totalViews": 1641,
    "week": {
     "posts": 29,
-    "views": 1607,
+    "views": 1659,
     "likes": 2,
     "comments": 2
    }
@@ -20,16 +20,13 @@
    "ok": true,
    "name": "@basilisknews",
    "url": "https://www.instagram.com/basilisknews/",
-   "followers": 1,
+   "followers": 2,
    "followersLabel": "followers",
-   "posts": 107,
+   "posts": 110,
    "week": {
-    "posts": 94,
-    "likes": 8,
-    "comments": 0,
-    "reach": 443,
-    "views": 600,
-    "profileViews": 0
+    "posts": 96,
+    "likes": 10,
+    "comments": 0
    }
   },
   "facebook": {
@@ -39,12 +36,11 @@
    "followers": 1,
    "followersLabel": "followers",
    "week": {
-    "posts": 146,
-    "likes": 26,
+    "posts": 147,
+    "likes": 29,
     "comments": 0,
     "shares": 0,
-    "profileViews": 0,
-    "videoViews": 9
+    "profileViews": 0
    }
   },
   "bluesky": {
@@ -55,8 +51,8 @@
    "followersLabel": "followers",
    "posts": 100,
    "week": {
-    "posts": 77,
-    "likes": 50,
+    "posts": 76,
+    "likes": 51,
     "reposts": 6,
     "comments": 12
    }
@@ -88,7 +84,7 @@
   {
    "day": "2026-12-13",
    "youtube": 1,
-   "instagram": 1,
+   "instagram": 2,
    "facebook": 1,
    "bluesky": 5,
    "mastodon": 2
