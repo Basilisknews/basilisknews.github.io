@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-14T02:22:35.647Z",
- "sessions": 148,
+ "updated": "2026-12-14T06:38:49.301Z",
+ "sessions": 150,
  "multiPage": 4,
- "newVisitors": 140,
+ "newVisitors": 142,
  "returning": 3,
  "device": {
   "mobile": 42,
-  "desktop": 106
+  "desktop": 108
  },
  "sources": {
   "facebook": 19,
   "instagram": 0,
-  "bluesky": 26,
+  "bluesky": 28,
   "mastodon": 18,
   "google": 1,
   "bing": 0,
@@ -29,7 +29,7 @@
  },
  "hours": [
   3,
-  1,
+  2,
   2,
   9,
   4,
@@ -49,13 +49,13 @@
   13,
   9,
   10,
-  8,
+  9,
   3,
   2
  ],
  "weekdays": [
-  31,
-  0,
+  32,
+  1,
   11,
   17,
   31,
@@ -80,7 +80,7 @@
   "Energy": {
    "seen": 3,
    "clicked": 0,
-   "reads": 68,
+   "reads": 69,
    "engaged": 3,
    "rate": 0,
    "engagedShare": 4
@@ -88,10 +88,10 @@
   "Transport": {
    "seen": 3,
    "clicked": 0,
-   "reads": 34,
+   "reads": 35,
    "engaged": 4,
    "rate": 0,
-   "engagedShare": 12
+   "engagedShare": 11
   },
   "Cities": {
    "seen": 0,

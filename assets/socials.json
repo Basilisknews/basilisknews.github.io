@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:32:10.225Z",
+ "updated": "2026-12-14T06:38:07.668Z",
  "networks": {
   "youtube": {
    "ok": true,
@@ -11,7 +11,7 @@
    "totalViews": 1641,
    "week": {
     "posts": 29,
-    "views": 1659,
+    "views": 1672,
     "likes": 2,
     "comments": 2
    }
@@ -25,8 +25,11 @@
    "posts": 110,
    "week": {
     "posts": 96,
-    "likes": 10,
-    "comments": 0
+    "likes": 11,
+    "comments": 0,
+    "reach": 508,
+    "views": 680,
+    "profileViews": 0
    }
   },
   "facebook": {
@@ -40,7 +43,8 @@
     "likes": 29,
     "comments": 0,
     "shares": 0,
-    "profileViews": 0
+    "profileViews": 0,
+    "videoViews": 9
    }
   },
   "bluesky": {
@@ -52,9 +56,9 @@
    "posts": 100,
    "week": {
     "posts": 76,
-    "likes": 51,
-    "reposts": 6,
-    "comments": 12
+    "likes": 54,
+    "reposts": 9,
+    "comments": 15
    }
   },
   "mastodon": {
@@ -83,6 +87,14 @@
   },
   {
    "day": "2026-12-13",
+   "youtube": 1,
+   "instagram": 2,
+   "facebook": 1,
+   "bluesky": 5,
+   "mastodon": 2
+  },
+  {
+   "day": "2026-12-14",
    "youtube": 1,
    "instagram": 2,
    "facebook": 1,
