@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:17:00.146Z",
+ "updated": "2026-12-14T17:47:19.573Z",
  "reels": [
   {
    "key": "4d6da7c211f1-q",
@@ -127,12 +127,12 @@
    "bsky": true,
    "ig": {
     "views": 14,
-    "reach": 4,
+    "reach": 11,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1040
+    "ig_reels_avg_watch_time": 1486
    },
    "fb": {
     "post_video_avg_time_watched": 2178,
@@ -237,13 +237,13 @@
    "ask": "Would your town say yes?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 2,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 695
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -274,13 +274,13 @@
    "style": "stakes",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1065
+    "ig_reels_avg_watch_time": 1001
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -317,7 +317,7 @@
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1140
+    "ig_reels_avg_watch_time": 1110
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -328,7 +328,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -354,7 +354,7 @@
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 719
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -383,6 +383,37 @@
     "All electric."
    ],
    "style": "reveal",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 3130
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "aca5b3586ce0-q",
+   "day": "2026-12-14",
+   "headline": "New York Power Authority proposes 3.8 GW of renewables, mostly storage",
+   "kind": "question",
+   "hook": "Should your state build its own power? New York just pitched a plan.",
+   "lines": [
+    "Public power.",
+    "Mostly storage.",
+    "Big obstacles."
+   ],
+   "ask": "Should your state do this?",
    "bsky": true,
    "ig": {
     "views": 0,
@@ -528,7 +559,7 @@
    "bsky": true,
    "ig": {
     "views": 12,
-    "reach": 10,
+    "reach": 11,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -775,13 +806,13 @@
    "ask": "Should dairies face tougher rules?",
    "bsky": true,
    "ig": {
-    "views": 5,
-    "reach": 5,
+    "views": 6,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1060
+    "ig_reels_avg_watch_time": 1042
    },
    "fb": {
     "post_video_avg_time_watched": 7002,
@@ -961,13 +992,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 103,
-    "reach": 81,
+    "views": 116,
+    "reach": 89,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2165
+    "ig_reels_avg_watch_time": 2020
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -992,13 +1023,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 7,
+    "views": 10,
     "reach": 6,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 753
+    "ig_reels_avg_watch_time": 2039
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -1172,7 +1203,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 1,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
