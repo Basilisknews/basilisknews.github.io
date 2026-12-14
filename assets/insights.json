@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-14T16:23:10.470Z",
- "sessions": 170,
- "multiPage": 4,
- "newVisitors": 163,
- "returning": 3,
+ "updated": "2026-12-14T20:49:35.226Z",
+ "sessions": 207,
+ "multiPage": 9,
+ "newVisitors": 200,
+ "returning": 5,
  "device": {
-  "mobile": 45,
-  "desktop": 127
+  "mobile": 58,
+  "desktop": 155
  },
  "sources": {
-  "facebook": 19,
+  "facebook": 22,
   "instagram": 0,
-  "bluesky": 29,
+  "bluesky": 36,
   "mastodon": 19,
-  "google": 1,
+  "google": 3,
   "bing": 0,
   "duckduckgo": 0,
   "x": 0,
   "reddit": 0,
   "linkedin": 0,
-  "youtube": 82,
+  "youtube": 85,
   "groups": 0,
   "shares": 2,
   "ads": 0,
   "email": 0,
-  "direct": 20,
-  "other": 1
+  "direct": 40,
+  "other": 2
  },
  "hours": [
-  3,
+  4,
   2,
   2,
   9,
@@ -36,40 +36,40 @@
   10,
   9,
   11,
-  16,
-  13,
-  9,
-  3,
-  7,
-  6,
-  8,
-  9,
-  7,
+  21,
+  15,
+  14,
+  11,
   17,
-  13,
-  9,
+  7,
+  8,
   10,
+  9,
+  23,
+  13,
+  10,
+  11,
   9,
   3,
   2
  ],
  "weekdays": [
-  32,
-  25,
-  11,
+  33,
+  62,
+  12,
   17,
   31,
   17,
   50
  ],
  "depth": {
-  "25": 29,
-  "50": 27,
-  "75": 22,
-  "100": 16
+  "25": 30,
+  "50": 28,
+  "75": 23,
+  "100": 17
  },
  "dwell": {
-  "0-10": 25,
+  "0-10": 27,
   "10-30": 11,
   "30-60": 7,
   "60-120": 1,
@@ -78,31 +78,31 @@
  "nextStory": 0,
  "topics": {
   "Energy": {
-   "seen": 3,
+   "seen": 33,
    "clicked": 0,
-   "reads": 80,
+   "reads": 88,
    "engaged": 4,
    "rate": 0,
    "engagedShare": 5
   },
   "Transport": {
-   "seen": 3,
+   "seen": 16,
    "clicked": 0,
-   "reads": 38,
+   "reads": 42,
    "engaged": 4,
    "rate": 0,
-   "engagedShare": 11
+   "engagedShare": 10
   },
   "Cities": {
-   "seen": 0,
+   "seen": 11,
    "clicked": 0,
-   "reads": 6,
+   "reads": 7,
    "engaged": 0,
-   "rate": null,
+   "rate": 0,
    "engagedShare": 0
   },
   "Nature": {
-   "seen": 2,
+   "seen": 12,
    "clicked": 0,
    "reads": 4,
    "engaged": 0,
@@ -110,7 +110,7 @@
    "engagedShare": 0
   },
   "Policy": {
-   "seen": 2,
+   "seen": 7,
    "clicked": 0,
    "reads": 9,
    "engaged": 0,
@@ -118,57 +118,57 @@
    "engagedShare": 0
   },
   "Business": {
-   "seen": 1,
+   "seen": 12,
    "clicked": 0,
-   "reads": 18,
+   "reads": 23,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
   },
   "Science": {
-   "seen": 0,
+   "seen": 12,
    "clicked": 0,
-   "reads": 5,
+   "reads": 7,
    "engaged": 0,
-   "rate": null,
+   "rate": 0,
    "engagedShare": 0
   }
  },
  "positions": {
   "1": {
-   "seen": 2,
+   "seen": 13,
    "clicked": 0,
    "rate": 0
   },
   "2": {
-   "seen": 1,
+   "seen": 10,
    "clicked": 0,
    "rate": 0
   },
   "3": {
-   "seen": 2,
+   "seen": 10,
    "clicked": 0,
    "rate": 0
   },
   "4-6": {
-   "seen": 3,
+   "seen": 13,
    "clicked": 0,
    "rate": 0
   },
   "7-9": {
-   "seen": 1,
+   "seen": 8,
    "clicked": 0,
    "rate": 0
   },
   "10+": {
-   "seen": 1,
+   "seen": 25,
    "clicked": 0,
    "rate": 0
   }
  },
  "feedTest": {
   "ranked": {
-   "seen": 8,
+   "seen": 59,
    "clicked": 0,
    "rate": 0
   },
@@ -181,8 +181,66 @@
  "bestHours": [
   17,
   8,
-  9
+  12
  ],
- "topStories": [],
- "bottomStories": []
+ "topStories": [
+  {
+   "seen": 8,
+   "clicked": 0,
+   "title": "High Costs Stall New York’s Thermal Energy Push",
+   "category": "Cities",
+   "rate": 0
+  },
+  {
+   "seen": 8,
+   "clicked": 0,
+   "title": "Global carbon emissions from fossil fuel companies hit record high last year, data shows",
+   "category": "Science",
+   "rate": 0
+  },
+  {
+   "seen": 11,
+   "clicked": 0,
+   "title": "Germany’s Grid Overhaul Unlocks a 4-Gigawatt-Hour Battery at a Former Coal Plant",
+   "category": "Energy",
+   "rate": 0
+  },
+  {
+   "seen": 7,
+   "clicked": 0,
+   "title": "Are California Factory Farms Routinely Skirting Air Pollution Laws?",
+   "category": "Nature",
+   "rate": 0
+  },
+  {
+   "seen": 8,
+   "clicked": 0,
+   "title": "Long-Awaited Permits Would Allow Discharges of Treated Oilfield Waste in Texas Rivers",
+   "category": "Nature",
+   "rate": 0
+  }
+ ],
+ "bottomStories": [
+  {
+   "seen": 7,
+   "clicked": 0,
+   "title": "More than half of C&I companies plan to pursue onsite power as grid constraints tighten, survey finds",
+   "category": "Business",
+   "rate": 0
+  },
+  {
+   "seen": 7,
+   "clicked": 0,
+   "title": "Geely E5 lands in Canada, but quota share is up to Ottawa",
+   "category": "Transport",
+   "rate": 0
+  },
+  {
+   "seen": 6,
+   "clicked": 0,
+   "title": "ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California’s North Coast",
+   "category": "Energy",
+   "rate": 0
+  }
+ ]
 }

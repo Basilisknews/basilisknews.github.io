@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:17:13.153Z",
+ "updated": "2026-12-14T20:32:20.545Z",
  "reels": [
   {
    "key": "4d6da7c211f1-q",
@@ -15,13 +15,13 @@
    "ask": "Should your coal plants do this?",
    "bsky": true,
    "ig": {
-    "views": 4,
-    "reach": 3,
+    "views": 5,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 3349
+    "ig_reels_avg_watch_time": 2709
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -52,13 +52,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 25,
-    "reach": 19,
+    "views": 26,
+    "reach": 20,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 3661
+    "ig_reels_avg_watch_time": 3515
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -69,7 +69,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 19,
+    "views": 20,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -106,7 +106,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -217,7 +217,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -291,7 +291,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 55,
+    "views": 32,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -311,8 +311,8 @@
    "ask": "Is gas really a bridge fuel?",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -328,7 +328,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -365,7 +365,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 0,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -416,13 +416,13 @@
    "ask": "Should your state do this?",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 543
+    "ig_reels_avg_watch_time": 1499
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -478,6 +478,37 @@
    "style": "record",
    "bsky": true,
    "ig": {
+    "views": 4,
+    "reach": 2,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 638
+   },
+   "fb": {
+    "post_video_avg_time_watched": 2338,
+    "post_video_view_time": 2338,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 1,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "61e2450c5ddb-q",
+   "day": "2026-12-14",
+   "headline": "Disa Uranium to recycle mine waste at former Lisbon Valley mill in Utah",
+   "kind": "question",
+   "hook": "Should old mine waste be mined again? Utah just signed a deal.",
+   "lines": [
+    "San Juan County.",
+    "Old mill site.",
+    "BHP backs it."
+   ],
+   "ask": "Smart reuse or risky?",
+   "bsky": true,
+   "ig": {
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -496,17 +527,48 @@
    }
   },
   {
-   "key": "61e2450c5ddb-q",
+   "key": "092720b37cab-q",
    "day": "2026-12-14",
-   "headline": "Disa Uranium to recycle mine waste at former Lisbon Valley mill in Utah",
+   "headline": "B.C. resistance builds against Canada's major project pipeline push",
    "kind": "question",
-   "hook": "Should old mine waste be mined again? Utah just signed a deal.",
+   "hook": "Should big projects skip the line? B.C. is pushing back.",
    "lines": [
-    "San Juan County.",
-    "Old mill site.",
-    "BHP backs it."
+    "British Columbia.",
+    "Court challenges.",
+    "Species at risk."
    ],
-   "ask": "Smart reuse or risky?",
+   "ask": "Fast-track or slow down?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 11232,
+    "post_video_view_time": 11232,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 1,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "2db065a83e09",
+   "day": "2026-12-14",
+   "headline": "Otero County approves $468M in bonds for NextEra battery projects",
+   "kind": "fact",
+   "hook": "A New Mexico county just backed two giant batteries. The price?",
+   "lines": [
+    "Near Alamogordo.",
+    "Two projects.",
+    "One vote."
+   ],
+   "style": "question",
    "bsky": true,
    "ig": {
     "views": 0,
@@ -838,12 +900,12 @@
    "bsky": true,
    "ig": {
     "views": 275,
-    "reach": 263,
+    "reach": 265,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1643
+    "ig_reels_avg_watch_time": 1642
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -1054,13 +1116,13 @@
    "ask": "Did Nissan pick right?",
    "bsky": true,
    "ig": {
-    "views": 146,
-    "reach": 139,
+    "views": 148,
+    "reach": 141,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 3004
+    "ig_reels_avg_watch_time": 2974
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -1116,13 +1178,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 12,
-    "reach": 8,
+    "views": 14,
+    "reach": 11,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2246
+    "ig_reels_avg_watch_time": 2019
    },
    "fb": {
     "post_video_avg_time_watched": 0,
