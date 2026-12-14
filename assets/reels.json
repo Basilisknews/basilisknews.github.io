@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-14T20:32:20.545Z",
+ "updated": "2026-12-14T21:02:30.804Z",
  "reels": [
   {
    "key": "4d6da7c211f1-q",
    "day": "2026-12-14",
    "headline": "LEAG to build 4 GWh battery at Boxberg power plant in Germany",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Coal plant or giant battery? Germany just picked.",
    "lines": [
     "Boxberg.",
@@ -43,6 +44,7 @@
    "day": "2026-12-14",
    "headline": "LEAG to build 4 GWh battery at Boxberg power plant in Germany",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "A German coal plant is getting a giant battery. How big?",
    "lines": [
     "Saxony.",
@@ -80,6 +82,7 @@
    "day": "2026-12-14",
    "headline": "High costs stall New York's thermal energy network push",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Would you share heat with your neighbors? New York wants you to.",
    "lines": [
     "Pipes underground.",
@@ -117,6 +120,7 @@
    "day": "2026-12-14",
    "headline": "Old 1940s oil well raises leak fears over Illinois CO2 storage plan",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Would you want CO2 buried under your town? Illinois is asking.",
    "lines": [
     "Deep underground.",
@@ -154,6 +158,7 @@
    "day": "2026-12-14",
    "headline": "LA Metro orders 26 Solaris electric buses for Los Angeles County",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Would you ride an electric bus to work? LA just ordered a batch.",
    "lines": [
     "Los Angeles.",
@@ -191,6 +196,7 @@
    "day": "2026-12-14",
    "headline": "AMEA Power finances Egypt's first standalone battery storage projects",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Guess who's building their first big batteries? Egypt just got the cash.",
    "lines": [
     "Two sites.",
@@ -217,7 +223,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -228,6 +234,7 @@
    "day": "2026-12-14",
    "headline": "Otero County approves $468M in bonds for NextEra battery projects",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Would your county back a giant battery? Otero County just did.",
    "lines": [
     "New Mexico.",
@@ -265,6 +272,7 @@
    "day": "2026-12-14",
    "headline": "Old 1940s oil well raises leak fears over Illinois CO2 storage plan",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "An old oil well could let buried CO2 escape. How much is at stake?",
    "lines": [
     "Central Illinois.",
@@ -291,7 +299,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 32,
+    "views": 56,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -302,6 +310,7 @@
    "day": "2026-12-14",
    "headline": "Fossil fuel company carbon emissions hit record high, study finds",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Gas or coal, which is growing? Both, says new data.",
    "lines": [
     "Fossil firms.",
@@ -311,13 +320,13 @@
    "ask": "Is gas really a bridge fuel?",
    "bsky": true,
    "ig": {
-    "views": 3,
+    "views": 4,
     "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1110
+    "ig_reels_avg_watch_time": 867
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -328,7 +337,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 5,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -339,6 +348,7 @@
    "day": "2026-12-14",
    "headline": "Wunder secures $200M from ClearGen for U.S. commercial solar",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Should every big building make its own power? One solar firm says yes.",
    "lines": [
     "Offices.",
@@ -376,6 +386,7 @@
    "day": "2026-12-14",
    "headline": "LA Metro orders 26 Solaris electric buses for Los Angeles County",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "Los Angeles just ordered buses from Poland. Guess how many.",
    "lines": [
     "LA Metro.",
@@ -407,6 +418,7 @@
    "day": "2026-12-14",
    "headline": "New York Power Authority proposes 3.8 GW of renewables, mostly storage",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Should your state build its own power? New York just pitched a plan.",
    "lines": [
     "Public power.",
@@ -438,6 +450,7 @@
    "day": "2026-12-14",
    "headline": "Uber adds EV fast charging to Driver app in three California cities",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Gas or electric for your next Uber? Charging just got easier.",
    "lines": [
     "Los Angeles.",
@@ -469,6 +482,7 @@
    "day": "2026-12-14",
    "headline": "AMEA Power finances Egypt's first standalone battery storage projects",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "Egypt is getting its first big batteries. Guess the price.",
    "lines": [
     "Egypt.",
@@ -478,13 +492,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 4,
-    "reach": 2,
+    "views": 15,
+    "reach": 9,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 638
+    "ig_reels_avg_watch_time": 2318
    },
    "fb": {
     "post_video_avg_time_watched": 2338,
@@ -500,6 +514,7 @@
    "day": "2026-12-14",
    "headline": "Disa Uranium to recycle mine waste at former Lisbon Valley mill in Utah",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Should old mine waste be mined again? Utah just signed a deal.",
    "lines": [
     "San Juan County.",
@@ -531,6 +546,7 @@
    "day": "2026-12-14",
    "headline": "B.C. resistance builds against Canada's major project pipeline push",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Should big projects skip the line? B.C. is pushing back.",
    "lines": [
     "British Columbia.",
@@ -562,6 +578,7 @@
    "day": "2026-12-14",
    "headline": "Otero County approves $468M in bonds for NextEra battery projects",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "A New Mexico county just backed two giant batteries. The price?",
    "lines": [
     "Near Alamogordo.",
@@ -589,10 +606,35 @@
    }
   },
   {
+   "key": "159d278cbcc2",
+   "day": "2026-12-14",
+   "headline": "Fossil fuel company carbon emissions hit record high, study finds",
+   "kind": "fact",
+   "opening": "cold",
+   "hook": "Fossil fuel firms just set a record. How fast did gas grow?",
+   "lines": [
+    "Last year.",
+    "Record emissions.",
+    "Coal grew too."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
    "key": "0d72203b2789-q",
    "day": "2026-12-13",
    "headline": "Global EV sales hit 2026 high in November as plug-in hybrids stumble",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Hybrid or full electric? The world just voted with its wallet.",
    "lines": [
     "November.",
@@ -630,6 +672,7 @@
    "day": "2026-12-13",
    "headline": "Canadian Solar battery storage backlog hits US$3.1 billion in Q3 2026",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Panels or batteries, which wins? Canadian Solar just picked a side.",
    "lines": [
     "Module sales down.",
@@ -667,6 +710,7 @@
    "day": "2026-12-13",
    "headline": "Global EV sales hit 2026 high in November as plug-in hybrids stumble",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "The world just bought a record month of EVs. How many?",
    "lines": [
     "One month.",
@@ -704,6 +748,7 @@
    "day": "2026-12-13",
    "headline": "Google-backed Broadwing gas plant with carbon capture starts construction in Illinois",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Can a gas plant go clean? Google just bet on yes in Illinois.",
    "lines": [
     "Decatur.",
@@ -735,6 +780,7 @@
    "day": "2026-12-13",
    "headline": "Wrightbus lists new battery supplier a year after 43 hydrogen buses withdrawn",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Hydrogen or battery buses? One town actually found out the hard way.",
    "lines": [
     "One year ago.",
@@ -766,6 +812,7 @@
    "day": "2026-12-13",
    "headline": "Canadian Solar battery storage backlog hits US$3.1 billion in Q3 2026",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "Canadian Solar's battery orders just piled up. How high?",
    "lines": [
     "Panels down.",
@@ -775,7 +822,7 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 108,
+    "views": 109,
     "reach": 97,
     "likes": 0,
     "comments": 0,
@@ -797,6 +844,7 @@
    "day": "2026-12-13",
    "headline": "51% of U.S. commercial and industrial firms plan onsite power, Bloom survey finds",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Should businesses quit the grid? Half of them are trying.",
    "lines": [
     "213 surveyed.",
@@ -828,6 +876,7 @@
    "day": "2026-12-13",
    "headline": "Solar roundup: Michigan grid additions, Illinois solar and Texas corporate deals",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Is the Midwest the new solar belt? Michigan and Illinois just added more.",
    "lines": [
     "Michigan.",
@@ -859,6 +908,7 @@
    "day": "2026-12-13",
    "headline": "Trump signs BAAJA into law as storage, renewables and oil all claim wins",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Can one law please everyone? Batteries and oil both say they won.",
    "lines": [
     "Signed.",
@@ -890,6 +940,7 @@
    "day": "2026-12-13",
    "headline": "Texas draft permits would let treated oilfield wastewater into Pecos River",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Treated oil waste in a river? Texas just drafted the permits.",
    "lines": [
     "Pecos River.",
@@ -921,6 +972,7 @@
    "day": "2026-12-13",
    "headline": "Google-backed Broadwing gas plant with carbon capture starts construction in Illinois",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "Google just backed a gas plant that traps its own carbon. How big?",
    "lines": [
     "Decatur, Illinois.",
@@ -952,6 +1004,7 @@
    "day": "2026-12-13",
    "headline": "Are California dairy factory farms skirting air pollution laws?",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Is your milk worth this air? A California town is asking.",
    "lines": [
     "Pixley.",
@@ -983,6 +1036,7 @@
    "day": "2026-12-13",
    "headline": "New South Wales picks 7.1GW of renewables and 12.3GWh storage in record tenders",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Should Canada copy this? An Aussie state just bought record storage.",
    "lines": [
     "New South Wales.",
@@ -1014,6 +1068,7 @@
    "day": "2026-12-13",
    "headline": "Wrightbus lists new battery supplier a year after 43 hydrogen buses withdrawn",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "A town just lost a whole fleet of hydrogen buses. How many?",
    "lines": [
     "Crawley.",
@@ -1045,6 +1100,7 @@
    "day": "2026-12-13",
    "headline": "SpaceX solar cell factory in Bastrop, Texas could reach 30 GW by 2031",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Rockets to solar panels? SpaceX just ordered the factory gear.",
    "lines": [
     "Texas.",
@@ -1076,6 +1132,7 @@
    "day": "2026-12-13",
    "headline": "51% of U.S. commercial and industrial firms plan onsite power, Bloom survey finds",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "Companies are done waiting for the grid. How many now?",
    "lines": [
     "Factories.",
@@ -1107,6 +1164,7 @@
    "day": "2026-12-13",
    "headline": "Nissan invests $1.4 billion in Tennessee and Mississippi plants, no EVs",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Gas V6 or EV? Nissan just picked one with its money.",
    "lines": [
     "New Xterra.",
@@ -1138,6 +1196,7 @@
    "day": "2026-12-13",
    "headline": "New South Wales picks 7.1GW of renewables and 12.3GWh storage in record tenders",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "One Aussie state just picked a record load of clean power. How much?",
    "lines": [
     "New South Wales.",
@@ -1169,6 +1228,7 @@
    "day": "2026-12-13",
    "headline": "SpaceX solar cell factory in Bastrop, Texas could reach 30 GW by 2031",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "SpaceX is now building solar cells in Texas. How big by 2031?",
    "lines": [
     "Bastrop, Texas.",
@@ -1178,7 +1238,7 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 14,
+    "views": 17,
     "reach": 11,
     "likes": 1,
     "comments": 0,
@@ -1200,6 +1260,7 @@
    "day": "2026-12-13",
    "headline": "America's first offshore wind project marks 10 years of power",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "America's first ocean wind farm is still spinning. How long now?",
    "lines": [
     "Out at sea.",
@@ -1231,6 +1292,7 @@
    "day": "2026-12-13",
    "headline": "Nissan invests $1.4 billion in Tennessee and Mississippi plants, no EVs",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "Nissan just bet big on U.S. factories. How many EVs? Zero.",
    "lines": [
     "Tennessee.",
@@ -1261,6 +1323,7 @@
    "day": "2026-12-12",
    "headline": "U.S. solar passes 300 GW as solar and storage lead 2026 additions",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "Solar and batteries just took over U.S. power growth. What share?",
    "lines": [
     "300 GW passed.",
@@ -1297,6 +1360,7 @@
    "day": "2026-12-12",
    "headline": "Geely E5 electric SUV lands in Vancouver, Canada pricing due 2027",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "A new Chinese EV just landed in Vancouver. When's the price out?",
    "lines": [
     "First ship.",
@@ -1333,6 +1397,7 @@
    "day": "2026-12-12",
    "headline": "Alberta grid outlook leans on gas as data centers drive demand to 2050",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "Alberta's data center boom leans on gas. How much solar is coming?",
    "lines": [
     "Alberta.",
@@ -1369,6 +1434,7 @@
    "day": "2026-12-12",
    "headline": "New York Power Authority targets 2.8 GW of battery storage",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "New York wants a fleet of giant batteries. How much power?",
    "lines": [
     "New York.",
@@ -1405,6 +1471,7 @@
    "day": "2026-12-12",
    "headline": "Idaho Power lines up 200 MW solar and 100 MW storage for 2028 gap",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "Idaho is racing a power shortfall with sun and batteries. When?",
    "lines": [
     "Near Boise.",
@@ -1423,7 +1490,7 @@
     "ig_reels_avg_watch_time": 1560
    },
    "yt": {
-    "views": 57,
+    "views": 58,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1434,6 +1501,7 @@
    "day": "2026-12-12",
    "headline": "Quebec extends Roulez vert EV rebate, $3,000 for EVs under $40,000",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Would you buy an EV under $40,000? Quebec just sweetened the deal.",
    "lines": [
     "Quebec.",
@@ -1471,6 +1539,7 @@
    "day": "2026-12-12",
    "headline": "Geely E5 electric SUV lands in Vancouver, Canada pricing due 2027",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Would you buy a Chinese EV? One just landed in Vancouver.",
    "lines": [
     "First shipment.",
@@ -1508,6 +1577,7 @@
    "day": "2026-12-12",
    "headline": "Alberta grid outlook leans on gas as data centers drive demand to 2050",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Gas or solar for Alberta's data centers? The grid just picked.",
    "lines": [
     "Data centers.",
@@ -1545,6 +1615,7 @@
    "day": "2026-12-12",
    "headline": "New York Power Authority targets 2.8 GW of battery storage",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Can giant batteries keep New York's lights on? The state is betting big.",
    "lines": [
     "New York.",
@@ -1576,6 +1647,7 @@
    "day": "2026-12-12",
    "headline": "Idaho Power lines up 200 MW solar and 100 MW storage for 2028 gap",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Idaho could run short of power. Its fix? Sunshine.",
    "lines": [
     "Ada County.",
@@ -1607,6 +1679,7 @@
    "day": "2026-12-12",
    "headline": "CATL opens 6.9 GWh battery cell factory in Indonesia",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Should Canada build battery factories like this? CATL just opened one.",
    "lines": [
     "Indonesia.",
@@ -1638,6 +1711,7 @@
    "day": "2026-12-12",
    "headline": "Rystad forecasts 159 GW of battery storage and 462 GW of solar in 2027",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Is solar unstoppable now? Look at next year's forecast.",
    "lines": [
     "Worldwide.",
@@ -1669,6 +1743,7 @@
    "day": "2026-12-12",
    "headline": "ZGlobal to engineer firefighter-support microgrids on California's North Coast",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Should fire crews get their own power grid? California says yes.",
    "lines": [
     "North Coast.",
@@ -1700,6 +1775,7 @@
    "day": "2026-12-12",
    "headline": "Maryland power bills could rise $10 to $20 a month from data centers",
    "kind": "question",
+   "opening": "sentence",
    "hook": "Should AI data centers raise your power bill? Maryland homes might pay.",
    "lines": [
     "Every home.",
@@ -1731,6 +1807,7 @@
    "day": "2026-12-12",
    "headline": "DC Circuit rejects DOE bid to overturn Campbell coal plant ruling",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "A court just blocked a coal plant rescue. How many plants hang on it?",
    "lines": [
     "Appeals court.",
@@ -1762,6 +1839,7 @@
    "day": "2026-12-12",
    "headline": "Geothermal heating and cooling can cut costs for U.S. schools",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "Schools can heat with the ground below. Credits last until?",
    "lines": [
     "Schools.",
@@ -1793,6 +1871,7 @@
    "day": "2026-12-12",
    "headline": "CATL opens 6.9 GWh battery cell factory in Indonesia",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "CATL just opened a giant battery factory in Indonesia. How big?",
    "lines": [
     "Indonesia.",
@@ -1824,6 +1903,7 @@
    "day": "2026-12-12",
    "headline": "Adex Groep converts 160 tonne demolition excavator to electric",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "A giant wrecking machine now runs on electricity. How heavy is it?",
    "lines": [
     "Netherlands.",
@@ -1855,6 +1935,7 @@
    "day": "2026-12-12",
    "headline": "Thompson Rivers University opens low-carbon district energy system",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "A B.C. campus just opened a low-carbon powerhouse. Its deadline?",
    "lines": [
     "Kamloops.",
@@ -1881,7 +1962,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 57,
+    "views": 58,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1892,6 +1973,7 @@
    "day": "2026-12-12",
    "headline": "Lithium-ion battery recycling plant opens in Israel",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "Israel just opened a plant that eats old batteries. How much?",
    "lines": [
     "Old EV packs.",
@@ -1929,6 +2011,7 @@
    "day": "2026-12-12",
    "headline": "Massachusetts municipal virtual power plant adds FranklinWH batteries",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "Massachusetts homes now lend batteries to the grid. What stays?",
    "lines": [
     "Home battery.",
@@ -1966,6 +2049,7 @@
    "day": "2026-12-12",
    "headline": "ZGlobal to engineer firefighter-support microgrids on California's North Coast",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "California is building power islands for firefighters. How many?",
    "lines": [
     "North Coast.",
@@ -2003,6 +2087,7 @@
    "day": "2026-12-12",
    "headline": "Geely E5 electric SUV confirmed as first Geely model for Canada in 2027",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "A best-selling Chinese EV is coming to Canada. Guess its price.",
    "lines": [
     "Compact SUV.",
@@ -2040,6 +2125,7 @@
    "day": "2026-12-12",
    "headline": "Hyundai Nexo hydrogen car sets 912-mile range record, beating Toyota",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "A hydrogen SUV just beat Toyota's record. How far did it go?",
    "lines": [
     "One tank.",
@@ -2066,7 +2152,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 74,
+    "views": 75,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2077,6 +2163,7 @@
    "day": "2026-12-12",
    "headline": "Germany's hydrogen truck exit: working station draws zero bids",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "A working hydrogen station went up for sale. Nobody bid.",
    "lines": [
     "Northern Germany.",
@@ -2113,6 +2200,7 @@
    "day": "2026-12-11",
    "headline": "Quebec extends Roulez vert EV rebate, $3,000 for EVs under $40,000",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "Quebec just boosted its rebate on cheap EVs. How much now?",
    "lines": [
     "Quebec.",
@@ -2149,6 +2237,7 @@
    "day": "2026-12-11",
    "headline": "Rystad forecasts 159 GW of battery storage and 462 GW of solar in 2027",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "AI data centers are eating America's new power. How much?",
    "lines": [
     "Server farms.",
@@ -2185,6 +2274,7 @@
    "day": "2026-12-10",
    "headline": "Carney sets 2050 deadline for Canada's new climate goals",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "Carney just set Canada's new climate deadline. How far away is it?",
    "lines": [
     "Ottawa.",
@@ -2221,6 +2311,7 @@
    "day": "2026-12-10",
    "headline": "Los Angeles approves $5B commercial waste contracts, RecycLA 2.0",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "Los Angeles just picked who hauls its business trash. The price? Wild.",
    "lines": [
     "Every business.",
@@ -2257,6 +2348,7 @@
    "day": "2026-12-10",
    "headline": "Michigan cleared to spend last $51M on EV chargers off highways",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "Michigan's EV chargers are moving off the highway. With how much?",
    "lines": [
     "Michigan.",
@@ -2293,6 +2385,7 @@
    "day": "2026-12-10",
    "headline": "Ameren Missouri seeks 675 MW of batteries and 550 MW of solar",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "Missouri wants more batteries than solar panels. By how much?",
    "lines": [
     "Missouri.",
@@ -2329,6 +2422,7 @@
    "day": "2026-12-10",
    "headline": "Maine opens first competitive solicitation for 360 MW of batteries",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "Maine is shopping for its first big grid batteries. How much?",
    "lines": [
     "Maine.",
@@ -2365,6 +2459,7 @@
    "day": "2026-12-10",
    "headline": "Pennsylvania Democrats launch 100-day solar strategy",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "Pennsylvania just launched a solar sprint. How long does it last?",
    "lines": [
     "A Philadelphia school.",
@@ -2401,6 +2496,7 @@
    "day": "2026-12-10",
    "headline": "East Coast states search for a path forward on offshore wind",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "America's first offshore wind farm is tiny. Count the turbines.",
    "lines": [
     "Rhode Island coast.",
@@ -2437,6 +2533,7 @@
    "day": "2026-12-10",
    "headline": "Tesla installs 372 Megapacks for 1.4 GWh Dutch grid battery",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "Tesla is building the Netherlands' biggest battery. Count the boxes.",
    "lines": [
     "A port town.",
@@ -2473,6 +2570,7 @@
    "day": "2026-12-09",
    "headline": "U.S. passes 300 GW of solar capacity after 10.4 GW in Q3",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "The U.S. just hit a solar milestone. Big one.",
    "lines": [
     "One quarter.",
@@ -2508,6 +2606,7 @@
    "day": "2026-12-08",
    "headline": "Hydrogen truck completes 1,046 km Vancouver to Calgary test",
    "kind": "fact",
+   "opening": "sentence",
    "hook": "A truck just crossed the Rockies. The fuel? Hydrogen.",
    "lines": [
     "Vancouver.",

@@ -545,3 +545,4 @@ h1.eyebrow{font-size:12px;font-weight:500;letter-spacing:.12em;line-height:1}
 .hero-sub{max-width:640px}
 .hero-cta{justify-content:center}
 .today{width:fit-content;max-width:100%;text-align:left}
+.ix-note{border-left:4px solid var(--pop,#e3b866);padding:10px 14px;background:var(--promo-bg);font-size:16px;line-height:1.5}.ix-also{padding-left:20px;line-height:1.7;color:var(--body)}
