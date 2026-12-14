@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://basilisknews.github.io/sitemap.xml
-Sitemap: https://basilisknews.github.io/news-sitemap.xml
+Sitemap: https://news.serpentine.ca/sitemap.xml
+Sitemap: https://news.serpentine.ca/news-sitemap.xml
