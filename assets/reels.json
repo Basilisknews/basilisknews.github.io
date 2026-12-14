@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:47:19.573Z",
+ "updated": "2026-12-14T19:17:13.153Z",
  "reels": [
   {
    "key": "4d6da7c211f1-q",
@@ -15,13 +15,13 @@
    "ask": "Should your coal plants do this?",
    "bsky": true,
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 4,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1013
+    "ig_reels_avg_watch_time": 3349
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -32,7 +32,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 4,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -52,13 +52,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 20,
-    "reach": 16,
+    "views": 25,
+    "reach": 19,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 3454
+    "ig_reels_avg_watch_time": 3661
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -69,7 +69,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 20,
+    "views": 19,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -180,7 +180,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 8,
+    "views": 26,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -200,13 +200,13 @@
    "ask": "Is your country moving fast enough?",
    "bsky": true,
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 542
+    "ig_reels_avg_watch_time": 636
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -238,12 +238,12 @@
    "bsky": true,
    "ig": {
     "views": 2,
-    "reach": 1,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 695
+    "ig_reels_avg_watch_time": 710
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -254,7 +254,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 1,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -291,8 +291,8 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 3,
-    "likes": 0,
+    "views": 55,
+    "likes": 1,
     "comments": 0,
     "privacy": "public"
    }
@@ -328,7 +328,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 1,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -391,7 +391,7 @@
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 3130
+    "ig_reels_avg_watch_time": 3797
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -414,6 +414,99 @@
     "Big obstacles."
    ],
    "ask": "Should your state do this?",
+   "bsky": true,
+   "ig": {
+    "views": 1,
+    "reach": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 543
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "f680af4a3b4c-q",
+   "day": "2026-12-14",
+   "headline": "Uber adds EV fast charging to Driver app in three California cities",
+   "kind": "question",
+   "hook": "Gas or electric for your next Uber? Charging just got easier.",
+   "lines": [
+    "Los Angeles.",
+    "San Francisco.",
+    "San Diego."
+   ],
+   "ask": "Gas or electric for your next ride?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "635bc357eec3",
+   "day": "2026-12-14",
+   "headline": "AMEA Power finances Egypt's first standalone battery storage projects",
+   "kind": "fact",
+   "hook": "Egypt is getting its first big batteries. Guess the price.",
+   "lines": [
+    "Egypt.",
+    "Two projects.",
+    "A national first."
+   ],
+   "style": "record",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "61e2450c5ddb-q",
+   "day": "2026-12-14",
+   "headline": "Disa Uranium to recycle mine waste at former Lisbon Valley mill in Utah",
+   "kind": "question",
+   "hook": "Should old mine waste be mined again? Utah just signed a deal.",
+   "lines": [
+    "San Juan County.",
+    "Old mill site.",
+    "BHP backs it."
+   ],
+   "ask": "Smart reuse or risky?",
    "bsky": true,
    "ig": {
     "views": 0,
@@ -744,13 +837,13 @@
    "ask": "Would you trust it?",
    "bsky": true,
    "ig": {
-    "views": 272,
-    "reach": 262,
+    "views": 275,
+    "reach": 263,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1647
+    "ig_reels_avg_watch_time": 1643
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -837,13 +930,13 @@
    "ask": "Should Canada copy this?",
    "bsky": true,
    "ig": {
-    "views": 24,
-    "reach": 22,
+    "views": 25,
+    "reach": 23,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2345
+    "ig_reels_avg_watch_time": 2315
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -899,13 +992,13 @@
    "ask": "Would you buy SpaceX solar?",
    "bsky": true,
    "ig": {
-    "views": 142,
-    "reach": 132,
+    "views": 143,
+    "reach": 133,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1869
+    "ig_reels_avg_watch_time": 1861
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -992,13 +1085,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 116,
-    "reach": 89,
+    "views": 117,
+    "reach": 95,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2020
+    "ig_reels_avg_watch_time": 2340
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -1023,13 +1116,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 10,
-    "reach": 6,
+    "views": 12,
+    "reach": 8,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2039
+    "ig_reels_avg_watch_time": 2246
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -1342,7 +1435,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 209,
+    "views": 211,
     "likes": 1,
     "comments": 0,
     "privacy": "public"

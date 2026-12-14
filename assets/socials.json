@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:17:46.823Z",
+ "updated": "2026-12-14T19:19:07.413Z",
  "networks": {
   "youtube": {
    "ok": true,
@@ -11,8 +11,8 @@
    "totalViews": 1688,
    "week": {
     "posts": 39,
-    "views": 1766,
-    "likes": 2,
+    "views": 1826,
+    "likes": 3,
     "comments": 2
    }
   },
@@ -20,16 +20,16 @@
    "ok": true,
    "name": "@serpentinenews",
    "url": "https://www.instagram.com/serpentinenews/",
-   "followers": 2,
+   "followers": 1,
    "followersLabel": "followers",
-   "posts": 127,
+   "posts": 131,
    "week": {
     "posts": 100,
-    "likes": 17,
+    "likes": 16,
     "comments": 0,
-    "reach": 1933,
-    "views": 2406,
-    "profileViews": 1
+    "reach": 1964,
+    "views": 2454,
+    "profileViews": 2
    }
   },
   "facebook": {
@@ -39,8 +39,8 @@
    "followers": 1,
    "followersLabel": "followers",
    "week": {
-    "posts": 169,
-    "likes": 30,
+    "posts": 173,
+    "likes": 28,
     "comments": 0,
     "shares": 0,
     "profileViews": 0,
@@ -53,10 +53,10 @@
    "url": "https://bsky.app/profile/serpentinenews.bsky.social",
    "followers": 5,
    "followersLabel": "followers",
-   "posts": 118,
+   "posts": 122,
    "week": {
-    "posts": 91,
-    "likes": 64,
+    "posts": 95,
+    "likes": 67,
     "reposts": 9,
     "comments": 18
    }
@@ -96,7 +96,7 @@
   {
    "day": "2026-12-14",
    "youtube": 1,
-   "instagram": 2,
+   "instagram": 1,
    "facebook": 1,
    "bluesky": 5,
    "mastodon": 3
