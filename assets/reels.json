@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:42:40.538Z",
+ "updated": "2026-12-14T17:17:00.146Z",
  "reels": [
   {
    "key": "4d6da7c211f1-q",
@@ -16,12 +16,12 @@
    "bsky": true,
    "ig": {
     "views": 2,
-    "reach": 1,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 823
+    "ig_reels_avg_watch_time": 1013
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -53,12 +53,12 @@
    "bsky": true,
    "ig": {
     "views": 20,
-    "reach": 13,
+    "reach": 16,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2896
+    "ig_reels_avg_watch_time": 3454
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -69,7 +69,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 19,
+    "views": 20,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -89,13 +89,13 @@
    "ask": "Would you share a heat network?",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 589
+    "ig_reels_avg_watch_time": 651
    },
    "fb": {
     "post_video_avg_time_watched": 1799,
@@ -126,13 +126,13 @@
    "ask": "Would you allow it under your town?",
    "bsky": true,
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 14,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 979
+    "ig_reels_avg_watch_time": 1040
    },
    "fb": {
     "post_video_avg_time_watched": 2178,
@@ -217,7 +217,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 0,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -254,7 +254,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -275,12 +275,12 @@
    "bsky": true,
    "ig": {
     "views": 1,
-    "reach": 0,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1065
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -312,12 +312,12 @@
    "bsky": true,
    "ig": {
     "views": 1,
-    "reach": 0,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1140
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -369,6 +369,37 @@
     "likes": 0,
     "comments": 0,
     "privacy": "public"
+   }
+  },
+  {
+   "key": "773184cd015d",
+   "day": "2026-12-14",
+   "headline": "LA Metro orders 26 Solaris electric buses for Los Angeles County",
+   "kind": "fact",
+   "hook": "Los Angeles just ordered buses from Poland. Guess how many.",
+   "lines": [
+    "LA Metro.",
+    "Built in Poland.",
+    "All electric."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
    }
   },
   {
@@ -682,13 +713,13 @@
    "ask": "Would you trust it?",
    "bsky": true,
    "ig": {
-    "views": 271,
-    "reach": 257,
+    "views": 272,
+    "reach": 262,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1659
+    "ig_reels_avg_watch_time": 1647
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -744,13 +775,13 @@
    "ask": "Should dairies face tougher rules?",
    "bsky": true,
    "ig": {
-    "views": 4,
-    "reach": 4,
+    "views": 5,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1197
+    "ig_reels_avg_watch_time": 1060
    },
    "fb": {
     "post_video_avg_time_watched": 7002,
@@ -775,13 +806,13 @@
    "ask": "Should Canada copy this?",
    "bsky": true,
    "ig": {
-    "views": 23,
-    "reach": 21,
+    "views": 24,
+    "reach": 22,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2425
+    "ig_reels_avg_watch_time": 2345
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -930,13 +961,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 92,
-    "reach": 71,
+    "views": 103,
+    "reach": 81,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2254
+    "ig_reels_avg_watch_time": 2165
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -963,7 +994,7 @@
    "ig": {
     "views": 7,
     "reach": 6,
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
@@ -1105,7 +1136,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 161,
+    "views": 162,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1701,7 +1732,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 175,
+    "views": 177,
     "likes": 0,
     "comments": 2,
     "privacy": "public"

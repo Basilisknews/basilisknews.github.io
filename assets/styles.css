@@ -425,3 +425,21 @@ h1.eyebrow{font-size:12px;font-weight:500;letter-spacing:.12em;line-height:1}
 .ad-band .ad,.ad-unit{border-radius:16px}
 .pill{border-radius:10px}
 .search-btn,.swatch-btn{border-color:color-mix(in srgb,var(--ink) 9%,transparent)}
+
+/* ===== press pass (2026-12-14): reads more like a newspaper, same layout and interactions =====
+   serif headlines (Newsreader), thin rules over section heads, small-caps section labels,
+   a masthead rule under the top bar. Remove this block (and Newsreader in build.js fonts) to undo. */
+:root{--serif:"Newsreader","Source Serif 4",Georgia,serif}
+.card h3,.lead-body h2,.lead-body h3,.article h1,.blog h3,.next-read strong,.ad-copy strong{font-family:var(--serif);font-weight:600;letter-spacing:-.01em}
+.card h3{font-size:23px;line-height:1.18}
+.lead-body h3,.lead-body h2{letter-spacing:-.02em;line-height:1.06}
+.article h1{letter-spacing:-.025em;line-height:1.05}
+.hero-title{font-family:var(--serif);font-weight:600;letter-spacing:-.035em}
+.hero-title em{font-family:var(--serif);font-style:italic;font-weight:400}
+.section-head{border-top:1px solid color-mix(in srgb,var(--ink) 22%,transparent);padding-top:22px}
+.section-head h2,.pulse-head h2{font-family:var(--serif);font-weight:600;letter-spacing:-.025em}
+.topbar{border-bottom:1px solid color-mix(in srgb,var(--ink) 14%,transparent)!important}
+.topbar:after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:1px;background:color-mix(in srgb,var(--ink) 8%,transparent)}
+.tag,.eyebrow{font-variant-caps:all-small-caps;letter-spacing:.08em;font-size:13px;text-transform:none}
+.prose{font-family:var(--serif);font-size:21px;line-height:1.65}
+.article .lede{font-family:var(--serif);font-style:italic}
