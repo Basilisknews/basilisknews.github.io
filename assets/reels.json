@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T12:33:02.658Z",
+ "updated": "2026-12-14T14:47:16.188Z",
  "reels": [
   {
    "key": "4d6da7c211f1-q",
@@ -32,7 +32,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -50,6 +50,154 @@
     "Among the biggest."
    ],
    "style": "record",
+   "bsky": true,
+   "ig": {
+    "views": 2,
+    "reach": 1,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 640
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "4ae8c268ed40-q",
+   "day": "2026-12-14",
+   "headline": "High costs stall New York's thermal energy network push",
+   "kind": "question",
+   "hook": "Would you share heat with your neighbors? New York wants you to.",
+   "lines": [
+    "Pipes underground.",
+    "Heat pumps.",
+    "High costs."
+   ],
+   "ask": "Would you share a heat network?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 1799,
+    "post_video_view_time": 1799,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 1,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "3068694bcca9-q",
+   "day": "2026-12-14",
+   "headline": "Old 1940s oil well raises leak fears over Illinois CO2 storage plan",
+   "kind": "question",
+   "hook": "Would you want CO2 buried under your town? Illinois is asking.",
+   "lines": [
+    "Deep underground.",
+    "One old well.",
+    "Neighbors worried."
+   ],
+   "ask": "Would you allow it under your town?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 2178,
+    "post_video_view_time": 2178,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 1,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "773184cd015d-q",
+   "day": "2026-12-14",
+   "headline": "LA Metro orders 26 Solaris electric buses for Los Angeles County",
+   "kind": "question",
+   "hook": "Would you ride an electric bus to work? LA just ordered a batch.",
+   "lines": [
+    "Los Angeles.",
+    "Zero tailpipes.",
+    "Coming to Metro."
+   ],
+   "ask": "Would you ride one daily?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 2,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "635bc357eec3-q",
+   "day": "2026-12-14",
+   "headline": "AMEA Power finances Egypt's first standalone battery storage projects",
+   "kind": "question",
+   "hook": "Guess who's building their first big batteries? Egypt just got the cash.",
+   "lines": [
+    "Two sites.",
+    "Financing closed.",
+    "A first."
+   ],
+   "ask": "Is your country moving fast enough?",
    "bsky": true,
    "ig": {
     "views": 0,
@@ -89,13 +237,13 @@
    "ask": "Hybrid or full EV for you?",
    "bsky": true,
    "ig": {
-    "views": 28,
-    "reach": 26,
+    "views": 30,
+    "reach": 28,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2063
+    "ig_reels_avg_watch_time": 1943
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -164,12 +312,12 @@
    "bsky": true,
    "ig": {
     "views": 145,
-    "reach": 132,
+    "reach": 133,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1963
+    "ig_reels_avg_watch_time": 1956
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -201,12 +349,12 @@
    "bsky": true,
    "ig": {
     "views": 12,
-    "reach": 9,
+    "reach": 10,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1964
+    "ig_reels_avg_watch_time": 1848
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -262,13 +410,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 73,
-    "reach": 59,
+    "views": 108,
+    "reach": 91,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2972
+    "ig_reels_avg_watch_time": 2362
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -294,12 +442,12 @@
    "bsky": true,
    "ig": {
     "views": 10,
-    "reach": 7,
+    "reach": 8,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2815
+    "ig_reels_avg_watch_time": 2520
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -324,13 +472,13 @@
    "ask": "Is your state keeping up?",
    "bsky": true,
    "ig": {
-    "views": 7,
-    "reach": 6,
+    "views": 15,
+    "reach": 12,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 727
+    "ig_reels_avg_watch_time": 983
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -355,13 +503,13 @@
    "ask": "Who really won?",
    "bsky": true,
    "ig": {
-    "views": 19,
-    "reach": 16,
+    "views": 47,
+    "reach": 38,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1177
+    "ig_reels_avg_watch_time": 1385
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -386,13 +534,13 @@
    "ask": "Would you trust it?",
    "bsky": true,
    "ig": {
-    "views": 115,
-    "reach": 98,
+    "views": 164,
+    "reach": 143,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1952
+    "ig_reels_avg_watch_time": 1889
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -417,13 +565,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 103,
-    "reach": 85,
+    "views": 106,
+    "reach": 103,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1350
+    "ig_reels_avg_watch_time": 1322
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -448,13 +596,13 @@
    "ask": "Should dairies face tougher rules?",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 4,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 861
+    "ig_reels_avg_watch_time": 1197
    },
    "fb": {
     "post_video_avg_time_watched": 7002,
@@ -479,13 +627,13 @@
    "ask": "Should Canada copy this?",
    "bsky": true,
    "ig": {
-    "views": 6,
-    "reach": 4,
+    "views": 14,
+    "reach": 13,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 3079
+    "ig_reels_avg_watch_time": 2774
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -510,13 +658,13 @@
    "style": "stakes",
    "bsky": true,
    "ig": {
-    "views": 164,
-    "reach": 147,
+    "views": 166,
+    "reach": 149,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1895
+    "ig_reels_avg_watch_time": 1905
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -541,13 +689,13 @@
    "ask": "Would you buy SpaceX solar?",
    "bsky": true,
    "ig": {
-    "views": 100,
-    "reach": 39,
+    "views": 142,
+    "reach": 132,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2396
+    "ig_reels_avg_watch_time": 1869
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -603,13 +751,13 @@
    "ask": "Did Nissan pick right?",
    "bsky": true,
    "ig": {
-    "views": 144,
-    "reach": 137,
+    "views": 146,
+    "reach": 139,
     "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 3015
+    "ig_reels_avg_watch_time": 3004
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -634,13 +782,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 47,
-    "reach": 43,
-    "likes": 0,
+    "views": 58,
+    "reach": 46,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1460
+    "ig_reels_avg_watch_time": 2362
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -696,13 +844,13 @@
    "style": "reveal",
    "bsky": true,
    "ig": {
-    "views": 132,
-    "reach": 127,
+    "views": 133,
+    "reach": 128,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1714
+    "ig_reels_avg_watch_time": 1739
    },
    "fb": {
     "post_video_avg_time_watched": 0,
