@@ -546,3 +546,10 @@ h1.eyebrow{font-size:12px;font-weight:500;letter-spacing:.12em;line-height:1}
 .hero-cta{justify-content:center}
 .today{width:fit-content;max-width:100%;text-align:left}
 .ix-note{border-left:4px solid var(--pop,#e3b866);padding:10px 14px;background:var(--promo-bg);font-size:16px;line-height:1.5}.ix-also{padding-left:20px;line-height:1.7;color:var(--body)}
+/* list pages and menu (2026-12-14): serif headlines on Index, builds, teardowns, archive; menu never wraps */
+.arch strong{font-family:var(--serif);font-weight:700;font-size:22px;line-height:1.2;letter-spacing:-.01em}
+.article h2,.article h3,.ix-ep h2{font-family:var(--serif);font-weight:700;letter-spacing:-.015em}
+.ix-ep h2 .small{font-family:Inter,sans-serif;font-weight:400}
+.topnav a{white-space:nowrap}
+@media (max-width:1100px){.topnav{gap:14px}.topnav a{font-size:14px}}
+@media (max-width:960px){.topnav{display:none}}
