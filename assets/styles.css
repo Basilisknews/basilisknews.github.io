@@ -402,3 +402,26 @@ h1.eyebrow{font-size:12px;font-weight:500;letter-spacing:.12em;line-height:1}
 /* stats: reel format tags */
 .rtag{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:600;background:rgba(148,163,184,.15);color:#cbd5e1;white-space:nowrap}
 .rtag.rq{background:rgba(56,189,248,.18);color:#7dd3fc}
+
+/* ===== clean pass (2026-12-14): same layout and interactions, less visual noise =====
+   flatter cards without the coloured top strip, quieter background lines and glows,
+   calmer headline sizes, more breathing room. Remove this block to undo. */
+.card{border-radius:16px;padding:24px;gap:12px;border-color:color-mix(in srgb,var(--ink) 9%,transparent)}
+.card:after{display:none}
+.card:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--accent) 35%,transparent)}
+.card:before{background:radial-gradient(360px circle at var(--mx,50%) var(--my,0%),color-mix(in srgb,var(--accent) 10%,transparent),transparent 50%)}
+.card{margin-bottom:24px}
+.card h3{font-size:21px;line-height:1.2;letter-spacing:-.015em}
+.lead{border-radius:20px;box-shadow:none;border-color:color-mix(in srgb,var(--ink) 9%,transparent)}
+.contours{opacity:.45}
+.lead-art .contours,.lead-art svg{opacity:.5}
+.hero-title{font-size:clamp(48px,8.5vw,128px)}
+.section-head h2,.pulse-head h2{font-size:clamp(32px,4.2vw,54px);letter-spacing:-.035em}
+.news,.blog,.pulse-wrap{padding-top:112px}
+.ticker{background:transparent;border-color:color-mix(in srgb,var(--ink) 7%,transparent)}
+.ticker-track{opacity:.8}
+.num{color:inherit}
+.chip{border-color:color-mix(in srgb,var(--ink) 9%,transparent)}
+.ad-band .ad,.ad-unit{border-radius:16px}
+.pill{border-radius:10px}
+.search-btn,.swatch-btn{border-color:color-mix(in srgb,var(--ink) 9%,transparent)}
