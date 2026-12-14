@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:02:30.804Z",
+ "updated": "2026-12-14T22:46:44.699Z",
  "reels": [
   {
    "key": "4d6da7c211f1-q",
@@ -299,7 +299,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 56,
+    "views": 57,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -320,13 +320,13 @@
    "ask": "Is gas really a bridge fuel?",
    "bsky": true,
    "ig": {
-    "views": 4,
-    "reach": 3,
+    "views": 5,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 867
+    "ig_reels_avg_watch_time": 790
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -337,7 +337,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -396,13 +396,13 @@
    "style": "reveal",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 3797
+    "ig_reels_avg_watch_time": 2247
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -428,13 +428,13 @@
    "ask": "Should your state do this?",
    "bsky": true,
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1499
+    "ig_reels_avg_watch_time": 3236
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -492,13 +492,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 15,
-    "reach": 9,
+    "views": 17,
+    "reach": 14,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2318
+    "ig_reels_avg_watch_time": 1896
    },
    "fb": {
     "post_video_avg_time_watched": 2338,
@@ -524,13 +524,13 @@
    "ask": "Smart reuse or risky?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 689
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -556,13 +556,13 @@
    "ask": "Fast-track or slow down?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 4,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 804
    },
    "fb": {
     "post_video_avg_time_watched": 11232,
@@ -588,13 +588,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 2656
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -619,6 +619,75 @@
    ],
    "style": "reveal",
    "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "key": "a8a5e8b8acbd",
+   "day": "2026-12-14",
+   "headline": "Wunder secures $200M from ClearGen for U.S. commercial solar",
+   "kind": "fact",
+   "opening": "cold",
+   "hook": "Big buildings are going solar. Someone just wrote a huge check.",
+   "lines": [
+    "Big landlords.",
+    "Across the U.S.",
+    "More solar."
+   ],
+   "style": "stakes",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "key": "aca5b3586ce0",
+   "day": "2026-12-14",
+   "headline": "New York Power Authority proposes 3.8 GW of renewables, mostly storage",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "New York just pitched a giant batch of new power. How big?",
+   "lines": [
+    "New York.",
+    "Mostly batteries.",
+    "Tax credits expiring."
+   ],
+   "style": "question",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "key": "f680af4a3b4c",
+   "day": "2026-12-14",
+   "headline": "Uber adds EV fast charging to Driver app in three California cities",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Uber drivers can now charge without leaving the app. Where?",
+   "lines": [
+    "Find a charger.",
+    "Plug in.",
+    "Pay in the app."
+   ],
+   "style": "stakes",
    "ig": {
     "views": 0,
     "reach": 0,
@@ -823,12 +892,12 @@
    "bsky": true,
    "ig": {
     "views": 109,
-    "reach": 97,
+    "reach": 98,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2299
+    "ig_reels_avg_watch_time": 2282
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -1238,13 +1307,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 17,
-    "reach": 11,
+    "views": 18,
+    "reach": 13,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2019
+    "ig_reels_avg_watch_time": 2039
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -2000,7 +2069,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 177,
+    "views": 178,
     "likes": 0,
     "comments": 2,
     "privacy": "public"
