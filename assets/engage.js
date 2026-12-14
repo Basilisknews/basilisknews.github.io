@@ -1,4 +1,4 @@
-// Basilisk engagement layer. Everything stays in the reader's own browser.
+// Serpentine News engagement layer. Everything stays in the reader's own browser.
 // Ideas used: goal gradient (progress ring), completion drive (caught up state),
 // streaks, novelty ("new since your last visit"), curiosity gap (up next teasers),
 // low friction (2 minute briefing deck), personal relevance (topic affinity).

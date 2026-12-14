@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-14T15:07:59.593Z",
- "sessions": 164,
+ "updated": "2026-12-14T16:23:10.470Z",
+ "sessions": 170,
  "multiPage": 4,
- "newVisitors": 157,
+ "newVisitors": 163,
  "returning": 3,
  "device": {
   "mobile": 45,
-  "desktop": 122
+  "desktop": 127
  },
  "sources": {
   "facebook": 19,
   "instagram": 0,
   "bluesky": 29,
-  "mastodon": 18,
+  "mastodon": 19,
   "google": 1,
   "bing": 0,
   "duckduckgo": 0,
   "x": 0,
   "reddit": 0,
   "linkedin": 0,
-  "youtube": 78,
+  "youtube": 82,
   "groups": 0,
   "shares": 2,
   "ads": 0,
@@ -36,14 +36,14 @@
   10,
   9,
   11,
-  15,
+  16,
   13,
-  6,
-  2,
+  9,
+  3,
   7,
   6,
   8,
-  8,
+  9,
   7,
   17,
   13,
@@ -55,18 +55,18 @@
  ],
  "weekdays": [
   32,
-  19,
+  25,
   11,
   17,
   31,
-  0,
+  17,
   50
  ],
  "depth": {
-  "25": 28,
-  "50": 26,
-  "75": 21,
-  "100": 15
+  "25": 29,
+  "50": 27,
+  "75": 22,
+  "100": 16
  },
  "dwell": {
   "0-10": 25,
@@ -80,7 +80,7 @@
   "Energy": {
    "seen": 3,
    "clicked": 0,
-   "reads": 78,
+   "reads": 80,
    "engaged": 4,
    "rate": 0,
    "engagedShare": 5
@@ -120,7 +120,7 @@
   "Business": {
    "seen": 1,
    "clicked": 0,
-   "reads": 17,
+   "reads": 18,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -128,7 +128,7 @@
   "Science": {
    "seen": 0,
    "clicked": 0,
-   "reads": 2,
+   "reads": 5,
    "engaged": 0,
    "rate": null,
    "engagedShare": 0
@@ -146,9 +146,9 @@
    "rate": 0
   },
   "3": {
-   "seen": 0,
+   "seen": 2,
    "clicked": 0,
-   "rate": null
+   "rate": 0
   },
   "4-6": {
    "seen": 3,

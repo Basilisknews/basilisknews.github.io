@@ -1,4 +1,4 @@
-// Basilisk stats: anonymous counts only (no cookies, no personal data, nothing that identifies a reader).
+// Serpentine News stats: anonymous counts only (no cookies, no personal data, nothing that identifies a reader).
 // Counts live at abacus.jasoncameron.dev under the namespace below; lib/insights.js and stats.html read them.
 // What is counted, all as plain totals:
 //   views, visits (sessions), where visits come from, device type, hour and weekday of the visit,

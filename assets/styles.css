@@ -1,5 +1,7 @@
-/* Basilisk. Every colour comes from the active colourway (data-theme on <html>). No greens by design. */
-:root,[data-theme="arctic"]{--bg:#0a1120;--bg2:#0f1a2e;--card:#122038;--line:#ffffff16;--ink:#eaf3ff;--muted:#8fa3bf;--accent:#7fd6ff;--accent-ink:#06101f;--glow:#7fd6ff30;--pop:#ff8a7a;--c1:#7fd6ff;--c2:#b9a6ff;--c3:#ffc978;--c4:#ff8a7a;--c5:#6f9bff;--c6:#f5a3ff;--c7:#ffd8a8;color-scheme:dark}
+/* Serpentine News. Every colour comes from the active colourway (data-theme on <html>). Default is Serpentine: black, forest green and mint, from serpentine.ca. */
+:root,[data-theme="serpentine"]{--bg:#0a0a0a;--bg2:#0e1a16;--card:#121a17;--line:#ffffff17;--ink:#f5f6f5;--muted:#9aa59f;--accent:#a8d8be;--accent-ink:#0a0a0a;--glow:#a8d8be2e;--pop:#e3b866;--c1:#a8d8be;--c2:#7fa392;--c3:#e3b866;--c4:#f08a6c;--c5:#5fb58a;--c6:#c9d6cf;--c7:#d9c49a;color-scheme:dark}
+[data-theme="paper"]{--bg:#f5f6f5;--bg2:#eceeec;--card:#ffffff;--line:#0a0a0a17;--ink:#0a0a0a;--muted:#5f6461;--accent:#0b4f35;--accent-ink:#ffffff;--glow:#0b4f3522;--pop:#8a6c3e;--c1:#0b4f35;--c2:#4a7a64;--c3:#8a6c3e;--c4:#b5523b;--c5:#2f6f8f;--c6:#6b7d74;--c7:#a8885a;color-scheme:light}
+[data-theme="arctic"]{--bg:#0a1120;--bg2:#0f1a2e;--card:#122038;--line:#ffffff16;--ink:#eaf3ff;--muted:#8fa3bf;--accent:#7fd6ff;--accent-ink:#06101f;--glow:#7fd6ff30;--pop:#ff8a7a;--c1:#7fd6ff;--c2:#b9a6ff;--c3:#ffc978;--c4:#ff8a7a;--c5:#6f9bff;--c6:#f5a3ff;--c7:#ffd8a8;color-scheme:dark}
 [data-theme="ultraviolet"]{--bg:#0d0618;--bg2:#150b26;--card:#1b0f31;--line:#ffffff16;--ink:#f4ecff;--muted:#a593c2;--accent:#b98bff;--accent-ink:#0d0618;--glow:#b98bff33;--pop:#ff7ad9;--c1:#b98bff;--c2:#ff7ad9;--c3:#ffcf6b;--c4:#7aa8ff;--c5:#ff8a7a;--c6:#d9c2ff;--c7:#8fd9ff;color-scheme:dark}
 [data-theme="molten"]{--bg:#140805;--bg2:#1d0f0a;--card:#24130d;--line:#ffffff14;--ink:#fff1e8;--muted:#b39a8c;--accent:#ff6a2b;--accent-ink:#140805;--glow:#ff6a2b33;--pop:#ffb000;--c1:#ff6a2b;--c2:#ffb000;--c3:#ff8fa3;--c4:#ffd9b0;--c5:#c79bff;--c6:#ff4d4d;--c7:#8fc6ff;color-scheme:dark}
 [data-theme="lemon"]{--bg:#111111;--bg2:#191919;--card:#1e1e1e;--line:#ffffff16;--ink:#ffffff;--muted:#a3a3a3;--accent:#f5f500;--accent-ink:#111111;--glow:#f5f50026;--pop:#ff5c8a;--c1:#f5f500;--c2:#ff5c8a;--c3:#7ab8ff;--c4:#ffffff;--c5:#ffa24d;--c6:#c79bff;--c7:#9fd8ff;color-scheme:dark}
@@ -17,9 +19,9 @@ kbd{font:500 11px "JetBrains Mono",monospace;border:1px solid var(--line);border
 /* top bar */
 .topbar{position:fixed;inset:0 0 auto;z-index:40;display:flex;align-items:center;gap:24px;padding:14px clamp(16px,4vw,40px);backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 70%,transparent);border-bottom:1px solid transparent;transition:border-color .3s}
 .topbar.scrolled{border-color:var(--line)}
-.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:-.04em;text-decoration:none}
-.brand-mark{width:22px;height:22px;border-radius:7px;background:var(--accent);box-shadow:0 0 24px var(--glow);position:relative;overflow:hidden}
-.brand-mark:after{content:"";position:absolute;inset:9px -4px auto;height:4px;border-radius:4px;background:var(--bg);transform:rotate(-12deg)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand-mark{width:24px;height:20px;background:var(--accent);-webkit-mask:url(ads/serpentine-mark.svg) center/contain no-repeat;mask:url(ads/serpentine-mark.svg) center/contain no-repeat;flex:none}
+.brand-word{font:600 14px/1 Inter,"Inter Tight",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.24em;color:var(--ink)}.brand-sub{font:500 12px/1 "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.14em;color:var(--accent);border:1px solid var(--line);border-radius:5px;padding:4px 6px}
 .topnav{display:flex;gap:22px;margin-right:auto}.topnav a{text-decoration:none;color:var(--muted);font-weight:500;font-size:15px;transition:color .2s}.topnav a:hover{color:var(--ink)}
 .top-actions{display:flex;gap:10px;align-items:center}
 .search-btn,.swatch-btn{background:var(--card);border:1px solid var(--line);color:var(--muted);border-radius:999px;height:38px;display:flex;align-items:center;gap:10px;padding:0 8px 0 14px;font:inherit;font-size:14px;cursor:pointer}

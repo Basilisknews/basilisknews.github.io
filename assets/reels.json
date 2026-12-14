@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:47:16.188Z",
+ "updated": "2026-12-14T16:17:22.758Z",
  "reels": [
   {
    "key": "4d6da7c211f1-q",
@@ -15,13 +15,13 @@
    "ask": "Should your coal plants do this?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 823
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -32,7 +32,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 1,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -52,13 +52,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 2,
-    "reach": 1,
+    "views": 14,
+    "reach": 11,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 640
+    "ig_reels_avg_watch_time": 2973
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -69,7 +69,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 1,
+    "views": 20,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -89,13 +89,13 @@
    "ask": "Would you share a heat network?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 589
    },
    "fb": {
     "post_video_avg_time_watched": 1799,
@@ -106,7 +106,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 0,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -126,13 +126,13 @@
    "ask": "Would you allow it under your town?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 2,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 645
    },
    "fb": {
     "post_video_avg_time_watched": 2178,
@@ -180,7 +180,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 2,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -198,6 +198,117 @@
     "A first."
    ],
    "ask": "Is your country moving fast enough?",
+   "bsky": true,
+   "ig": {
+    "views": 2,
+    "reach": 2,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 542
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "2db065a83e09-q",
+   "day": "2026-12-14",
+   "headline": "Otero County approves $468M in bonds for NextEra battery projects",
+   "kind": "question",
+   "hook": "Would your county back a giant battery? Otero County just did.",
+   "lines": [
+    "New Mexico.",
+    "NextEra builds.",
+    "County approves."
+   ],
+   "ask": "Would your town say yes?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "3068694bcca9",
+   "day": "2026-12-14",
+   "headline": "Old 1940s oil well raises leak fears over Illinois CO2 storage plan",
+   "kind": "fact",
+   "hook": "An old oil well could let buried CO2 escape. How much is at stake?",
+   "lines": [
+    "Central Illinois.",
+    "A well from the 1940s.",
+    "An escape route?"
+   ],
+   "style": "stakes",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "159d278cbcc2-q",
+   "day": "2026-12-14",
+   "headline": "Fossil fuel company carbon emissions hit record high, study finds",
+   "kind": "question",
+   "hook": "Gas or coal, which is growing? Both, says new data.",
+   "lines": [
+    "Fossil firms.",
+    "A new record.",
+    "Gas leads."
+   ],
+   "ask": "Is gas really a bridge fuel?",
    "bsky": true,
    "ig": {
     "views": 0,
@@ -311,7 +422,7 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 145,
+    "views": 146,
     "reach": 133,
     "likes": 1,
     "comments": 0,
@@ -411,12 +522,12 @@
    "bsky": true,
    "ig": {
     "views": 108,
-    "reach": 91,
+    "reach": 97,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2362
+    "ig_reels_avg_watch_time": 2299
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -472,13 +583,13 @@
    "ask": "Is your state keeping up?",
    "bsky": true,
    "ig": {
-    "views": 15,
-    "reach": 12,
+    "views": 18,
+    "reach": 15,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 983
+    "ig_reels_avg_watch_time": 953
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -503,13 +614,13 @@
    "ask": "Who really won?",
    "bsky": true,
    "ig": {
-    "views": 47,
-    "reach": 38,
+    "views": 92,
+    "reach": 77,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1385
+    "ig_reels_avg_watch_time": 1199
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -534,13 +645,13 @@
    "ask": "Would you trust it?",
    "bsky": true,
    "ig": {
-    "views": 164,
-    "reach": 143,
-    "likes": 1,
+    "views": 256,
+    "reach": 237,
+    "likes": 2,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1889
+    "ig_reels_avg_watch_time": 1675
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -627,13 +738,13 @@
    "ask": "Should Canada copy this?",
    "bsky": true,
    "ig": {
-    "views": 14,
-    "reach": 13,
+    "views": 20,
+    "reach": 16,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2774
+    "ig_reels_avg_watch_time": 2694
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -659,12 +770,12 @@
    "bsky": true,
    "ig": {
     "views": 166,
-    "reach": 149,
+    "reach": 150,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1905
+    "ig_reels_avg_watch_time": 1920
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -720,13 +831,13 @@
    "style": "stakes",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 934
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -782,13 +893,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 58,
-    "reach": 46,
+    "views": 84,
+    "reach": 69,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2362
+    "ig_reels_avg_watch_time": 2373
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -844,7 +955,7 @@
    "style": "reveal",
    "bsky": true,
    "ig": {
-    "views": 133,
+    "views": 134,
     "reach": 128,
     "likes": 1,
     "comments": 0,
@@ -957,7 +1068,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 161,
+    "views": 162,
     "likes": 0,
     "comments": 0,
     "privacy": "public"

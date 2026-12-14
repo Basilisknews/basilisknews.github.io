@@ -1,4 +1,4 @@
-// Basilisk front end: contour hero, filters, reader drawer, search, pulse chart, colourways.
+// Serpentine News front end: contour hero, filters, reader drawer, search, pulse chart, colourways.
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -14,6 +14,8 @@
 
   // ---------- colourways ----------
   const THEMES = [
+    ['serpentine', 'Serpentine', 'Black, forest green, mint', ['#0a0a0a', '#0e1a16', '#a8d8be', '#0b4f35']],
+    ['paper', 'Paper', 'Light, forest green', ['#f5f6f5', '#ffffff', '#0b4f35', '#8a6c3e']],
     ['arctic', 'Arctic', 'Deep navy, ice blue, lavender', ['#0a1120', '#122038', '#7fd6ff', '#b9a6ff']],
     ['ultraviolet', 'Ultraviolet', 'Night violet, soft pink', ['#0d0618', '#1b0f31', '#b98bff', '#ff7ad9']],
     ['molten', 'Molten', 'Near black, lava orange', ['#140805', '#24130d', '#ff6a2b', '#ffb000']],
@@ -29,7 +31,7 @@
     const opt = e.target.closest('[data-theme-id]');
     if (opt) {
       document.documentElement.dataset.theme = opt.dataset.themeId;
-      try { localStorage.setItem('ws-theme', opt.dataset.themeId); } catch {} // raw string, read by the boot script in <head>
+      try { localStorage.setItem('sn-theme', opt.dataset.themeId); } catch {} // raw string, read by the boot script in <head>
       drawThemes(); dispatchEvent(new Event('themechange')); return;
     }
     if (e.target.closest('[data-open-themes]')) { drawThemes(); panel.hidden = !panel.hidden; return; }
