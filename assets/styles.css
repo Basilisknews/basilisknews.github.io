@@ -354,7 +354,9 @@ h1.eyebrow{font-size:12px;font-weight:500;letter-spacing:.12em;line-height:1}
 
 /* ===== calm colour pass (2026-12-08): navy and blue only on the default and light looks ===== */
 /* topic colours become shades of the one brand blue, so the hero glow, topic rings, dots and chips stop competing */
-:root,[data-theme="arctic"]{--c1:#7fd6ff;--c2:#93c9f5;--c3:#a9dcff;--c4:#6fb6e8;--c5:#8cc4ee;--c6:#b5d8f5;--c7:#9ccfff}
+[data-theme="arctic"]{--c1:#7fd6ff;--c2:#93c9f5;--c3:#a9dcff;--c4:#6fb6e8;--c5:#8cc4ee;--c6:#b5d8f5;--c7:#9ccfff}
+:root,[data-theme="serpentine"]{--c1:#a8d8be;--c2:#93cbb0;--c3:#bfe3cf;--c4:#7fbf9f;--c5:#9fd1b7;--c6:#c9e8d7;--c7:#8cc5a8}
+[data-theme="paper"]{--c1:#0b4f35;--c2:#1f6146;--c3:#2e6f52;--c4:#0f3b2c;--c5:#3a7a5c;--c6:#245a42;--c7:#4a8467}
 [data-theme="ice"]{--c1:#1b3cff;--c2:#2f55e0;--c3:#3d6be8;--c4:#1d4fc4;--c5:#4a74f0;--c6:#2a47b8;--c7:#5580f2}
 /* figures in headlines stand out in the brand blue, not a new colour */
 .num{color:var(--accent)}
