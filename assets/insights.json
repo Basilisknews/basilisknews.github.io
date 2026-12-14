@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-14T06:38:49.301Z",
- "sessions": 150,
+ "updated": "2026-12-14T10:52:53.717Z",
+ "sessions": 151,
  "multiPage": 4,
- "newVisitors": 142,
+ "newVisitors": 143,
  "returning": 3,
  "device": {
   "mobile": 42,
-  "desktop": 108
+  "desktop": 109
  },
  "sources": {
   "facebook": 19,
@@ -25,7 +25,7 @@
   "ads": 0,
   "email": 0,
   "direct": 20,
-  "other": 0
+  "other": 1
  },
  "hours": [
   3,
@@ -37,7 +37,7 @@
   4,
   10,
   12,
-  9,
+  10,
   6,
   2,
   6,
@@ -55,7 +55,7 @@
  ],
  "weekdays": [
   32,
-  1,
+  2,
   11,
   17,
   31,
