@@ -20,7 +20,7 @@ try { localStorage.setItem('bsk-notrack', '1'); } catch {}
 
   const draw = async (get) => {
   // 1. headline numbers and the last 14 days
-  const days = [...Array(14)].map((_, i) => { const d = new Date(); d.setDate(d.getDate() - (13 - i)); return d.toLocaleDateString('en-CA'); });
+  const days = [...Array(14)].map((_, i) => new Date(Date.now() - (13 - i) * 864e5).toLocaleDateString('en-CA', { timeZone: 'America/Toronto' })); // Toronto days, as the counters use
   const total = await get('v-total'); set('#t-total', total);
   const perDay = [];
   for (const d of days) perDay.push((await get(`d-${d}`)) || 0);
@@ -33,8 +33,9 @@ try { localStorage.setItem('bsk-notrack', '1'); } catch {}
   for (const d of days) vis.push((await get(`s-${d}`)) || 0);
   const vmax = Math.max(2500, ...vis);
   $('#visits').innerHTML = vis.map((v, i) => `<div class="sbar" title="${days[i]}: ${v} visits"><span class="sval">${v || ''}</span><i style="height:${(v / vmax) * 100}%"></i><span class="slab">${new Date(days[i] + 'T12:00').toLocaleDateString('en-CA', { month: 'short', day: 'numeric' })}</span></div>`).join('');
+  set('#t-vtoday', vis[13]); set('#t-vweek', vis.slice(7).reduce((a, b) => a + b, 0));
   const left = Math.max(1, Math.round((new Date('2026-12-31T23:59') - Date.now()) / 864e5));
-  $('#goal-line').innerHTML = `Yesterday: <strong>${fmt(vis[12])}</strong> visits. Goal: 2,500 a day by Dec 31, ${left} day${left === 1 ? '' : 's'} left. That is ${fmt(Math.round(2500 / Math.max(1, vis[12])))} times yesterday.`;
+  $('#goal-line').innerHTML = `Today so far: <strong>${fmt(vis[13])}</strong> visits. Yesterday: <strong>${fmt(vis[12])}</strong>. Goal: 2,500 a day by Dec 31, ${left} day${left === 1 ? '' : 's'} left. That is ${fmt(Math.round(2500 / Math.max(1, vis[12])))} times yesterday.`;
 
   // 2. Serpentine ads
   let adClicks = 0;
@@ -48,7 +49,6 @@ try { localStorage.setItem('bsk-notrack', '1'); } catch {}
   }
   $('#ads').innerHTML = rows.join('');
   set('#t-adclicks', adClicks);
-  $('#t-ctr').textContent = total ? `${((adClicks / total) * 100).toFixed(1)}%` : '0%';
 
   // 3. engagement
   for (const [k, sel] of [['c-briefing', '#e-brief'], ['c-story-open', '#e-open'], ['c-source', '#e-source'], ['c-share', '#e-share'], ['c-react', '#e-react'], ['c-follow', '#e-follow']]) set(sel, await get(k));
@@ -71,12 +71,13 @@ try { localStorage.setItem('bsk-notrack', '1'); } catch {}
   try {
     C = await (await fetch('assets/counts.json', { cache: 'no-store' })).json();
     await draw(async (k) => C.values[k] ?? 0);
-    $('#updated').textContent = `Numbers from ${when(C.updated)}, refreshing live…`;
+    $('#updated').textContent = `Site counts from ${when(C.updated)}, refreshing live…`;
   } catch {}
 
+  let socialsAt = null;
   // Social accounts: followers and last-7-day numbers per network (assets/socials.json, written by tools/social-stats.mjs)
   try {
-    const S = await (await fetch('assets/socials.json', { cache: 'no-store' })).json();
+    const S = await (await fetch('assets/socials.json', { cache: 'no-store' })).json(); socialsAt = S.updated;
     const NAMES = { youtube: 'YouTube', instagram: 'Instagram', facebook: 'Facebook', bluesky: 'Bluesky', mastodon: 'Mastodon' };
     const nets = Object.entries(S.networks);
     const first = S.history[0] || {}, last = S.history[S.history.length - 1] || {};
@@ -95,7 +96,7 @@ try { localStorage.setItem('bsk-notrack', '1'); } catch {}
 <div class="stable"><table><thead><tr><th>Network</th><th>Followers</th><th>Posts (7 days)</th><th>Views (7 days)</th><th>Reach (7 days)</th><th>Likes</th><th>Comments</th><th>Shares</th><th>Profile visits</th><th>All-time posts</th></tr></thead><tbody>${nets.map(([k, v]) => v.ok
       ? `<tr><td><a href="${esc(v.url || '#')}" target="_blank" rel="noopener">${NAMES[k] || k}</a> <span class="muted small">${esc(v.name || '')}</span></td><td>${f(v.followers)}${g(growth(k))}</td><td>${f(v.week?.posts)}</td><td>${f(views(v))}</td><td>${f(v.week?.reach)}</td><td>${f(v.week?.likes)}</td><td>${f(v.week?.comments)}</td><td>${f(v.week?.shares ?? v.week?.reposts)}</td><td>${f(v.week?.profileViews)}</td><td>${f(v.posts)}</td></tr>`
       : `<tr><td>${NAMES[k] || k}</td><td colspan="9" class="muted small">Couldn't read it: ${esc(v.error || '')}</td></tr>`).join('')}</tbody></table></div>
-<p class="muted small">Views: YouTube counts views of this week's Shorts, Instagram all views, Facebook video views. Blank means the network doesn't share that number. Updated ${when(S.updated)}</p>`;
+<p class="muted small">Views: YouTube is the views so far on Shorts posted in the last 7 days; Instagram is all views in the last 7 days; Facebook is video views in the last 7 days. Posts count every post, Reels included. Blank means the network doesn't share that number. Updated ${when(S.updated)}</p>`;
   } catch {}
 
   // Reels: views, reach, likes and watch time for each daily Reel (assets/reels.json, written by social.js)
@@ -128,7 +129,7 @@ try { localStorage.setItem('bsk-notrack', '1'); } catch {}
     const src = Object.entries(I.sources || {}).filter(([, v]) => v).sort((a, b) => b[1] - a[1]);
     const ft = I.feedTest || {}, r = ft.ranked || {}, l = ft.latest || {};
     const verdict = r.seen >= 200 && l.seen >= 50 ? (r.rate > l.rate ? `The ranked feed is ahead: ${r.rate}% of cards clicked vs ${l.rate}% for newest first.` : `Newest first is ahead (${l.rate}% vs ${r.rate}%). The ranking needs work.`) : 'Not enough cards seen yet to call it.';
-    $('#insights').innerHTML = `<div class="stiles">${tileH(fmt(I.sessions), 'Visits')}${tileH(pct(I.multiPage, I.sessions), 'Read more than 1 page')}${tileH(pct(I.returning, I.returning + I.newVisitors), 'Returning readers')}${tileH(pct(I.device?.mobile, I.device?.mobile + I.device?.desktop), 'On phones')}${tileH(fmt(I.nextStory), 'Went on to another story')}</div>
+    $('#insights').innerHTML = `<div class="stiles">${tileH(fmt(I.sessions), 'Visits, all time')}${tileH(pct(I.multiPage, I.sessions), 'Read more than 1 page')}${tileH(pct(I.returning, I.returning + I.newVisitors), 'Returning readers')}${tileH(pct(I.device?.mobile, I.device?.mobile + I.device?.desktop), 'On phones')}${tileH(fmt(I.nextStory), 'Went on to another story')}</div>
 <h3>Where visits come from</h3>${src.length ? bars(src.map(([k, v]) => [k[0].toUpperCase() + k.slice(1), v])) : '<p class="muted small">No visits counted yet.</p>'}
 <h3>When readers visit <span class="muted small">their local time</span></h3>
 <div class="sbars hours">${(I.hours || []).map((v, h) => { const m = Math.max(1, ...I.hours); return `<div class="sbar" title="${hr(h)}: ${v} visits"><span class="sval">${v || ''}</span><i style="height:${(v / m) * 100}%"></i><span class="slab">${h % 3 ? '' : hr(h)}</span></div>`; }).join('')}</div>
@@ -157,5 +158,5 @@ ${I.topStories?.length ? `<h3>Most clicked in the feed</h3><div class="stable"><
 
   // live refresh: any read the counter service refuses keeps its saved number instead of dropping to 0
   await draw(async (k) => (await get(k)) ?? C?.values?.[k] ?? 0);
-  $('#updated').textContent = `Updated live ${new Date().toLocaleTimeString('en-CA', { hour: 'numeric', minute: '2-digit' })}`;
+  $('#updated').textContent = `Site counts live as of ${new Date().toLocaleTimeString('en-CA', { hour: 'numeric', minute: '2-digit' })}${socialsAt ? `; social numbers from ${when(socialsAt)}` : ''}`;
 })();

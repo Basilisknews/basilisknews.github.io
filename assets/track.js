@@ -32,7 +32,7 @@
 
   // ---------- page view: total, per day, per page ----------
   const now = new Date();
-  const day = now.toLocaleDateString('en-CA'); // YYYY-MM-DD in the reader's time zone
+  const day = now.toLocaleDateString('en-CA', { timeZone: 'America/Toronto' }); // YYYY-MM-DD, Toronto time, so every reader's visit lands on the same day as the stats page shows (was the reader's own time zone until Dec 14)
   const rel = location.pathname.replace(/^.*?\/(news|blog|sponsored|topic)\//, '$1/').replace(/\.html$/, '');
   const page = /^(news|blog|sponsored|topic)\//.test(rel) ? rel.replace('/', '-') : 'home';
   const isStory = page.startsWith('news-') || page.startsWith('blog-');
