@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:45:00.697Z",
+ "updated": "2026-12-15T00:15:00.629Z",
  "platforms": {
   "bluesky": {
    "posts": 40,
@@ -231,15 +231,15 @@
    ]
   },
   "facebook": {
-   "posts": 39,
-   "scored": 31,
-   "avg": 6.1,
+   "posts": 40,
+   "scored": 32,
+   "avg": 5.9,
    "dims": {
     "hook": [
      {
       "arm": "hook",
-      "n": 9,
-      "avg": 7.9
+      "n": 10,
+      "avg": 7.1
      },
      {
       "arm": "curiosity",
@@ -265,8 +265,8 @@
     "ending": [
      {
       "arm": "question",
-      "n": 17,
-      "avg": 6.3
+      "n": 18,
+      "avg": 5.9
      },
      {
       "arm": "cta",
@@ -282,8 +282,8 @@
     "tags": [
      {
       "arm": "max",
-      "n": 13,
-      "avg": 1.5
+      "n": 14,
+      "avg": 1.4
      }
     ],
     "slot": [
@@ -294,8 +294,8 @@
      },
      {
       "arm": "noon",
-      "n": 7,
-      "avg": 8.4
+      "n": 8,
+      "avg": 7.4
      },
      {
       "arm": "evening",
@@ -344,7 +344,7 @@
   },
   "instagram": {
    "posts": 36,
-   "scored": 32,
+   "scored": 33,
    "avg": 0.1,
    "dims": {
     "first": [
@@ -365,7 +365,7 @@
      },
      {
       "arm": "number",
-      "n": 10,
+      "n": 11,
       "avg": 0.2
      },
      {
@@ -387,21 +387,21 @@
      },
      {
       "arm": "bio",
-      "n": 9,
+      "n": 10,
       "avg": 0.1
      }
     ],
     "tags": [
      {
       "arm": "max",
-      "n": 13,
+      "n": 14,
       "avg": 0.1
      }
     ],
     "look": [
      {
       "arm": "dark",
-      "n": 7,
+      "n": 8,
       "avg": 0.1
      },
      {
@@ -413,7 +413,7 @@
     "slot": [
      {
       "arm": "morning",
-      "n": 14,
+      "n": 15,
       "avg": 0.1
      },
      {
