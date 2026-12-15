@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:32:54.156Z",
+ "updated": "2026-12-15T15:32:48.883Z",
  "reels": [
   {
    "key": "cf08e3262fb4-q",
@@ -15,13 +15,13 @@
    ],
    "ask": "Is this the future?",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 3,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 4842
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -32,7 +32,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 1,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -70,7 +70,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 0,
+    "views": 10,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -91,7 +91,7 @@
    "ask": "Hydrogen or battery?",
    "bsky": true,
    "ig": {
-    "views": 0,
+    "views": 2,
     "reach": 0,
     "likes": 0,
     "comments": 0,
@@ -138,6 +138,145 @@
     "fb_reels_total_plays": 0,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
+   }
+  },
+  {
+   "key": "f7dc207b63b5-q",
+   "day": "2026-12-15",
+   "headline": "Ottawa's Stellantis deal could bring European EV assembly to Brampton",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Should Brampton build European EVs? Ottawa's deal leaves room.",
+   "lines": [
+    "Brampton, Ontario.",
+    "A Stellantis deal.",
+    "Made in Canada."
+   ],
+   "ask": "Would you buy one built here?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "c3b91643545c-q",
+   "day": "2026-12-15",
+   "headline": "Sunrise Wind, New York's largest offshore wind farm, is now online",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Want wind turbines off your coast? New York's biggest is now live.",
+   "lines": [
+    "Long Island.",
+    "Out at sea.",
+    "Power flowing now."
+   ],
+   "ask": "Want one off your coast?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "e44ea8a63fd1",
+   "day": "2026-12-15",
+   "headline": "California solar and battery property tax exemption is set to expire",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "California's solar tax shield is ending. How long did it last?",
+   "lines": [
+    "Rooftop solar.",
+    "Home batteries.",
+    "Higher taxes next."
+   ],
+   "style": "stakes",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "e44ea8a63fd1-q",
+   "day": "2026-12-15",
+   "headline": "California solar and battery property tax exemption is set to expire",
+   "kind": "question",
+   "opening": "cold",
+   "hook": "Should solar raise your taxes? California's protection is ending.",
+   "lines": [
+    "Your roof.",
+    "Your battery.",
+    "Your tax bill."
+   ],
+   "ask": "Fair or not?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
    }
   },
   {
@@ -346,12 +485,12 @@
    "bsky": true,
    "ig": {
     "views": 5,
-    "reach": 4,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 724
+    "ig_reels_avg_watch_time": 778
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -421,13 +560,13 @@
    "style": "stakes",
    "bsky": true,
    "ig": {
-    "views": 9,
-    "reach": 8,
+    "views": 10,
+    "reach": 9,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1883
+    "ig_reels_avg_watch_time": 1890
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -438,7 +577,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 64,
+    "views": 65,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -459,7 +598,7 @@
    "ask": "Is gas really a bridge fuel?",
    "bsky": true,
    "ig": {
-    "views": 7,
+    "views": 8,
     "reach": 7,
     "likes": 0,
     "comments": 0,
@@ -567,13 +706,13 @@
    "ask": "Should your state do this?",
    "bsky": true,
    "ig": {
-    "views": 5,
-    "reach": 5,
+    "views": 6,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 3533
+    "ig_reels_avg_watch_time": 3162
    },
    "fb": {
     "post_video_avg_time_watched": 0,
