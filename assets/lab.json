@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-15T15:30:00.646Z",
+ "updated": "2026-12-15T17:45:00.693Z",
  "platforms": {
   "bluesky": {
-   "posts": 43,
-   "scored": 32,
-   "avg": 1.8,
+   "posts": 44,
+   "scored": 34,
+   "avg": 2,
    "dims": {
     "hook": [
      {
@@ -14,8 +14,8 @@
      },
      {
       "arm": "curiosity",
-      "n": 4,
-      "avg": 0.8
+      "n": 5,
+      "avg": 1.6
      },
      {
       "arm": "number",
@@ -29,8 +29,8 @@
      },
      {
       "arm": "headline",
-      "n": 11,
-      "avg": 2.8
+      "n": 12,
+      "avg": 3.1
      },
      {
       "arm": "question",
@@ -41,8 +41,8 @@
     "tags": [
      {
       "arm": "max",
-      "n": 14,
-      "avg": 3.4
+      "n": 16,
+      "avg": 3.6
      }
     ],
     "cta": [
@@ -53,8 +53,8 @@
      },
      {
       "arm": "arrow",
-      "n": 24,
-      "avg": 2.2
+      "n": 26,
+      "avg": 2.5
      }
     ],
     "look": [
@@ -65,8 +65,8 @@
      },
      {
       "arm": "bright",
-      "n": 7,
-      "avg": 3
+      "n": 9,
+      "avg": 3.6
      }
     ],
     "slot": [
@@ -87,8 +87,8 @@
      },
      {
       "arm": "late",
-      "n": 5,
-      "avg": 2.6
+      "n": 7,
+      "avg": 3.4
      }
     ]
    },
@@ -105,6 +105,17 @@
      }
     },
     {
+     "headline": "U.S. solar passes 300 GW as solar and storage lead 2026 additions",
+     "score": 6,
+     "arms": {
+      "hook": "headline",
+      "tags": "max",
+      "cta": "arrow",
+      "look": "bright",
+      "slot": "late"
+     }
+    },
+    {
      "headline": "27 pollutants found downstream of B.C. Elk Valley coal mines",
      "score": 5,
      "arms": {
@@ -114,24 +125,13 @@
       "look": "bright",
       "slot": "morning"
      }
-    },
-    {
-     "headline": "Energy Dome CO2 battery in Sardinia stores power for 10 hours",
-     "score": 4,
-     "arms": {
-      "hook": "question",
-      "tags": "max",
-      "cta": "arrow",
-      "look": "dark",
-      "slot": "noon"
-     }
     }
    ]
   },
   "mastodon": {
-   "posts": 44,
-   "scored": 33,
-   "avg": 2.2,
+   "posts": 45,
+   "scored": 34,
+   "avg": 2.1,
    "dims": {
     "lead": [
      {
@@ -141,8 +141,8 @@
      },
      {
       "arm": "hook",
-      "n": 9,
-      "avg": 4
+      "n": 10,
+      "avg": 3.7
      },
      {
       "arm": "number",
@@ -158,8 +158,8 @@
     "body": [
      {
       "arm": "short",
-      "n": 15,
-      "avg": 3.5
+      "n": 16,
+      "avg": 3.4
      },
      {
       "arm": "full",
@@ -170,14 +170,14 @@
     "tags": [
      {
       "arm": "max",
-      "n": 15,
-      "avg": 3.3
+      "n": 16,
+      "avg": 3.1
      }
     ],
     "slot": [
      {
       "arm": "morning",
-      "n": 13,
+      "n": 14,
       "avg": 0.8
      },
      {
@@ -231,9 +231,9 @@
    ]
   },
   "facebook": {
-   "posts": 43,
-   "scored": 32,
-   "avg": 5.9,
+   "posts": 44,
+   "scored": 35,
+   "avg": 5.4,
    "dims": {
     "hook": [
      {
@@ -248,8 +248,8 @@
      },
      {
       "arm": "number",
-      "n": 5,
-      "avg": 10
+      "n": 8,
+      "avg": 6.3
      },
      {
       "arm": "stakes",
@@ -270,27 +270,27 @@
      },
      {
       "arm": "cta",
-      "n": 8,
-      "avg": 5.5
+      "n": 9,
+      "avg": 4.9
      },
      {
       "arm": "none",
-      "n": 6,
-      "avg": 6.5
+      "n": 8,
+      "avg": 4.9
      }
     ],
     "tags": [
      {
       "arm": "max",
-      "n": 14,
-      "avg": 1.4
+      "n": 17,
+      "avg": 1.2
      }
     ],
     "slot": [
      {
       "arm": "morning",
-      "n": 10,
-      "avg": 6.4
+      "n": 13,
+      "avg": 4.9
      },
      {
       "arm": "noon",
@@ -344,7 +344,7 @@
   },
   "instagram": {
    "posts": 36,
-   "scored": 33,
+   "scored": 36,
    "avg": 0.1,
    "dims": {
     "first": [
@@ -365,8 +365,8 @@
      },
      {
       "arm": "number",
-      "n": 11,
-      "avg": 0.2
+      "n": 14,
+      "avg": 0.1
      },
      {
       "arm": "stakes",
@@ -387,21 +387,21 @@
      },
      {
       "arm": "bio",
-      "n": 10,
+      "n": 13,
       "avg": 0.1
      }
     ],
     "tags": [
      {
       "arm": "max",
-      "n": 14,
+      "n": 17,
       "avg": 0.1
      }
     ],
     "look": [
      {
       "arm": "dark",
-      "n": 8,
+      "n": 11,
       "avg": 0.1
      },
      {
@@ -413,7 +413,7 @@
     "slot": [
      {
       "arm": "morning",
-      "n": 15,
+      "n": 18,
       "avg": 0.1
      },
      {

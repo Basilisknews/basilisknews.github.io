@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:32:48.883Z",
+ "updated": "2026-12-15T17:47:15.018Z",
  "reels": [
   {
    "key": "cf08e3262fb4-q",
@@ -15,13 +15,13 @@
    ],
    "ask": "Is this the future?",
    "ig": {
-    "views": 3,
-    "reach": 1,
+    "views": 4,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 4842
+    "ig_reels_avg_watch_time": 4752
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -53,13 +53,13 @@
    "ask": "Is that target realistic?",
    "bsky": true,
    "ig": {
-    "views": 2,
-    "reach": 1,
+    "views": 4,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 380
+    "ig_reels_avg_watch_time": 3036
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -91,13 +91,13 @@
    "ask": "Hydrogen or battery?",
    "bsky": true,
    "ig": {
-    "views": 2,
-    "reach": 0,
+    "views": 5,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 2860
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -171,7 +171,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 1,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -192,13 +192,13 @@
    "ask": "Want one off your coast?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1131
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -273,10 +273,110 @@
     "post_video_followers": 0
    },
    "yt": {
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "25b215f14bf4-q",
+   "day": "2026-12-15",
+   "headline": "Philadelphia passes Zero Waste act to cut city waste 60% in five years",
+   "kind": "question",
+   "opening": "cold",
+   "hook": "Should your city copy Philly? It just voted to cut its trash.",
+   "lines": [
+    "Philadelphia.",
+    "Mayor's backing.",
+    "On a clock."
+   ],
+   "ask": "Should your city do this?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "key": "25b215f14bf4",
+   "day": "2026-12-15",
+   "headline": "Philadelphia passes Zero Waste act to cut city waste 60% in five years",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Philadelphia just voted to slash its trash. By how much?",
+   "lines": [
+    "Less landfill.",
+    "Less burning.",
+    "A deadline."
+   ],
+   "style": "question",
+   "ig": {
+    "views": 1,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 7123
+   }
+  },
+  {
+   "key": "52b9ff582ca2-q",
+   "day": "2026-12-15",
+   "headline": "Terravis cold-climate heat pump runs without defrost down to -35 C",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you ditch your furnace? This heat pump skips defrost.",
+   "lines": [
+    "Your house.",
+    "A brutal cold snap.",
+    "No pauses."
+   ],
+   "ask": "Would you switch from gas?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
     "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
+   }
+  },
+  {
+   "key": "57f17bb68061-q",
+   "day": "2026-12-15",
+   "headline": "Nissan turns Mississippi EV plant into hub for V6 SUVs and trucks",
+   "kind": "question",
+   "opening": "cold",
+   "hook": "EVs or V6 trucks? Nissan just picked for its Mississippi plant.",
+   "lines": [
+    "A planned EV hub.",
+    "New plan.",
+    "Pickups and SUVs."
+   ],
+   "ask": "Right call or wrong one?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
    }
   },
   {
@@ -349,7 +449,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 21,
+    "views": 20,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -599,12 +699,12 @@
    "bsky": true,
    "ig": {
     "views": 8,
-    "reach": 7,
+    "reach": 8,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 943
+    "ig_reels_avg_watch_time": 963
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -706,13 +806,13 @@
    "ask": "Should your state do this?",
    "bsky": true,
    "ig": {
-    "views": 6,
+    "views": 7,
     "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 3162
+    "ig_reels_avg_watch_time": 4749
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -1733,7 +1833,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 163,
+    "views": 167,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2347,7 +2447,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 180,
+    "views": 181,
     "likes": 0,
     "comments": 2,
     "privacy": "public"
