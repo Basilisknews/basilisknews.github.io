@@ -1,6 +1,145 @@
 {
- "updated": "2026-12-15T04:00:56.840Z",
+ "updated": "2026-12-15T13:32:54.156Z",
  "reels": [
+  {
+   "key": "cf08e3262fb4-q",
+   "day": "2026-12-15",
+   "headline": "Indonesia's PLN signs wind-plus-battery power deals with Vena Energy",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Wind plus batteries: the future? Indonesia's utility just signed on.",
+   "lines": [
+    "Indonesia.",
+    "Wind turbines.",
+    "Batteries beside them."
+   ],
+   "ask": "Is this the future?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "78e44370949e-q",
+   "day": "2026-12-15",
+   "headline": "Philippines sets first full energy storage rules, targets 65 GWh by 2030",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Can islands run on batteries? The Philippines is betting big.",
+   "lines": [
+    "Thousands of islands.",
+    "New rules.",
+    "One target."
+   ],
+   "ask": "Is that target realistic?",
+   "bsky": true,
+   "ig": {
+    "views": 2,
+    "reach": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 380
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "007c7f723ed4-q",
+   "day": "2026-12-15",
+   "headline": "Kia's first hydrogen fuel-cell EV, a Carnival minivan, spotted",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you drive a hydrogen minivan? Kia's first just got spotted.",
+   "lines": [
+    "A family Carnival.",
+    "On a car carrier.",
+    "Runs on hydrogen."
+   ],
+   "ask": "Hydrogen or battery?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "78e44370949e",
+   "day": "2026-12-15",
+   "headline": "Philippines sets first full energy storage rules, targets 65 GWh by 2030",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "The Philippines just wrote its first battery rulebook. The goal?",
+   "lines": [
+    "Licensing.",
+    "Grid hookups.",
+    "A deadline."
+   ],
+   "style": "record",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
   {
    "key": "4d6da7c211f1-q",
    "day": "2026-12-14",
@@ -33,7 +172,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 8,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -54,13 +193,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 28,
-    "reach": 21,
+    "views": 29,
+    "reach": 22,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 3598
+    "ig_reels_avg_watch_time": 3605
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -71,7 +210,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 20,
+    "views": 21,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -92,13 +231,13 @@
    "ask": "Would you share a heat network?",
    "bsky": true,
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 651
+    "ig_reels_avg_watch_time": 886
    },
    "fb": {
     "post_video_avg_time_watched": 1799,
@@ -130,13 +269,13 @@
    "ask": "Would you allow it under your town?",
    "bsky": true,
    "ig": {
-    "views": 15,
-    "reach": 12,
+    "views": 17,
+    "reach": 14,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1417
+    "ig_reels_avg_watch_time": 1412
    },
    "fb": {
     "post_video_avg_time_watched": 2178,
@@ -185,7 +324,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 26,
+    "views": 28,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -206,13 +345,13 @@
    "ask": "Is your country moving fast enough?",
    "bsky": true,
    "ig": {
-    "views": 3,
-    "reach": 3,
+    "views": 5,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 636
+    "ig_reels_avg_watch_time": 724
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -282,13 +421,13 @@
    "style": "stakes",
    "bsky": true,
    "ig": {
-    "views": 4,
-    "reach": 4,
+    "views": 9,
+    "reach": 8,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 899
+    "ig_reels_avg_watch_time": 1883
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -299,7 +438,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 60,
+    "views": 64,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -337,7 +476,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 10,
+    "views": 11,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -428,13 +567,13 @@
    "ask": "Should your state do this?",
    "bsky": true,
    "ig": {
-    "views": 4,
-    "reach": 4,
+    "views": 5,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2616
+    "ig_reels_avg_watch_time": 3533
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -460,13 +599,13 @@
    "ask": "Gas or electric for your next ride?",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 728
+    "ig_reels_avg_watch_time": 711
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -492,13 +631,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 18,
-    "reach": 15,
+    "views": 20,
+    "reach": 16,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1926
+    "ig_reels_avg_watch_time": 1877
    },
    "fb": {
     "post_video_avg_time_watched": 2338,
@@ -556,13 +695,13 @@
    "ask": "Fast-track or slow down?",
    "bsky": true,
    "ig": {
-    "views": 7,
-    "reach": 5,
+    "views": 9,
+    "reach": 8,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2029
+    "ig_reels_avg_watch_time": 1939
    },
    "fb": {
     "post_video_avg_time_watched": 11232,
@@ -588,13 +727,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 4,
-    "reach": 3,
+    "views": 6,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 8696
+    "ig_reels_avg_watch_time": 6135
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -620,13 +759,13 @@
    "style": "reveal",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 4,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1703
    }
   },
   {
@@ -643,13 +782,13 @@
    ],
    "style": "stakes",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1365
    }
   },
   {
@@ -666,13 +805,13 @@
    ],
    "style": "question",
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 703
+    "ig_reels_avg_watch_time": 1429
    }
   },
   {
@@ -689,13 +828,13 @@
    ],
    "style": "stakes",
    "ig": {
-    "views": 8,
-    "reach": 7,
+    "views": 12,
+    "reach": 11,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1570
+    "ig_reels_avg_watch_time": 1361
    }
   },
   {
@@ -768,7 +907,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 44,
+    "views": 46,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2204,13 +2343,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 128,
-    "reach": 104,
+    "views": 130,
+    "reach": 105,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 4630
+    "ig_reels_avg_watch_time": 4768
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -2295,7 +2434,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 71,
+    "views": 72,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
