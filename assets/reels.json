@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:15:48.473Z",
+ "updated": "2026-12-15T02:56:10.520Z",
  "reels": [
   {
    "key": "4d6da7c211f1-q",
@@ -17,12 +17,12 @@
    "bsky": true,
    "ig": {
     "views": 9,
-    "reach": 5,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2832
+    "ig_reels_avg_watch_time": 3831
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -169,12 +169,12 @@
    "bsky": true,
    "ig": {
     "views": 4,
-    "reach": 1,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 612
+    "ig_reels_avg_watch_time": 8728
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -282,13 +282,13 @@
    "style": "stakes",
    "bsky": true,
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 4,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1001
+    "ig_reels_avg_watch_time": 954
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -299,7 +299,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 57,
+    "views": 60,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -320,13 +320,13 @@
    "ask": "Is gas really a bridge fuel?",
    "bsky": true,
    "ig": {
-    "views": 6,
-    "reach": 6,
+    "views": 7,
+    "reach": 7,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 946
+    "ig_reels_avg_watch_time": 943
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -337,7 +337,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 8,
+    "views": 10,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -460,7 +460,7 @@
    "ask": "Gas or electric for your next ride?",
    "bsky": true,
    "ig": {
-    "views": 0,
+    "views": 1,
     "reach": 0,
     "likes": 0,
     "comments": 0,
@@ -492,13 +492,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 17,
-    "reach": 14,
+    "views": 18,
+    "reach": 15,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1896
+    "ig_reels_avg_watch_time": 1926
    },
    "fb": {
     "post_video_avg_time_watched": 2338,
@@ -556,13 +556,13 @@
    "ask": "Fast-track or slow down?",
    "bsky": true,
    "ig": {
-    "views": 5,
-    "reach": 4,
+    "views": 6,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 855
+    "ig_reels_avg_watch_time": 2029
    },
    "fb": {
     "post_video_avg_time_watched": 11232,
@@ -666,13 +666,13 @@
    ],
    "style": "question",
    "ig": {
-    "views": 0,
+    "views": 1,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 703
    }
   },
   {
@@ -690,12 +690,12 @@
    "style": "stakes",
    "ig": {
     "views": 8,
-    "reach": 6,
+    "reach": 7,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1685
+    "ig_reels_avg_watch_time": 1570
    }
   },
   {
@@ -1446,6 +1446,14 @@
     "saved": 0,
     "ig_reels_avg_watch_time": 4098
    },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
    "yt": {
     "views": 163,
     "likes": 0,
@@ -1655,6 +1663,14 @@
     "shares": 0,
     "saved": 0,
     "ig_reels_avg_watch_time": 1196
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
    },
    "yt": {
     "views": 78,
@@ -1909,6 +1925,14 @@
     "shares": 0,
     "saved": 0,
     "ig_reels_avg_watch_time": 2198
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
    }
   },
   {
@@ -1965,6 +1989,14 @@
     "shares": 0,
     "saved": 0,
     "ig_reels_avg_watch_time": 3267
+   },
+   "fb": {
+    "post_video_avg_time_watched": 5090,
+    "post_video_view_time": 5090,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 1,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
    }
   },
   {
@@ -2037,7 +2069,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 178,
+    "views": 180,
     "likes": 0,
     "comments": 2,
     "privacy": "public"
@@ -2300,7 +2332,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 51,
+    "views": 50,
     "likes": 0,
     "comments": 0,
     "privacy": "public"

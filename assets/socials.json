@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:55:16.129Z",
+ "updated": "2026-12-15T03:04:11.341Z",
  "networks": {
   "youtube": {
    "ok": true,
@@ -10,7 +10,7 @@
    "posts": 39,
    "week": {
     "posts": 39,
-    "views": 1843,
+    "views": 1849,
     "likes": 3,
     "comments": 2
    }
@@ -21,13 +21,13 @@
    "url": "https://www.instagram.com/serpentinenews/",
    "followers": 1,
    "followersLabel": "followers",
-   "posts": 140,
+   "posts": 143,
    "week": {
-    "posts": 120,
+    "posts": 123,
     "likes": 22,
     "comments": 0,
-    "reach": 2001,
-    "views": 2523,
+    "reach": 2011,
+    "views": 2528,
     "profileViews": 3
    }
   },

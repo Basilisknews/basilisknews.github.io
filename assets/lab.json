@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-15T00:15:00.629Z",
+ "updated": "2026-12-15T02:55:00.636Z",
  "platforms": {
   "bluesky": {
    "posts": 40,
-   "scored": 29,
-   "avg": 1.7,
+   "scored": 32,
+   "avg": 1.8,
    "dims": {
     "hook": [
      {
@@ -14,8 +14,8 @@
      },
      {
       "arm": "curiosity",
-      "n": 3,
-      "avg": 0
+      "n": 4,
+      "avg": 0.8
      },
      {
       "arm": "number",
@@ -24,8 +24,8 @@
      },
      {
       "arm": "stakes",
-      "n": 5,
-      "avg": 2.8
+      "n": 7,
+      "avg": 2.4
      },
      {
       "arm": "headline",
@@ -41,8 +41,8 @@
     "tags": [
      {
       "arm": "max",
-      "n": 11,
-      "avg": 3.7
+      "n": 14,
+      "avg": 3.4
      }
     ],
     "cta": [
@@ -53,19 +53,19 @@
      },
      {
       "arm": "arrow",
-      "n": 21,
+      "n": 24,
       "avg": 2.2
      }
     ],
     "look": [
      {
       "arm": "dark",
-      "n": 6,
-      "avg": 4.3
+      "n": 7,
+      "avg": 3.7
      },
      {
       "arm": "bright",
-      "n": 5,
+      "n": 7,
       "avg": 3
      }
     ],
@@ -82,8 +82,8 @@
      },
      {
       "arm": "evening",
-      "n": 7,
-      "avg": 3.1
+      "n": 10,
+      "avg": 2.8
      },
      {
       "arm": "late",
@@ -130,19 +130,19 @@
   },
   "mastodon": {
    "posts": 41,
-   "scored": 30,
-   "avg": 1.2,
+   "scored": 33,
+   "avg": 2.2,
    "dims": {
     "lead": [
      {
       "arm": "headline",
-      "n": 13,
-      "avg": 1.8
+      "n": 14,
+      "avg": 2.5
      },
      {
       "arm": "hook",
-      "n": 8,
-      "avg": 1.8
+      "n": 9,
+      "avg": 4
      },
      {
       "arm": "number",
@@ -151,15 +151,15 @@
      },
      {
       "arm": "stakes",
-      "n": 6,
+      "n": 7,
       "avg": 0
      }
     ],
     "body": [
      {
       "arm": "short",
-      "n": 12,
-      "avg": 1.6
+      "n": 15,
+      "avg": 3.5
      },
      {
       "arm": "full",
@@ -170,8 +170,8 @@
     "tags": [
      {
       "arm": "max",
-      "n": 12,
-      "avg": 1.3
+      "n": 15,
+      "avg": 3.3
      }
     ],
     "slot": [
@@ -187,8 +187,8 @@
      },
      {
       "arm": "evening",
-      "n": 6,
-      "avg": 2.2
+      "n": 9,
+      "avg": 5.2
      },
      {
       "arm": "late",
@@ -198,6 +198,16 @@
     ]
    },
    "best": [
+    {
+     "headline": "U.S. solar passes 300 GW as solar and storage lead 2026 additions",
+     "score": 22,
+     "arms": {
+      "lead": "hook",
+      "body": "short",
+      "tags": "max",
+      "slot": "evening"
+     }
+    },
     {
      "headline": "New England offshore wind stalls, and states look to Canada for help",
      "score": 13,
@@ -209,23 +219,13 @@
      }
     },
     {
-     "headline": "Michigan cleared to spend last $51M on EV chargers off highways",
-     "score": 6,
+     "headline": "CATL opens 6.9 GWh battery cell factory in Indonesia",
+     "score": 12,
      "arms": {
-      "lead": "hook",
-      "body": "full",
+      "lead": "headline",
+      "body": "short",
       "tags": "max",
-      "slot": "noon"
-     }
-    },
-    {
-     "headline": "Ottawa weighs lifting its Arctic offshore oil and gas ban",
-     "score": 5,
-     "arms": {
-      "lead": "hook",
-      "body": "full",
-      "tags": 7,
-      "slot": "noon"
+      "slot": "evening"
      }
     }
    ]
