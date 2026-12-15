@@ -14,7 +14,27 @@
     off = localStorage.getItem('bsk-notrack') === '1' || navigator.webdriver || location.hostname === 'localhost';
   } catch {}
   const key = (k) => k.toLowerCase().replace(/[^a-z0-9_.-]+/g, '-').slice(0, 60);
-  const hit = (k) => { if (!off) fetch(`${API}/hit/${NS}/${key(k)}`, { keepalive: true, mode: 'cors' }).catch(() => {}); };
+  // The counter service takes about 30 hits per 10 seconds from one reader and refuses the rest. Firing every hit at once
+  // (the feed alone sends 4 per card seen) went over that, and page views and visits got lost. So hits go through a queue:
+  // views, visits and sources first, everything paced under the limit (shared across pages of the visit), refused hits retried.
+  const CORE = /^(v-total|d-|s-|sess|p-|src-|in-)/;
+  const hi = [], lo = [];
+  let timer = 0;
+  const budget = () => { try { return JSON.parse(sessionStorage.getItem('bsk-sent') || '[]').filter((t) => Date.now() - t < 10000); } catch { return []; } };
+  const spend = (b) => { b.push(Date.now()); try { sessionStorage.setItem('bsk-sent', JSON.stringify(b)); } catch {} };
+  const pump = () => {
+    timer = 0;
+    while (hi.length || lo.length) {
+      const b = budget();
+      if (b.length >= 26) { timer = setTimeout(pump, 10050 - (Date.now() - b[0])); return; }
+      const [k, tries] = (hi.length ? hi : lo).shift();
+      spend(b);
+      fetch(`${API}/hit/${NS}/${key(k)}`, { keepalive: true, mode: 'cors' })
+        .then((r) => { if (r.status === 429 && tries < 3) { (CORE.test(k) ? hi : lo).push([k, tries + 1]); if (!timer) timer = setTimeout(pump, 4000); } })
+        .catch(() => {});
+    }
+  };
+  const hit = (k) => { if (off) return; (CORE.test(k) ? hi : lo).push([k, 0]); if (!timer) timer = setTimeout(pump, 0); };
   window.BSK_HIT = hit;
   const sid = (id = '') => id.replace(/[^a-z0-9]/gi, '').slice(-6).toLowerCase();
   const ss = { get: (k) => { try { return sessionStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch {} } };
