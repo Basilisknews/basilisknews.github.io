@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:47:15.018Z",
+ "updated": "2026-12-15T19:17:11.881Z",
  "reels": [
   {
    "key": "cf08e3262fb4-q",
@@ -123,13 +123,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 837
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -265,15 +265,15 @@
     "ig_reels_avg_watch_time": 0
    },
    "fb": {
-    "post_video_avg_time_watched": 0,
-    "post_video_view_time": 0,
-    "blue_reels_play_count": 0,
-    "fb_reels_total_plays": 0,
+    "post_video_avg_time_watched": 4466,
+    "post_video_view_time": 4466,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 1,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
    },
    "yt": {
-    "views": 1,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -341,16 +341,16 @@
    "ask": "Would you switch from gas?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 2919
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -369,6 +369,83 @@
     "Pickups and SUVs."
    ],
    "ask": "Right call or wrong one?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "key": "52b9ff582ca2",
+   "day": "2026-12-15",
+   "headline": "Terravis cold-climate heat pump runs without defrost down to -35 C",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "This heat pump never stops to defrost. How cold can it go?",
+   "lines": [
+    "Deep winter.",
+    "No defrost breaks.",
+    "Still heating."
+   ],
+   "style": "record",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "key": "99a67f26c2d0-q",
+   "day": "2026-12-15",
+   "headline": "EPA offers $13 million in grants for PFAS and critical minerals recycling",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Can we recycle our way to critical minerals? EPA is paying to try.",
+   "lines": [
+    "Old waste.",
+    "New metals.",
+    "Plus PFAS research."
+   ],
+   "ask": "Worth the money?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "aeeab9d582ea-q",
+   "day": "2026-12-15",
+   "headline": "UK government weighs easing its electric vehicle sales rules",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "EV sales are on target. Should the UK ease the rules anyway?",
+   "lines": [
+    "High oil prices.",
+    "Record heat.",
+    "Wildfires."
+   ],
+   "ask": "Keep the rules or ease them?",
    "ig": {
     "views": 0,
     "reach": 0,
@@ -715,7 +792,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 11,
+    "views": 13,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1833,7 +1910,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 167,
+    "views": 163,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2447,7 +2524,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 181,
+    "views": 180,
     "likes": 0,
     "comments": 2,
     "privacy": "public"
