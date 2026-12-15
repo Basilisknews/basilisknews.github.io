@@ -12,9 +12,17 @@ try { localStorage.setItem('bsk-notrack', '1'); } catch {}
 
   let last = 0;
   const get = async (k) => {
-    const wait = Math.max(0, last + 380 - Date.now()); last = Date.now() + wait;
+    const wait = Math.max(0, last + 450 - Date.now()); last = Date.now() + wait;
     if (wait) await new Promise((r) => setTimeout(r, wait));
-    try { const r = await fetch(`${API}/get/${NS}/${k.toLowerCase().replace(/[^a-z0-9_.-]+/g, '-').slice(0, 60)}`); return r.status === 404 ? 0 : r.ok ? (await r.json()).value ?? 0 : null; } catch { return null; }
+    // a refused read (429) waits and tries again, so a live number is never mixed with an older saved one
+    for (let i = 0; i < 4; i++) {
+      try {
+        const r = await fetch(`${API}/get/${NS}/${k.toLowerCase().replace(/[^a-z0-9_.-]+/g, '-').slice(0, 60)}`);
+        if (r.status === 429) { await new Promise((res) => setTimeout(res, 4000)); last = Date.now(); continue; }
+        return r.status === 404 ? 0 : r.ok ? (await r.json()).value ?? 0 : null;
+      } catch { return null; }
+    }
+    return null;
   };
   const set = (sel, v) => { const el = $(sel); if (el) el.textContent = fmt(v); };
 
