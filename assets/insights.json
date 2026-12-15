@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-15T00:55:33.860Z",
- "sessions": 217,
+ "updated": "2026-12-15T05:10:09.858Z",
+ "sessions": 220,
  "multiPage": 9,
- "newVisitors": 209,
+ "newVisitors": 214,
  "returning": 5,
  "device": {
   "mobile": 62,
-  "desktop": 160
+  "desktop": 164
  },
  "sources": {
   "facebook": 22,
   "instagram": 0,
-  "bluesky": 39,
-  "mastodon": 21,
+  "bluesky": 40,
+  "mastodon": 23,
   "google": 3,
   "bing": 0,
   "duckduckgo": 0,
@@ -21,7 +21,7 @@
   "linkedin": 0,
   "youtube": 85,
   "groups": 0,
-  "shares": 2,
+  "shares": 3,
   "ads": 0,
   "email": 0,
   "direct": 50,
@@ -29,7 +29,7 @@
  },
  "hours": [
   4,
-  2,
+  3,
   2,
   9,
   6,
@@ -44,29 +44,29 @@
   10,
   14,
   15,
-  18,
-  24,
+  19,
+  29,
+  14,
+  13,
   13,
   10,
-  11,
-  9,
   3,
-  2
+  3
  ],
  "weekdays": [
   35,
-  70,
-  13,
+  72,
+  14,
   17,
   31,
   17,
   50
  ],
  "depth": {
-  "25": 30,
-  "50": 29,
-  "75": 24,
-  "100": 18
+  "25": 31,
+  "50": 30,
+  "75": 25,
+  "100": 19
  },
  "dwell": {
   "0-10": 27,
@@ -80,7 +80,7 @@
   "Energy": {
    "seen": 33,
    "clicked": 0,
-   "reads": 90,
+   "reads": 95,
    "engaged": 4,
    "rate": 0,
    "engagedShare": 4
@@ -88,7 +88,7 @@
   "Transport": {
    "seen": 16,
    "clicked": 0,
-   "reads": 48,
+   "reads": 49,
    "engaged": 4,
    "rate": 0,
    "engagedShare": 8
@@ -96,7 +96,7 @@
   "Cities": {
    "seen": 11,
    "clicked": 0,
-   "reads": 8,
+   "reads": 12,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -104,7 +104,7 @@
   "Nature": {
    "seen": 12,
    "clicked": 0,
-   "reads": 12,
+   "reads": 14,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -112,7 +112,7 @@
   "Policy": {
    "seen": 7,
    "clicked": 0,
-   "reads": 13,
+   "reads": 17,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -120,7 +120,7 @@
   "Business": {
    "seen": 12,
    "clicked": 0,
-   "reads": 27,
+   "reads": 29,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -128,7 +128,7 @@
   "Science": {
    "seen": 12,
    "clicked": 0,
-   "reads": 9,
+   "reads": 10,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0

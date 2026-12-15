@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T02:56:10.520Z",
+ "updated": "2026-12-15T04:00:56.840Z",
  "reels": [
   {
    "key": "4d6da7c211f1-q",
@@ -130,13 +130,13 @@
    "ask": "Would you allow it under your town?",
    "bsky": true,
    "ig": {
-    "views": 14,
-    "reach": 11,
+    "views": 15,
+    "reach": 12,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1486
+    "ig_reels_avg_watch_time": 1417
    },
    "fb": {
     "post_video_avg_time_watched": 2178,
@@ -283,12 +283,12 @@
    "bsky": true,
    "ig": {
     "views": 4,
-    "reach": 3,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 954
+    "ig_reels_avg_watch_time": 899
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -461,12 +461,12 @@
    "bsky": true,
    "ig": {
     "views": 1,
-    "reach": 0,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 728
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -556,7 +556,7 @@
    "ask": "Fast-track or slow down?",
    "bsky": true,
    "ig": {
-    "views": 6,
+    "views": 7,
     "reach": 5,
     "likes": 0,
     "comments": 0,
@@ -667,7 +667,7 @@
    "style": "question",
    "ig": {
     "views": 1,
-    "reach": 0,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -1597,7 +1597,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 44,
+    "views": 45,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
