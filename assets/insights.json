@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-16T02:24:24.218Z",
- "sessions": 249,
+ "updated": "2026-12-16T06:36:01.228Z",
+ "sessions": 252,
  "multiPage": 10,
- "newVisitors": 242,
+ "newVisitors": 245,
  "returning": 5,
  "device": {
   "mobile": 69,
-  "desktop": 187
+  "desktop": 190
  },
  "sources": {
   "facebook": 22,
   "instagram": 0,
-  "bluesky": 52,
-  "mastodon": 25,
+  "bluesky": 53,
+  "mastodon": 27,
   "google": 3,
   "bing": 0,
   "duckduckgo": 0,
@@ -24,11 +24,11 @@
   "shares": 5,
   "ads": 0,
   "email": 0,
-  "direct": 54,
+  "direct": 55,
   "other": 5
  },
  "hours": [
-  8,
+  9,
   6,
   6,
   10,
@@ -50,14 +50,14 @@
   14,
   14,
   16,
-  10,
-  5
+  11,
+  6
  ],
  "weekdays": [
   35,
   74,
-  46,
-  17,
+  48,
+  18,
   31,
   17,
   50
@@ -80,7 +80,7 @@
   "Energy": {
    "seen": 33,
    "clicked": 0,
-   "reads": 105,
+   "reads": 106,
    "engaged": 4,
    "rate": 0,
    "engagedShare": 4
