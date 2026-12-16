@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:33:05.828Z",
+ "updated": "2026-12-16T21:02:26.448Z",
  "reels": [
   {
    "key": "98d82c5530ef-q",
@@ -32,7 +32,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 10,
+    "views": 14,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -70,7 +70,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 18,
+    "views": 30,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -140,7 +140,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 13,
+    "views": 14,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -326,7 +326,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 1,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -370,13 +370,13 @@
    ],
    "style": "question",
    "ig": {
-    "views": 2,
-    "reach": 1,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 542
+    "ig_reels_avg_watch_time": 1345
    }
   },
   {
@@ -403,7 +403,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -422,6 +422,107 @@
     "Big money."
    ],
    "ask": "Genius or overkill?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "key": "09dc008cbc2c",
+   "day": "2026-12-16",
+   "headline": "Karman raises $320M for rocket-inspired data center heat pumps",
+   "kind": "fact",
+   "opening": "cold",
+   "hook": "Rocket tech now cools computers. Investors paid how much?",
+   "lines": [
+    "Hot data centers.",
+    "A CO2 heat pump.",
+    "Rocket parts inside."
+   ],
+   "style": "reveal",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "key": "d0044e8d99c0-q",
+   "day": "2026-12-16",
+   "headline": "Sen. Warren revives $2 trillion clean energy investment plan",
+   "kind": "question",
+   "opening": "cold",
+   "hook": "Should taxpayers fund clean energy? One plan goes huge.",
+   "lines": [
+    "The U.S. Senate.",
+    "An old plan returns.",
+    "Not billions."
+   ],
+   "ask": "Worth it?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "59ae150eeb18-q",
+   "day": "2026-12-16",
+   "headline": "94% of Europe's new EVs use Korean or Chinese battery cells",
+   "kind": "question",
+   "opening": "cold",
+   "hook": "Do you care who made your car battery? Europe just checked.",
+   "lines": [
+    "New electric cars.",
+    "Two countries lead.",
+    "Everyone else?"
+   ],
+   "ask": "Does it matter to you?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "key": "d0044e8d99c0",
+   "day": "2026-12-16",
+   "headline": "Sen. Warren revives $2 trillion clean energy investment plan",
+   "kind": "fact",
+   "opening": "cold",
+   "hook": "A giant green spending plan is back. The price? Wild.",
+   "lines": [
+    "Washington.",
+    "A new Congress.",
+    "Buy green. Build green."
+   ],
+   "style": "stakes",
    "bsky": true,
    "ig": {
     "views": 0,
@@ -464,7 +565,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 6,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -502,7 +603,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 10,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -782,7 +883,7 @@
     "ig_reels_avg_watch_time": 17214
    },
    "yt": {
-    "views": 12,
+    "views": 14,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -859,7 +960,7 @@
     "ig_reels_avg_watch_time": 1898
    },
    "yt": {
-    "views": 12,
+    "views": 11,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -927,13 +1028,13 @@
    "ask": "Should your province do this?",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2536
+    "ig_reels_avg_watch_time": 1510
    },
    "yt": {
     "views": 7,
@@ -1197,7 +1298,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 28,
+    "views": 29,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2467,7 +2568,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 169,
+    "views": 170,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
