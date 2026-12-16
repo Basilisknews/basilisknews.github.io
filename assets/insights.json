@@ -1,48 +1,48 @@
 {
- "updated": "2026-12-16T10:47:37.155Z",
- "sessions": 252,
+ "updated": "2026-12-16T14:59:36.318Z",
+ "sessions": 263,
  "multiPage": 10,
- "newVisitors": 245,
+ "newVisitors": 255,
  "returning": 5,
  "device": {
-  "mobile": 69,
-  "desktop": 190
+  "mobile": 70,
+  "desktop": 199
  },
  "sources": {
   "facebook": 22,
   "instagram": 0,
-  "bluesky": 53,
-  "mastodon": 27,
+  "bluesky": 55,
+  "mastodon": 28,
   "google": 3,
   "bing": 0,
   "duckduckgo": 0,
   "x": 0,
   "reddit": 0,
   "linkedin": 0,
-  "youtube": 102,
+  "youtube": 109,
   "groups": 0,
   "shares": 5,
   "ads": 0,
   "email": 0,
   "direct": 55,
-  "other": 5
+  "other": 7
  },
  "hours": [
   9,
   6,
   6,
   10,
-  9,
   12,
+  13,
   14,
-  16,
-  23,
-  19,
+  20,
+  25,
+  20,
   16,
   13,
   18,
-  15,
-  15,
+  16,
+  16,
   17,
   21,
   29,
@@ -56,8 +56,8 @@
  "weekdays": [
   35,
   74,
-  48,
-  18,
+  50,
+  33,
   31,
   17,
   50
@@ -80,7 +80,7 @@
   "Energy": {
    "seen": 33,
    "clicked": 0,
-   "reads": 106,
+   "reads": 108,
    "engaged": 4,
    "rate": 0,
    "engagedShare": 4
@@ -88,7 +88,7 @@
   "Transport": {
    "seen": 16,
    "clicked": 0,
-   "reads": 58,
+   "reads": 61,
    "engaged": 4,
    "rate": 0,
    "engagedShare": 7
@@ -104,7 +104,7 @@
   "Nature": {
    "seen": 12,
    "clicked": 0,
-   "reads": 15,
+   "reads": 16,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -120,7 +120,7 @@
   "Business": {
    "seen": 12,
    "clicked": 0,
-   "reads": 30,
+   "reads": 33,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -222,23 +222,23 @@
  ],
  "bottomStories": [
   {
-   "seen": 7,
+   "seen": 8,
    "clicked": 0,
-   "title": "More than half of C&I companies plan to pursue onsite power as grid constraints tighten, survey finds",
-   "category": "Business",
+   "title": "Long-Awaited Permits Would Allow Discharges of Treated Oilfield Waste in Texas Rivers",
+   "category": "Nature",
    "rate": 0
   },
   {
    "seen": 7,
    "clicked": 0,
-   "title": "Geely E5 lands in Canada, but quota share is up to Ottawa",
-   "category": "Transport",
+   "title": "Are California Factory Farms Routinely Skirting Air Pollution Laws?",
+   "category": "Nature",
    "rate": 0
   },
   {
-   "seen": 6,
+   "seen": 11,
    "clicked": 0,
-   "title": "ZGlobal Selected to Engineer Microgrids Planned for Firefighter Support on California’s North Coast",
+   "title": "Germany’s Grid Overhaul Unlocks a 4-Gigawatt-Hour Battery at a Former Coal Plant",
    "category": "Energy",
    "rate": 0
   }
