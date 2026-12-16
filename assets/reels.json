@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:19:52.149Z",
+ "updated": "2026-12-16T01:46:02.507Z",
  "reels": [
   {
    "key": "cf08e3262fb4-q",
@@ -171,7 +171,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 9,
+    "views": 10,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -294,7 +294,7 @@
    "ask": "Should your city do this?",
    "bsky": true,
    "ig": {
-    "views": 6,
+    "views": 7,
     "reach": 7,
     "likes": 0,
     "comments": 0,
@@ -317,13 +317,13 @@
    ],
    "style": "question",
    "ig": {
-    "views": 3,
-    "reach": 2,
+    "views": 6,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2839
+    "ig_reels_avg_watch_time": 3098
    }
   },
   {
@@ -613,7 +613,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 11,
+    "views": 13,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
