@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:17:11.881Z",
+ "updated": "2026-12-16T00:19:52.149Z",
  "reels": [
   {
    "key": "cf08e3262fb4-q",
@@ -15,13 +15,13 @@
    ],
    "ask": "Is this the future?",
    "ig": {
-    "views": 4,
-    "reach": 3,
+    "views": 5,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 4752
+    "ig_reels_avg_watch_time": 4399
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -171,7 +171,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 7,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -273,7 +273,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 6,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -294,13 +294,13 @@
    "ask": "Should your city do this?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 6,
+    "reach": 7,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 2722
    }
   },
   {
@@ -317,13 +317,13 @@
    ],
    "style": "question",
    "ig": {
-    "views": 1,
-    "reach": 0,
+    "views": 3,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 7123
+    "ig_reels_avg_watch_time": 2839
    }
   },
   {
@@ -341,16 +341,16 @@
    "ask": "Would you switch from gas?",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2919
+    "ig_reels_avg_watch_time": 1804
    },
    "yt": {
-    "views": 1,
+    "views": 11,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -370,13 +370,13 @@
    ],
    "ask": "Right call or wrong one?",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 677
    }
   },
   {
@@ -418,16 +418,16 @@
    "ask": "Worth the money?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 2776
    },
    "yt": {
-    "views": 0,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -446,6 +446,131 @@
     "Wildfires."
    ],
    "ask": "Keep the rules or ease them?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "key": "57f17bb68061",
+   "day": "2026-12-15",
+   "headline": "Nissan turns Mississippi EV plant into hub for V6 SUVs and trucks",
+   "kind": "fact",
+   "opening": "cold",
+   "hook": "Nissan's EV plant will build V6 trucks instead. The price tag?",
+   "lines": [
+    "Canton, Mississippi.",
+    "EVs out.",
+    "Gas engines in."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "ig": {
+    "views": 4,
+    "reach": 3,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 1810
+   }
+  },
+  {
+   "key": "464f560d6de5-q",
+   "day": "2026-12-15",
+   "headline": "EIB backs ENEL's 1 GW Chile battery storage buildout with $200M loan",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Should your grid store sun for later? Chile just got a $200M boost.",
+   "lines": [
+    "ENEL builds.",
+    "Europe lends.",
+    "Chile stores."
+   ],
+   "ask": "Should your province do this?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 3,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "4ab02e5320f1-q",
+   "day": "2026-12-15",
+   "headline": "Chery names Jaecoo ET as its first EV coming to Canada",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you buy a Chinese EV? Chery's first is coming to Canada.",
+   "lines": [
+    "Toronto auto show.",
+    "A premium SUV.",
+    "Price? Not yet."
+   ],
+   "ask": "Would you buy one?",
+   "bsky": true,
+   "ig": {
+    "views": 7,
+    "reach": 6,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 1861
+   }
+  },
+  {
+   "key": "99a67f26c2d0",
+   "day": "2026-12-15",
+   "headline": "EPA offers $13 million in grants for PFAS and critical minerals recycling",
+   "kind": "fact",
+   "opening": "cold",
+   "hook": "The EPA is paying to kill forever chemicals. Guess how much.",
+   "lines": [
+    "PFAS in waste.",
+    "Minerals to recover.",
+    "Grants open."
+   ],
+   "style": "question",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "key": "464f560d6de5",
+   "day": "2026-12-15",
+   "headline": "EIB backs ENEL's 1 GW Chile battery storage buildout with $200M loan",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Chile is building giant batteries for its grid. How big?",
+   "lines": [
+    "Chile's grid.",
+    "More renewables.",
+    "Stored for later."
+   ],
+   "style": "question",
    "ig": {
     "views": 0,
     "reach": 0,
@@ -488,7 +613,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 9,
+    "views": 11,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -564,7 +689,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -602,7 +727,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 11,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -754,7 +879,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 65,
+    "views": 63,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -792,7 +917,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 13,
+    "views": 14,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1910,7 +2035,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 163,
+    "views": 167,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2524,7 +2649,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 180,
+    "views": 181,
     "likes": 0,
     "comments": 2,
     "privacy": "public"
@@ -2638,7 +2763,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 71,
+    "views": 72,
     "likes": 0,
     "comments": 0,
     "privacy": "public"

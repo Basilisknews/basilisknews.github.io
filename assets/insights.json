@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-15T17:50:42.574Z",
- "sessions": 240,
+ "updated": "2026-12-15T22:07:30.963Z",
+ "sessions": 248,
  "multiPage": 10,
- "newVisitors": 234,
+ "newVisitors": 241,
  "returning": 5,
  "device": {
   "mobile": 68,
-  "desktop": 180
+  "desktop": 187
  },
  "sources": {
   "facebook": 22,
   "instagram": 0,
-  "bluesky": 49,
-  "mastodon": 24,
+  "bluesky": 50,
+  "mastodon": 25,
   "google": 3,
   "bing": 0,
   "duckduckgo": 0,
   "x": 0,
   "reddit": 0,
   "linkedin": 0,
-  "youtube": 98,
+  "youtube": 102,
   "groups": 0,
-  "shares": 4,
+  "shares": 5,
   "ads": 0,
   "email": 0,
   "direct": 54,
@@ -38,16 +38,16 @@
   16,
   23,
   19,
-  15,
-  13,
-  17,
-  11,
-  14,
   16,
-  19,
+  13,
+  18,
+  15,
+  14,
+  17,
+  21,
   29,
   14,
-  13,
+  14,
   13,
   16,
   10,
@@ -56,17 +56,17 @@
  "weekdays": [
   35,
   74,
-  38,
+  45,
   17,
   31,
   17,
   50
  ],
  "depth": {
-  "25": 34,
-  "50": 33,
-  "75": 27,
-  "100": 21
+  "25": 35,
+  "50": 34,
+  "75": 28,
+  "100": 22
  },
  "dwell": {
   "0-10": 30,
@@ -80,7 +80,7 @@
   "Energy": {
    "seen": 33,
    "clicked": 0,
-   "reads": 102,
+   "reads": 104,
    "engaged": 4,
    "rate": 0,
    "engagedShare": 4
@@ -88,7 +88,7 @@
   "Transport": {
    "seen": 16,
    "clicked": 0,
-   "reads": 57,
+   "reads": 58,
    "engaged": 4,
    "rate": 0,
    "engagedShare": 7
@@ -96,7 +96,7 @@
   "Cities": {
    "seen": 11,
    "clicked": 0,
-   "reads": 14,
+   "reads": 16,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -104,7 +104,7 @@
   "Nature": {
    "seen": 12,
    "clicked": 0,
-   "reads": 14,
+   "reads": 15,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -112,7 +112,7 @@
   "Policy": {
    "seen": 7,
    "clicked": 0,
-   "reads": 26,
+   "reads": 28,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -181,7 +181,7 @@
  "bestHours": [
   17,
   8,
-  9
+  16
  ],
  "topStories": [
   {

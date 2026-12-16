@@ -17,7 +17,7 @@
   // The counter service takes about 30 hits per 10 seconds from one reader and refuses the rest. Firing every hit at once
   // (the feed alone sends 4 per card seen) went over that, and page views and visits got lost. So hits go through a queue:
   // views, visits and sources first, everything paced under the limit (shared across pages of the visit), refused hits retried.
-  const CORE = /^(v-total|d-|s-|sess|p-|src-|in-)/;
+  const CORE = /^(v-total|d-|s-|u-|sess|p-|src-|in-)/;
   const hi = [], lo = [];
   let timer = 0;
   const budget = () => { try { return JSON.parse(sessionStorage.getItem('bsk-sent') || '[]').filter((t) => Date.now() - t < 10000); } catch { return []; } };
@@ -58,6 +58,9 @@
   const isStory = page.startsWith('news-') || page.startsWith('blog-');
   const topic = typeof window.WS_CTX === 'string' && /^[A-Z]/.test(window.WS_CTX) ? window.WS_CTX : '';
   hit('v-total'); hit(`d-${day}`);
+  // different readers per day: each browser counts once a day (from Dec 15). A visit counts again whenever a reader comes
+  // back in a new tab or a new in-app browser (YouTube, Instagram), so visits run higher than readers.
+  try { if (localStorage.getItem('bsk-day') !== day) { localStorage.setItem('bsk-day', day); hit(`u-${day}`); } } catch {}
   if (page !== 'home' || /\/(index\.html)?$/.test(location.pathname)) hit(`p-${page}`);
 
   // ---------- the visit: once per session ----------
