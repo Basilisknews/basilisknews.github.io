@@ -11,7 +11,9 @@
   let off = false;
   try {
     if (/[?&]nostats\b/.test(location.search)) localStorage.setItem('bsk-notrack', '1');
-    off = localStorage.getItem('bsk-notrack') === '1' || navigator.webdriver || location.hostname === 'localhost';
+    off = localStorage.getItem('bsk-notrack') === '1' || navigator.webdriver || location.hostname === 'localhost'
+      // search engines and link-preview robots run the page too; they are not readers (added Dec 15)
+      || /bot|crawl|spider|slurp|preview|headless|lighthouse|pagespeed|facebookexternalhit|embedly|bingpreview|google-inspectiontool|chrome-lighthouse/i.test(navigator.userAgent);
   } catch {}
   const key = (k) => k.toLowerCase().replace(/[^a-z0-9_.-]+/g, '-').slice(0, 60);
   // The counter service takes about 30 hits per 10 seconds from one reader and refuses the rest. Firing every hit at once
