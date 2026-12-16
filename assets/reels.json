@@ -1,6 +1,81 @@
 {
- "updated": "2026-12-16T04:01:04.252Z",
+ "updated": "2026-12-16T12:32:49.086Z",
  "reels": [
+  {
+   "key": "98d82c5530ef-q",
+   "day": "2026-12-16",
+   "headline": "Hazel McCallion LRT: track and elevated guideway now complete",
+   "kind": "question",
+   "opening": "cold",
+   "hook": "Would you leave the car for this? The track is finished.",
+   "lines": [
+    "Ontario.",
+    "A train in the air.",
+    "This year's to-do list?"
+   ],
+   "ask": "Would you ride it to work?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "88e4dac26779-q",
+   "day": "2026-12-16",
+   "headline": "Algoma Steel gets federal investment for low-carbon steel in Ontario",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Should Canada build with its own clean steel? Algoma just got backing.",
+   "lines": [
+    "Sault Ste. Marie.",
+    "Steel country.",
+    "Less carbon."
+   ],
+   "ask": "Canadian steel first?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
   {
    "key": "cf08e3262fb4-q",
    "day": "2026-12-15",
@@ -154,13 +229,13 @@
    ],
    "ask": "Would you buy one built here?",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 694
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -171,7 +246,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 10,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -192,13 +267,13 @@
    "ask": "Want one off your coast?",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1131
+    "ig_reels_avg_watch_time": 791
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -294,13 +369,13 @@
    "ask": "Should your city do this?",
    "bsky": true,
    "ig": {
-    "views": 7,
-    "reach": 8,
+    "views": 8,
+    "reach": 9,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2407
+    "ig_reels_avg_watch_time": 2203
    }
   },
   {
@@ -317,13 +392,13 @@
    ],
    "style": "question",
    "ig": {
-    "views": 9,
-    "reach": 7,
+    "views": 10,
+    "reach": 8,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2826
+    "ig_reels_avg_watch_time": 2633
    }
   },
   {
@@ -341,16 +416,16 @@
    "ask": "Would you switch from gas?",
    "bsky": true,
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 6,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1804
+    "ig_reels_avg_watch_time": 1425
    },
    "yt": {
-    "views": 14,
+    "views": 16,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -370,13 +445,13 @@
    ],
    "ask": "Right call or wrong one?",
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 4,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 756
+    "ig_reels_avg_watch_time": 1053
    }
   },
   {
@@ -394,13 +469,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 6,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1314
    }
   },
   {
@@ -418,13 +493,13 @@
    "ask": "Worth the money?",
    "bsky": true,
    "ig": {
-    "views": 1,
+    "views": 2,
     "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2776
+    "ig_reels_avg_watch_time": 1898
    },
    "yt": {
     "views": 12,
@@ -447,13 +522,13 @@
    ],
    "ask": "Keep the rules or ease them?",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 607
    }
   },
   {
@@ -471,13 +546,13 @@
    "style": "reveal",
    "bsky": true,
    "ig": {
-    "views": 6,
-    "reach": 5,
+    "views": 8,
+    "reach": 7,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1544
+    "ig_reels_avg_watch_time": 1335
    }
   },
   {
@@ -495,16 +570,16 @@
    "ask": "Should your province do this?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 2536
    },
    "yt": {
-    "views": 5,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -572,13 +647,13 @@
    ],
    "style": "question",
    "ig": {
-    "views": 1,
-    "reach": 0,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 537
    }
   },
   {
@@ -613,7 +688,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 13,
+    "views": 15,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -727,7 +802,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 8,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -879,7 +954,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 63,
+    "views": 64,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -2035,7 +2110,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 168,
+    "views": 169,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2801,7 +2876,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 75,
+    "views": 76,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
