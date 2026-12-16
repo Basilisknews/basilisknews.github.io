@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:47:49.199Z",
+ "updated": "2026-12-16T17:02:25.268Z",
  "reels": [
   {
    "key": "98d82c5530ef-q",
@@ -15,13 +15,13 @@
    ],
    "ask": "Would you ride it to work?",
    "ig": {
-    "views": 2,
-    "reach": 1,
+    "views": 4,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1314
+    "ig_reels_avg_watch_time": 784
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -32,7 +32,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 5,
+    "views": 10,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -70,7 +70,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 8,
+    "views": 18,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -93,7 +93,7 @@
    "ig": {
     "views": 0,
     "reach": 0,
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
@@ -210,6 +210,153 @@
    }
   },
   {
+   "key": "377e61ce8406-q",
+   "day": "2026-12-16",
+   "headline": "Broadway Subway in Vancouver: last full road closure ends",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Is a new subway worth closed streets? Vancouver just reopened one.",
+   "lines": [
+    "West Broadway.",
+    "A subway below.",
+    "Traffic is back."
+   ],
+   "ask": "Was it worth the wait?",
+   "bsky": true,
+   "ig": {
+    "views": 10,
+    "reach": 9,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 3630
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "04dfe6235863-q",
+   "day": "2026-12-16",
+   "headline": "Home EV charging rewards in Canada: what to know before you join",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you take money to charge your car? There's a catch.",
+   "lines": [
+    "Plug in at home.",
+    "Get paid.",
+    "Read the fine print."
+   ],
+   "ask": "Would you still sign up?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "1c6070ec4e05",
+   "day": "2026-12-16",
+   "headline": "U.S. House passes farm bill restoring USDA funding for rural solar",
+   "kind": "fact",
+   "opening": "cold",
+   "hook": "Both parties just backed farm solar. Guess the yes votes.",
+   "lines": [
+    "The U.S. House.",
+    "Farmers waiting.",
+    "Not even close."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "key": "ef68647768bc-q",
+   "day": "2026-12-16",
+   "headline": "Kern County, California approves giant 9.2 GWh battery project",
+   "kind": "question",
+   "opening": "cold",
+   "hook": "Giant battery next door: yes or no? This county said yes.",
+   "lines": [
+    "California.",
+    "The county votes.",
+    "Huge storage."
+   ],
+   "ask": "Would you want it nearby?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "1c6070ec4e05-q",
+   "day": "2026-12-16",
+   "headline": "U.S. House passes farm bill restoring USDA funding for rural solar",
+   "kind": "question",
+   "opening": "cold",
+   "hook": "Crops or solar panels on farmland? The U.S. House just voted.",
+   "lines": [
+    "A farm bill.",
+    "Solar money back in.",
+    "Votes against?"
+   ],
+   "ask": "Solar on farms: good idea?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
    "key": "cf08e3262fb4-q",
    "day": "2026-12-15",
    "headline": "Indonesia's PLN signs wind-plus-battery power deals with Vena Energy",
@@ -240,7 +387,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
