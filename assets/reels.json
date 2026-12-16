@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:46:02.507Z",
+ "updated": "2026-12-16T04:01:04.252Z",
  "reels": [
   {
    "key": "cf08e3262fb4-q",
@@ -295,12 +295,12 @@
    "bsky": true,
    "ig": {
     "views": 7,
-    "reach": 7,
+    "reach": 8,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2722
+    "ig_reels_avg_watch_time": 2407
    }
   },
   {
@@ -317,13 +317,13 @@
    ],
    "style": "question",
    "ig": {
-    "views": 6,
-    "reach": 4,
+    "views": 9,
+    "reach": 7,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 3098
+    "ig_reels_avg_watch_time": 2826
    }
   },
   {
@@ -350,8 +350,8 @@
     "ig_reels_avg_watch_time": 1804
    },
    "yt": {
-    "views": 11,
-    "likes": 0,
+    "views": 14,
+    "likes": 1,
     "comments": 0,
     "privacy": "public"
    }
@@ -370,13 +370,13 @@
    ],
    "ask": "Right call or wrong one?",
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 677
+    "ig_reels_avg_watch_time": 756
    }
   },
   {
@@ -471,13 +471,13 @@
    "style": "reveal",
    "bsky": true,
    "ig": {
-    "views": 4,
-    "reach": 3,
+    "views": 6,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1810
+    "ig_reels_avg_watch_time": 1544
    }
   },
   {
@@ -504,7 +504,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 3,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -572,7 +572,7 @@
    ],
    "style": "question",
    "ig": {
-    "views": 0,
+    "views": 1,
     "reach": 0,
     "likes": 0,
     "comments": 0,
@@ -2035,7 +2035,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 167,
+    "views": 168,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2139,7 +2139,7 @@
     "ig_reels_avg_watch_time": 1560
    },
    "yt": {
-    "views": 58,
+    "views": 57,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2177,7 +2177,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 45,
+    "views": 44,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2649,7 +2649,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 181,
+    "views": 179,
     "likes": 0,
     "comments": 2,
     "privacy": "public"
@@ -2687,7 +2687,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 68,
+    "views": 66,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2725,7 +2725,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 23,
+    "views": 21,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2763,7 +2763,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 72,
+    "views": 75,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2838,7 +2838,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 56,
+    "views": 57,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
