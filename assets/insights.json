@@ -1,76 +1,76 @@
 {
- "updated": "2026-12-17T22:47:04.904Z",
- "sessions": 300,
+ "updated": "2026-12-19T02:52:49.667Z",
+ "sessions": 343,
  "multiPage": 11,
- "newVisitors": 291,
+ "newVisitors": 334,
  "returning": 8,
  "device": {
-  "mobile": 73,
-  "desktop": 232
+  "mobile": 76,
+  "desktop": 271
  },
  "sources": {
   "facebook": 22,
   "instagram": 0,
-  "bluesky": 66,
-  "mastodon": 33,
-  "google": 4,
+  "bluesky": 73,
+  "mastodon": 34,
+  "google": 6,
   "bing": 0,
   "duckduckgo": 0,
   "x": 0,
   "reddit": 0,
   "linkedin": 0,
-  "youtube": 125,
+  "youtube": 126,
   "groups": 0,
   "shares": 5,
   "ads": 0,
   "email": 0,
-  "direct": 60,
-  "other": 9
+  "direct": 79,
+  "other": 23
  },
  "hours": [
-  9,
+  12,
   6,
   7,
-  11,
+  12,
   13,
   14,
   15,
-  21,
-  31,
-  21,
-  19,
-  19,
-  24,
-  20,
-  18,
   22,
-  23,
+  33,
+  22,
+  21,
+  21,
+  27,
+  21,
+  20,
+  26,
+  24,
   32,
+  24,
+  19,
   17,
-  16,
-  14,
-  16,
-  11,
-  6
+  24,
+  12,
+  8
  ],
  "weekdays": [
   35,
   74,
   52,
   67,
-  36,
-  21,
-  50
+  42,
+  56,
+  51
  ],
  "depth": {
-  "25": 42,
-  "50": 40,
-  "75": 33,
-  "100": 25
+  "25": 49,
+  "50": 47,
+  "75": 40,
+  "100": 32
  },
  "dwell": {
-  "0-10": 33,
-  "10-30": 16,
+  "0-10": 34,
+  "10-30": 17,
   "30-60": 7,
   "60-120": 1,
   "120+": 0
@@ -80,7 +80,7 @@
   "Energy": {
    "seen": 37,
    "clicked": 0,
-   "reads": 123,
+   "reads": 132,
    "engaged": 4,
    "rate": 0,
    "engagedShare": 3
@@ -88,15 +88,15 @@
   "Transport": {
    "seen": 18,
    "clicked": 0,
-   "reads": 71,
+   "reads": 78,
    "engaged": 4,
    "rate": 0,
-   "engagedShare": 6
+   "engagedShare": 5
   },
   "Cities": {
-   "seen": 12,
+   "seen": 13,
    "clicked": 0,
-   "reads": 22,
+   "reads": 25,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -104,7 +104,7 @@
   "Nature": {
    "seen": 12,
    "clicked": 0,
-   "reads": 16,
+   "reads": 17,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -112,7 +112,7 @@
   "Policy": {
    "seen": 8,
    "clicked": 0,
-   "reads": 33,
+   "reads": 38,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -120,7 +120,7 @@
   "Business": {
    "seen": 13,
    "clicked": 0,
-   "reads": 36,
+   "reads": 39,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -128,7 +128,7 @@
   "Science": {
    "seen": 12,
    "clicked": 0,
-   "reads": 16,
+   "reads": 17,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -161,14 +161,14 @@
    "rate": 0
   },
   "10+": {
-   "seen": 26,
+   "seen": 27,
    "clicked": 0,
    "rate": 0
   }
  },
  "feedTest": {
   "ranked": {
-   "seen": 68,
+   "seen": 69,
    "clicked": 0,
    "rate": 0
   },
@@ -179,68 +179,10 @@
   }
  },
  "bestHours": [
-  17,
   8,
+  17,
   12
  ],
- "topStories": [
-  {
-   "seen": 8,
-   "clicked": 0,
-   "title": "High Costs Stall New York’s Thermal Energy Push",
-   "category": "Cities",
-   "rate": 0
-  },
-  {
-   "seen": 8,
-   "clicked": 0,
-   "title": "Global carbon emissions from fossil fuel companies hit record high last year, data shows",
-   "category": "Science",
-   "rate": 0
-  },
-  {
-   "seen": 11,
-   "clicked": 0,
-   "title": "Germany’s Grid Overhaul Unlocks a 4-Gigawatt-Hour Battery at a Former Coal Plant",
-   "category": "Energy",
-   "rate": 0
-  },
-  {
-   "seen": 7,
-   "clicked": 0,
-   "title": "Are California Factory Farms Routinely Skirting Air Pollution Laws?",
-   "category": "Nature",
-   "rate": 0
-  },
-  {
-   "seen": 8,
-   "clicked": 0,
-   "title": "Long-Awaited Permits Would Allow Discharges of Treated Oilfield Waste in Texas Rivers",
-   "category": "Nature",
-   "rate": 0
-  }
- ],
- "bottomStories": [
-  {
-   "seen": 8,
-   "clicked": 0,
-   "title": "Long-Awaited Permits Would Allow Discharges of Treated Oilfield Waste in Texas Rivers",
-   "category": "Nature",
-   "rate": 0
-  },
-  {
-   "seen": 7,
-   "clicked": 0,
-   "title": "Are California Factory Farms Routinely Skirting Air Pollution Laws?",
-   "category": "Nature",
-   "rate": 0
-  },
-  {
-   "seen": 11,
-   "clicked": 0,
-   "title": "Germany’s Grid Overhaul Unlocks a 4-Gigawatt-Hour Battery at a Former Coal Plant",
-   "category": "Energy",
-   "rate": 0
-  }
- ]
+ "topStories": [],
+ "bottomStories": []
 }
