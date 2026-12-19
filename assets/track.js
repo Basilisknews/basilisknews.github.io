@@ -20,23 +20,45 @@
   // (the feed alone sends 4 per card seen) went over that, and page views and visits got lost. So hits go through a queue:
   // views, visits and sources first, everything paced under the limit (shared across pages of the visit), refused hits retried.
   const CORE = /^(v-total|d-|s-|u-|sess|p-|src-|in-)/;
+  // Views, visits and sources must never be lost, or the numbers stop adding up (a visit with no page view). So each of
+  // them waits in a small outbox in this browser until the counter has taken it: if the reader leaves before it was
+  // sent, or it was refused or the network failed, the next page this browser opens sends it (Dec 18).
+  // A hit already on its way is not in the outbox, so nothing is counted twice.
+  const OUT = 'bsk-out';
+  const box = { read: () => { try { return JSON.parse(localStorage.getItem(OUT) || '[]'); } catch { return []; } },
+    write: (a) => { try { localStorage.setItem(OUT, JSON.stringify(a.slice(-80))); } catch {} } };
+  // one id per browser tab (kept across its pages): the previous page in this tab is gone, so whatever it left is ours
+  const tab = (() => { try { let t = sessionStorage.getItem('bsk-tab'); if (!t) { t = Math.random().toString(36).slice(2, 8); sessionStorage.setItem('bsk-tab', t); } return t; } catch { return Math.random().toString(36).slice(2, 8); } })();
   const hi = [], lo = [];
   let timer = 0;
+  const save = () => { const mine = hi.map(([k, , id]) => ({ k, id, tab, t: Date.now() })); box.write([...box.read().filter((x) => x.tab !== tab), ...mine]); };
   const budget = () => { try { return JSON.parse(sessionStorage.getItem('bsk-sent') || '[]').filter((t) => Date.now() - t < 10000); } catch { return []; } };
   const spend = (b) => { b.push(Date.now()); try { sessionStorage.setItem('bsk-sent', JSON.stringify(b)); } catch {} };
+  const later = (ms) => { if (!timer) timer = setTimeout(pump, ms); };
   const pump = () => {
     timer = 0;
     while (hi.length || lo.length) {
       const b = budget();
-      if (b.length >= 26) { timer = setTimeout(pump, 10050 - (Date.now() - b[0])); return; }
-      const [k, tries] = (hi.length ? hi : lo).shift();
+      if (b.length >= 26) { save(); later(10050 - (Date.now() - b[0])); return; }
+      const core = !!hi.length, item = (core ? hi : lo).shift(), [k, tries] = item;
       spend(b);
+      const again = () => { if (core || tries < 2) { (core ? hi : lo).push([k, tries + 1, item[2]]); if (core) save(); later(Math.min(30000, 2000 * 2 ** tries)); } };
       fetch(`${API}/hit/${NS}/${key(k)}`, { keepalive: true, mode: 'cors' })
-        .then((r) => { if (r.status === 429 && tries < 3) { (CORE.test(k) ? hi : lo).push([k, tries + 1]); if (!timer) timer = setTimeout(pump, 4000); } })
-        .catch(() => {});
+        .then((r) => { if (r.status === 429 || r.status >= 500) again(); })
+        .catch(again);
     }
+    save();
   };
-  const hit = (k) => { if (off) return; (CORE.test(k) ? hi : lo).push([k, 0]); if (!timer) timer = setTimeout(pump, 0); };
+  const hit = (k) => {
+    if (off) return;
+    if (CORE.test(k)) { hi.push([k, 0, Math.random().toString(36).slice(2, 10)]); save(); } else lo.push([k, 0]);
+    later(0);
+  };
+  // hits left behind by the previous page in this tab, or by another tab gone quiet for a minute, go first
+  if (!off) {
+    const left = box.read(), stale = left.filter((x) => x.tab === tab || Date.now() - x.t > 60000);
+    if (stale.length) { box.write(left.filter((x) => !stale.includes(x))); for (const x of stale) hi.push([x.k, 0, x.id]); save(); later(0); }
+  }
   window.BSK_HIT = hit;
   const sid = (id = '') => id.replace(/[^a-z0-9]/gi, '').slice(-6).toLowerCase();
   const ss = { get: (k) => { try { return sessionStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { sessionStorage.setItem(k, v); } catch {} } };
@@ -156,6 +178,7 @@
   // stories opened in the slide-in reader count as views of that story
   addEventListener('ws:read', (e) => {
     const p = window.WS_DATA?.posts.find((x) => x.id === e.detail.id);
-    if (p) { hit(`p-news-${p.slug}`); hit('c-story-open'); hit(`trd-${p.category}`); taste(p.category, 1); if (+ss.get('bsk-pages') === 1) { ss.set('bsk-pages', '2'); hit('s-2plus'); } }
+    if (p) { hit('v-total'); hit(`d-${day}`); hit(`p-news-${p.slug}`); // a story read in the slide-in counts as a page view of the day too (Dec 18)
+      hit('c-story-open'); hit(`trd-${p.category}`); taste(p.category, 1); if (+ss.get('bsk-pages') === 1) { ss.set('bsk-pages', '2'); hit('s-2plus'); } }
   });
 })();

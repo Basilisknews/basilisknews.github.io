@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:53:02.675Z",
+ "updated": "2026-12-19T03:00:04.529Z",
  "reels": [
   {
    "key": "2ddc59257eb1-q",
@@ -14,7 +14,6 @@
     "Even Ontario."
    ],
    "ask": "Is your next car electric?",
-   "bsky": true,
    "ig": {
     "views": 0,
     "reach": 0,
@@ -207,8 +206,8 @@
     "ig_reels_avg_watch_time": 0
    },
    "fb": {
-    "post_video_avg_time_watched": 0,
-    "post_video_view_time": 0,
+    "post_video_avg_time_watched": 3742,
+    "post_video_view_time": 3742,
     "blue_reels_play_count": 1,
     "fb_reels_total_plays": 1,
     "fb_reels_replay_count": 0,
