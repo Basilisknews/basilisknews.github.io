@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:03:31.217Z",
+ "updated": "2026-12-19T14:04:03.873Z",
  "reels": [
   {
    "key": "f51f494c2340-q",
@@ -33,10 +33,144 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 0,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
+   }
+  },
+  {
+   "key": "f51f494c2340",
+   "day": "2026-12-19",
+   "headline": "Canada's ZEV market share hits 13.7% in Q3, StatsCan says",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Canada's EV sales just jumped. How big is the share now?",
+   "lines": [
+    "Five provinces.",
+    "All records.",
+    "One quarter."
+   ],
+   "style": "question",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "a77ef3bf6c7c-q",
+   "day": "2026-12-19",
+   "headline": "Colorado EV tax credit rises Jan. 1, with new $3,000 rebate lottery",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you enter a lottery for a cheaper car? Colorado just made one.",
+   "lines": [
+    "New year.",
+    "New rebate.",
+    "Your name drawn."
+   ],
+   "ask": "Would you take the deal?",
+   "bsky": true,
+   "ig": {
+    "views": 7,
+    "reach": 5,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 3002
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "a77ef3bf6c7c",
+   "day": "2026-12-19",
+   "headline": "Colorado EV tax credit rises Jan. 1, with new $3,000 rebate lottery",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Colorado just made EVs cheaper. But there's a catch.",
+   "lines": [
+    "A bigger credit.",
+    "A new rebate.",
+    "A lottery."
+   ],
+   "style": "stakes",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "658f89a43558",
+   "day": "2026-12-19",
+   "headline": "Gas plants planned for U.S. data centers could rival Canada's emissions",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Data centers want gas plants. Count how many.",
+   "lines": [
+    "Server farms.",
+    "Smokestacks.",
+    "A whole country."
+   ],
+   "style": "versus",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
    }
   },
   {
@@ -129,12 +263,12 @@
    "bsky": true,
    "ig": {
     "views": 8,
-    "reach": 7,
+    "reach": 8,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 736
+    "ig_reels_avg_watch_time": 721
    },
    "fb": {
     "post_video_avg_time_watched": 7669,
@@ -4069,7 +4203,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 9,
+    "views": 10,
     "likes": 0,
     "comments": 0,
     "privacy": "public"

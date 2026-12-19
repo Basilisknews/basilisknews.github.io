@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-19T09:55:54.331Z",
- "sessions": 353,
+ "updated": "2026-12-19T14:12:45.252Z",
+ "sessions": 360,
  "multiPage": 12,
- "newVisitors": 344,
- "returning": 8,
+ "newVisitors": 350,
+ "returning": 9,
  "device": {
-  "mobile": 78,
-  "desktop": 279
+  "mobile": 80,
+  "desktop": 284
  },
  "sources": {
   "facebook": 22,
   "instagram": 0,
-  "bluesky": 76,
+  "bluesky": 78,
   "mastodon": 36,
   "google": 6,
   "bing": 0,
@@ -19,7 +19,7 @@
   "x": 0,
   "reddit": 0,
   "linkedin": 0,
-  "youtube": 127,
+  "youtube": 132,
   "groups": 0,
   "shares": 5,
   "ads": 0,
@@ -33,9 +33,9 @@
   7,
   12,
   15,
-  14,
+  16,
   15,
-  22,
+  27,
   33,
   22,
   21,
@@ -60,17 +60,17 @@
   67,
   42,
   63,
-  54
+  62
  ],
  "depth": {
-  "25": 54,
-  "50": 52,
-  "75": 44,
-  "100": 35
+  "25": 55,
+  "50": 53,
+  "75": 45,
+  "100": 36
  },
  "dwell": {
-  "0-10": 34,
-  "10-30": 18,
+  "0-10": 35,
+  "10-30": 19,
   "30-60": 8,
   "60-120": 1,
   "120+": 0
@@ -88,10 +88,10 @@
   "Transport": {
    "seen": 18,
    "clicked": 0,
-   "reads": 82,
+   "reads": 90,
    "engaged": 4,
    "rate": 0,
-   "engagedShare": 5
+   "engagedShare": 4
   },
   "Cities": {
    "seen": 13,
@@ -168,9 +168,9 @@
  },
  "feedTest": {
   "ranked": {
-   "seen": 69,
+   "seen": 0,
    "clicked": 0,
-   "rate": 0
+   "rate": null
   },
   "latest": {
    "seen": 0,
@@ -181,7 +181,7 @@
  "bestHours": [
   8,
   17,
-  12
+  7
  ],
  "topStories": [],
  "bottomStories": []
