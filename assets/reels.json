@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:18:06.491Z",
+ "updated": "2026-12-19T20:33:17.960Z",
  "reels": [
   {
    "key": "f51f494c2340-q",
@@ -33,7 +33,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 4,
+    "views": 26,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -55,12 +55,12 @@
    "bsky": true,
    "ig": {
     "views": 1,
-    "reach": 0,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 997
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -103,7 +103,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 1,
+    "views": 36,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -124,13 +124,13 @@
    "style": "stakes",
    "bsky": true,
    "ig": {
-    "views": 12,
-    "reach": 10,
+    "views": 18,
+    "reach": 17,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1846
+    "ig_reels_avg_watch_time": 1384
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -205,7 +205,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 4,
+    "views": 48,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -226,13 +226,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 682
+    "ig_reels_avg_watch_time": 663
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -258,13 +258,13 @@
    "ask": "Lakes or farmland for solar?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 2070
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -275,7 +275,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 3,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -294,6 +294,332 @@
     "No farmland used."
    ],
    "style": "question",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 36,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "7ecfa4a106a5-q",
+   "day": "2026-12-19",
+   "headline": "Mitsubishi heat pump owners can earn up to $100 in virtual power plant",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you let the power company tweak your heat pump? It pays now.",
+   "lines": [
+    "A mini-split.",
+    "A signup.",
+    "A payout."
+   ],
+   "ask": "Would you sign up for $100?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 5,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "7ecfa4a106a5",
+   "day": "2026-12-19",
+   "headline": "Mitsubishi heat pump owners can earn up to $100 in virtual power plant",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Your heat pump can now earn you money. Guess how much.",
+   "lines": [
+    "Just sign up.",
+    "Help the grid.",
+    "Keep warm."
+   ],
+   "style": "stakes",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 9,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "14de48f73af2-q",
+   "day": "2026-12-19",
+   "headline": "Arevon closes $566M for 1,000-MWh Cormorant battery in California",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you trust one battery to power a city at night? California is building it.",
+   "lines": [
+    "250 megawatts.",
+    "Four hours.",
+    "Already rising."
+   ],
+   "ask": "Batteries or gas plants?",
+   "bsky": true,
+   "ig": {
+    "views": 6,
+    "reach": 6,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 2683
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "14de48f73af2",
+   "day": "2026-12-19",
+   "headline": "Arevon closes $566M for 1,000-MWh Cormorant battery in California",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "California is building a giant battery. Guess the price.",
+   "lines": [
+    "Under construction.",
+    "Four hours.",
+    "Solar after dark."
+   ],
+   "style": "record",
+   "bsky": true,
+   "ig": {
+    "views": 2,
+    "reach": 2,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 989
+   },
+   "yt": {
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "d294fe028a46-q",
+   "day": "2026-12-19",
+   "headline": "New Jersey awards five battery projects, tops 1-GW storage goal",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you want a big battery in your town? New Jersey just picked five.",
+   "lines": [
+    "Garden State.",
+    "Goal met.",
+    "Then beaten."
+   ],
+   "ask": "Good neighbour or not?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "8e6cf3df0e33",
+   "day": "2026-12-19",
+   "headline": "New Brunswick mine waste to yield critical minerals with $10.5M boost",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Old mine waste just got a new job. Guess the budget.",
+   "lines": [
+    "New Brunswick.",
+    "An old mine.",
+    "Hidden metals."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "ig": {
+    "views": 2,
+    "reach": 2,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 656
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "01033f7f9da2-q",
+   "day": "2026-12-19",
+   "headline": "U.S. energy storage sets another quarterly record in Q3 2026",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Can batteries replace gas plants? The U.S. just set another record.",
+   "lines": [
+    "Q3: record.",
+    "Q4: next.",
+    "Through 2031."
+   ],
+   "ask": "Is Canada keeping up?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "eb0316082a22",
+   "day": "2026-12-19",
+   "headline": "Home energy could cut B.C. peak power demand over 10% by 2040",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "B.C. needs way more power. The answer is in your garage.",
+   "lines": [
+    "Rooftop solar.",
+    "Home batteries.",
+    "Smart chargers."
+   ],
+   "style": "reveal",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "0054080de628-q",
+   "day": "2026-12-19",
+   "headline": "New York sues Trump administration over $1.22B offshore wind buyback",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you pay $1.22 billion to cancel a wind farm? Washington did.",
+   "lines": [
+    "Off the coast.",
+    "Giant turbines.",
+    "Now in court."
+   ],
+   "ask": "Build it or scrap it?",
+   "bsky": true,
+   "ig": {
+    "views": 3,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "03a0c103ce37",
+   "day": "2026-12-19",
+   "headline": "Fervo offered $4.8B DOE loan for 1 GW geothermal expansion in Utah",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Utah is drilling for heat, not oil. Guess the loan.",
+   "lines": [
+    "Deep underground.",
+    "Hot rock.",
+    "Power 24/7."
+   ],
+   "style": "versus",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "8e6cf3df0e33-q",
+   "day": "2026-12-19",
+   "headline": "New Brunswick mine waste to yield critical minerals with $10.5M boost",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you dig through old mine waste? New Brunswick just got paid to.",
+   "lines": [
+    "A historic site.",
+    "Piles of tailings.",
+    "Critical minerals."
+   ],
+   "ask": "Smart way to clean up old mines?",
+   "bsky": true,
    "ig": {
     "views": 0,
     "reach": 0,
@@ -341,7 +667,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 22,
+    "views": 21,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -378,7 +704,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 144,
+    "views": 140,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -1559,7 +1885,7 @@
     "ig_reels_avg_watch_time": 1898
    },
    "yt": {
-    "views": 15,
+    "views": 16,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4303,7 +4629,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 5,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
