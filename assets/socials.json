@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:48:26.821Z",
+ "updated": "2026-12-19T09:55:43.803Z",
  "networks": {
   "youtube": {
    "ok": true,
@@ -26,8 +26,8 @@
     "posts": 168,
     "likes": 17,
     "comments": 1,
-    "reach": 2090,
-    "views": 2640,
+    "reach": 1860,
+    "views": 2336,
     "profileViews": 3
    }
   },
@@ -43,7 +43,7 @@
     "comments": 0,
     "shares": 0,
     "profileViews": 2,
-    "videoViews": 9
+    "videoViews": 3
    }
   },
   "bluesky": {
