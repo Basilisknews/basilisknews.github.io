@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T03:32:50.998Z",
+ "updated": "2026-12-19T04:03:18.076Z",
  "reels": [
   {
    "key": "2ddc59257eb1-q",
@@ -69,10 +69,42 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 0,
+    "views": 24,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
+   }
+  },
+  {
+   "key": "7570766f021c-q",
+   "day": "2026-12-18",
+   "headline": "Arevon raises $566 million for 1 GWh California battery storage",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Is one battery worth half a billion? Investors just said yes.",
+   "lines": [
+    "California.",
+    "Under construction.",
+    "1 GWh."
+   ],
+   "ask": "Worth it?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
    }
   },
   {
