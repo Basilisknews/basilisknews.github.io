@@ -39,11 +39,13 @@ try { localStorage.setItem('bsk-notrack', '1'); } catch {}
   // visits per day against the 2,500 goal (counted from Dec 8)
   const vis = [];
   for (const d of days) vis.push((await get(`s-${d}`)) || 0);
-  const vmax = Math.max(2500, ...vis);
+  const MILES = [2500, 10000, 100000], next = MILES.find((m) => m > Math.max(...vis)) || 100000;
+  const vmax = Math.max(1, ...vis);
   $('#visits').innerHTML = vis.map((v, i) => `<div class="sbar" title="${days[i]}: ${v} visits"><span class="sval">${v || ''}</span><i style="height:${(v / vmax) * 100}%"></i><span class="slab">${new Date(days[i] + 'T12:00').toLocaleDateString('en-CA', { month: 'short', day: 'numeric' })}</span></div>`).join('');
   set('#t-utoday', await get(`u-${days[13]}`)); set('#t-vtoday', vis[13]); set('#t-vweek', vis.slice(7).reduce((a, b) => a + b, 0));
-  const left = Math.max(1, Math.round((new Date('2026-12-31T23:59') - Date.now()) / 864e5));
-  $('#goal-line').innerHTML = `Today so far: <strong>${fmt(vis[13])}</strong> visits. Yesterday: <strong>${fmt(vis[12])}</strong>. Goal: 2,500 a day by Dec 31, ${left} day${left === 1 ? '' : 's'} left. That is ${fmt(Math.round(2500 / Math.max(1, vis[12])))} times yesterday.`;
+  const wk = vis.slice(7).reduce((a, b) => a + b, 0), prev = vis.slice(0, 7).reduce((a, b) => a + b, 0);
+  const growth = prev ? Math.round((wk / prev - 1) * 100) : null;
+  $('#goal-line').innerHTML = `Today so far: <strong>${fmt(vis[13])}</strong> visits. Yesterday: <strong>${fmt(vis[12])}</strong>. This week vs last: <strong>${growth == null ? '-' : (growth >= 0 ? '+' : '') + growth + '%'}</strong>. Next milestone: <strong>${fmt(next)}</strong> a day (${fmt(Math.round(next / Math.max(1, vis[12])))} times yesterday); goal 100,000 daily readers.`;
 
   // 2. Serpentine ads
   let adClicks = 0;
