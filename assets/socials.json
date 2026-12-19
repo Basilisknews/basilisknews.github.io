@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:47:24.959Z",
+ "updated": "2026-12-19T03:41:02.343Z",
  "networks": {
   "youtube": {
    "ok": true,
@@ -7,12 +7,12 @@
    "url": "https://www.youtube.com/channel/UCwdwvx7GdrHvz0-kiviQ6mw",
    "followers": 1,
    "followersLabel": "subscribers",
-   "posts": 57,
+   "posts": 59,
    "week": {
-    "posts": 46,
-    "views": 1794,
+    "posts": 48,
+    "views": 1827,
     "likes": 3,
-    "comments": 2
+    "comments": 3
    }
   },
   "instagram": {
@@ -21,9 +21,9 @@
    "url": "https://www.instagram.com/serpentinenews/",
    "followers": 1,
    "followersLabel": "followers",
-   "posts": 215,
+   "posts": 220,
    "week": {
-    "posts": 162,
+    "posts": 167,
     "likes": 17,
     "comments": 1,
     "reach": 2077,
@@ -38,7 +38,7 @@
    "followers": 1,
    "followersLabel": "followers",
    "week": {
-    "posts": 106,
+    "posts": 111,
     "likes": 19,
     "comments": 0,
     "shares": 0,
@@ -50,14 +50,14 @@
    "ok": true,
    "name": "@serpentinenews.bsky.social",
    "url": "https://bsky.app/profile/serpentinenews.bsky.social",
-   "followers": 12,
+   "followers": 13,
    "followersLabel": "followers",
-   "posts": 174,
+   "posts": 182,
    "week": {
-    "posts": 115,
+    "posts": 119,
     "likes": 86,
-    "reposts": 15,
-    "comments": 20
+    "reposts": 16,
+    "comments": 24
    }
   },
   "mastodon": {
@@ -66,11 +66,11 @@
    "url": "https://mastodon.social/@Basilisknews",
    "followers": 3,
    "followersLabel": "followers",
-   "posts": 109,
+   "posts": 116,
    "week": {
-    "posts": 72,
+    "posts": 79,
     "likes": 17,
-    "reposts": 11,
+    "reposts": 12,
     "comments": 3
    }
   }
@@ -129,7 +129,7 @@
    "youtube": 1,
    "instagram": 1,
    "facebook": 1,
-   "bluesky": 12,
+   "bluesky": 13,
    "mastodon": 3
   }
  ]
