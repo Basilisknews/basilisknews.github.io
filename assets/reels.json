@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-19T04:03:18.076Z",
+ "updated": "2026-12-19T12:03:31.217Z",
  "reels": [
+  {
+   "key": "f51f494c2340-q",
+   "day": "2026-12-19",
+   "headline": "Canada's ZEV market share hits 13.7% in Q3, StatsCan says",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Is your street going electric? Canada's EV share just jumped 28%.",
+   "lines": [
+    "Coast to coast.",
+    "Five records.",
+    "Three months."
+   ],
+   "ask": "Is your next car electric?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
   {
    "key": "2ddc59257eb1-q",
    "day": "2026-12-18",
@@ -24,15 +62,15 @@
     "ig_reels_avg_watch_time": 0
    },
    "fb": {
-    "post_video_avg_time_watched": 0,
-    "post_video_view_time": 0,
-    "blue_reels_play_count": 0,
-    "fb_reels_total_plays": 0,
+    "post_video_avg_time_watched": 5666,
+    "post_video_view_time": 5666,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 1,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
    },
    "yt": {
-    "views": 2,
+    "views": 22,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -52,25 +90,25 @@
    ],
    "style": "record",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 4,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 626
    },
    "fb": {
-    "post_video_avg_time_watched": 0,
-    "post_video_view_time": 0,
-    "blue_reels_play_count": 0,
-    "fb_reels_total_plays": 0,
+    "post_video_avg_time_watched": 1543,
+    "post_video_view_time": 1543,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 1,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
    },
    "yt": {
-    "views": 24,
-    "likes": 0,
+    "views": 142,
+    "likes": 1,
     "comments": 0,
     "privacy": "public"
    }
@@ -90,19 +128,19 @@
    "ask": "Worth it?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 8,
+    "reach": 7,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 736
    },
    "fb": {
-    "post_video_avg_time_watched": 0,
-    "post_video_view_time": 0,
-    "blue_reels_play_count": 0,
-    "fb_reels_total_plays": 0,
+    "post_video_avg_time_watched": 7669,
+    "post_video_view_time": 7669,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 1,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
    }
@@ -377,10 +415,10 @@
     "ig_reels_avg_watch_time": 822
    },
    "fb": {
-    "post_video_avg_time_watched": 0,
-    "post_video_view_time": 0,
-    "blue_reels_play_count": 0,
-    "fb_reels_total_plays": 0,
+    "post_video_avg_time_watched": 2963,
+    "post_video_view_time": 2963,
+    "blue_reels_play_count": 1,
+    "fb_reels_total_plays": 1,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
    }
@@ -2962,7 +3000,7 @@
     "ig_reels_avg_watch_time": 1560
    },
    "yt": {
-    "views": 57,
+    "views": 58,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3994,7 +4032,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
