@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:33:17.960Z",
+ "updated": "2026-12-19T22:47:38.210Z",
  "reels": [
   {
    "key": "f51f494c2340-q",
@@ -16,13 +16,13 @@
    "ask": "Is your next car electric?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 563
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -103,7 +103,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 36,
+    "views": 41,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -124,13 +124,13 @@
    "style": "stakes",
    "bsky": true,
    "ig": {
-    "views": 18,
-    "reach": 17,
+    "views": 19,
+    "reach": 18,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1384
+    "ig_reels_avg_watch_time": 1330
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -156,13 +156,13 @@
    "style": "versus",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 2475
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -188,13 +188,13 @@
    "ask": "Want these in your city?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 785
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -205,7 +205,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 48,
+    "views": 56,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -275,7 +275,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 9,
+    "views": 10,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -304,7 +304,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 36,
+    "views": 38,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -334,7 +334,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 5,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -443,13 +443,13 @@
    ],
    "ask": "Good neighbour or not?",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 3381
    },
    "yt": {
     "views": 0,
@@ -503,13 +503,13 @@
    "ask": "Is Canada keeping up?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 5,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 997
    },
    "yt": {
     "views": 0,
@@ -562,13 +562,13 @@
    "ask": "Build it or scrap it?",
    "bsky": true,
    "ig": {
-    "views": 3,
-    "reach": 0,
+    "views": 13,
+    "reach": 12,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1579
    },
    "yt": {
     "views": 0,
@@ -591,13 +591,13 @@
    ],
    "style": "versus",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 605
    },
    "yt": {
     "views": 0,
@@ -619,6 +619,125 @@
     "Critical minerals."
    ],
    "ask": "Smart way to clean up old mines?",
+   "bsky": true,
+   "ig": {
+    "views": 1,
+    "reach": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 3139
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "7570766f021c",
+   "day": "2026-12-19",
+   "headline": "Arevon raises $566 million for 1 GWh California battery storage",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "One California battery just got funded. How much?",
+   "lines": [
+    "Already being built.",
+    "One site.",
+    "Massive storage."
+   ],
+   "style": "question",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "eb0316082a22-q",
+   "day": "2026-12-19",
+   "headline": "Home energy could cut B.C. peak power demand over 10% by 2040",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would your house help power B.C.? Demand could climb 50% by 2050.",
+   "lines": [
+    "Your roof.",
+    "Your battery.",
+    "Your EV."
+   ],
+   "ask": "Would you sign up your home?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "81969a28cb02",
+   "day": "2026-12-19",
+   "headline": "Octopus Energy buys 250 MW of solar in California and Illinois",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "A British power company is buying U.S. solar. The budget?",
+   "lines": [
+    "California.",
+    "Illinois.",
+    "Plus a battery."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "03a0c103ce37-q",
+   "day": "2026-12-19",
+   "headline": "Fervo offered $4.8B DOE loan for 1 GW geothermal expansion in Utah",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you power your home with hot rock? Utah is going big on it.",
+   "lines": [
+    "Southwest Utah.",
+    "Three months old.",
+    "Already growing."
+   ],
+   "ask": "Should Canada drill for heat too?",
    "bsky": true,
    "ig": {
     "views": 0,
@@ -1629,7 +1748,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 20,
+    "views": 22,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
