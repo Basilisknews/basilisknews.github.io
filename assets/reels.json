@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:48:11.597Z",
+ "updated": "2026-12-19T16:18:06.491Z",
  "reels": [
   {
    "key": "f51f494c2340-q",
@@ -54,7 +54,7 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 0,
+    "views": 1,
     "reach": 0,
     "likes": 0,
     "comments": 0,
@@ -86,13 +86,13 @@
    "ask": "Would you take the deal?",
    "bsky": true,
    "ig": {
-    "views": 8,
-    "reach": 7,
+    "views": 11,
+    "reach": 10,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2360
+    "ig_reels_avg_watch_time": 2000
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -124,13 +124,13 @@
    "style": "stakes",
    "bsky": true,
    "ig": {
-    "views": 3,
-    "reach": 3,
+    "views": 12,
+    "reach": 10,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 3202
+    "ig_reels_avg_watch_time": 1846
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -203,6 +203,105 @@
     "fb_reels_total_plays": 0,
     "fb_reels_replay_count": 0,
     "post_video_followers": 0
+   },
+   "yt": {
+    "views": 4,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "875ae3d47a90",
+   "day": "2026-12-19",
+   "headline": "Connecticut turns lampposts into EV chargers in nine towns",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Streetlights now charge cars. How many towns?",
+   "lines": [
+    "A lamppost.",
+    "A cable.",
+    "No driveway needed."
+   ],
+   "style": "record",
+   "bsky": true,
+   "ig": {
+    "views": 1,
+    "reach": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 682
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   }
+  },
+  {
+   "key": "f074617e49c8-q",
+   "day": "2026-12-19",
+   "headline": "Ohio floating solar on reservoirs grows fivefold in 2026",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you put solar on your town's lake? Ohio just did, a lot.",
+   "lines": [
+    "Calm water.",
+    "Bright panels.",
+    "Room to grow."
+   ],
+   "ask": "Lakes or farmland for solar?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
+   "yt": {
+    "views": 3,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "f074617e49c8",
+   "day": "2026-12-19",
+   "headline": "Ohio floating solar on reservoirs grows fivefold in 2026",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Ohio's solar panels are now floating. How fast is it growing?",
+   "lines": [
+    "A reservoir.",
+    "Panels on water.",
+    "No farmland used."
+   ],
+   "style": "question",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
    },
    "yt": {
     "views": 0,
@@ -279,7 +378,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 142,
+    "views": 144,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
