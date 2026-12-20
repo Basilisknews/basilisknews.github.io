@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:33:36.360Z",
+ "updated": "2026-12-20T20:33:16.877Z",
  "reels": [
   {
    "key": "b07381a4e620-q",
@@ -16,16 +16,16 @@
    "ask": "Would you take the subway there?",
    "bsky": true,
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1284
+    "ig_reels_avg_watch_time": 1393
    },
    "yt": {
-    "views": 14,
+    "views": 29,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -54,7 +54,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 8,
+    "views": 19,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -74,7 +74,7 @@
    ],
    "ask": "Worth the cost?",
    "ig": {
-    "views": 0,
+    "views": 1,
     "reach": 0,
     "likes": 0,
     "comments": 0,
@@ -83,8 +83,8 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 1,
-    "likes": 0,
+    "views": 5,
+    "likes": 1,
     "comments": 0,
     "privacy": "public"
    }
@@ -103,16 +103,16 @@
    ],
    "style": "record",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1567
    },
    "yt": {
-    "views": 2,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -142,7 +142,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -161,6 +161,154 @@
     "States step in."
    ],
    "style": "stakes",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "4be0968a8548-q",
+   "day": "2026-12-20",
+   "headline": "Cincinnati Metro puts its first battery-electric bus into service",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you ride a silent bus? Cincinnati just rolled out its first.",
+   "lines": [
+    "No engine roar.",
+    "Cincinnati streets.",
+    "A new era."
+   ],
+   "ask": "Would you notice the difference?",
+   "bsky": true,
+   "ig": {
+    "views": 4,
+    "reach": 4,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 1600
+   },
+   "yt": {
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "d42e29827b94",
+   "day": "2026-12-20",
+   "headline": "DR Congo pledges 21% emissions cut by 2035: what it means for forests",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Congo just made a new forest promise. How big a cut?",
+   "lines": [
+    "Giant rainforest.",
+    "New pledge.",
+    "One deadline."
+   ],
+   "style": "question",
+   "bsky": true,
+   "ig": {
+    "views": 1,
+    "reach": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 545
+   },
+   "yt": {
+    "views": 21,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "1c0ac1e10324-q",
+   "day": "2026-12-20",
+   "headline": "House passes water bill with rural recycling and compost funding",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Does your town's recycling bin go anywhere? The House just voted to help.",
+   "lines": [
+    "Rural towns.",
+    "Compost too.",
+    "Old metals back."
+   ],
+   "ask": "Does your town recycle well?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "cdb23b94f414",
+   "day": "2026-12-20",
+   "headline": "UK falls £170m short of forest finance pledge, Carbon Brief finds",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "The UK said it beat its forest promise. The real gap?",
+   "lines": [
+    "Forest money.",
+    "Poorer countries.",
+    "Claimed exceeded."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "d42e29827b94-q",
+   "day": "2026-12-20",
+   "headline": "DR Congo pledges 21% emissions cut by 2035: what it means for forests",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you bet on this rainforest promise? Congo just made one.",
+   "lines": [
+    "Ancient trees.",
+    "A new target.",
+    "Will it hold?"
+   ],
+   "ask": "Will they keep it?",
    "ig": {
     "views": 0,
     "reach": 0,
@@ -209,7 +357,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 26,
+    "views": 25,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -738,13 +886,13 @@
    "ask": "Build it or scrap it?",
    "bsky": true,
    "ig": {
-    "views": 22,
-    "reach": 18,
+    "views": 28,
+    "reach": 25,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2185
+    "ig_reels_avg_watch_time": 1736
    },
    "yt": {
     "views": 0,
@@ -806,7 +954,7 @@
     "ig_reels_avg_watch_time": 2099
    },
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -984,7 +1132,7 @@
     "ig_reels_avg_watch_time": 1480
    },
    "yt": {
-    "views": 4,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1042,7 +1190,7 @@
     "ig_reels_avg_watch_time": 630
    },
    "yt": {
-    "views": 28,
+    "views": 21,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4481,7 +4629,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 58,
+    "views": 59,
     "likes": 0,
     "comments": 0,
     "privacy": "public"

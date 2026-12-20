@@ -1,61 +1,61 @@
 {
- "updated": "2026-12-20T16:32:50.952Z",
- "sessions": 427,
+ "updated": "2026-12-20T20:58:56.279Z",
+ "sessions": 459,
  "multiPage": 13,
- "newVisitors": 417,
+ "newVisitors": 449,
  "returning": 10,
  "device": {
-  "mobile": 96,
-  "desktop": 336
+  "mobile": 99,
+  "desktop": 364
  },
  "sources": {
   "facebook": 22,
   "instagram": 0,
-  "bluesky": 93,
-  "mastodon": 43,
+  "bluesky": 98,
+  "mastodon": 47,
   "google": 7,
   "bing": 0,
   "duckduckgo": 0,
   "x": 0,
   "reddit": 0,
   "linkedin": 0,
-  "youtube": 170,
+  "youtube": 185,
   "groups": 0,
   "shares": 5,
   "ads": 0,
   "email": 0,
   "direct": 80,
-  "other": 33
+  "other": 40
  },
  "hours": [
-  13,
-  7,
-  7,
-  13,
-  15,
+  14,
+  8,
+  8,
+  18,
+  17,
   16,
   19,
   28,
   39,
-  26,
-  23,
-  29,
+  28,
+  25,
   31,
-  28,
-  28,
-  34,
+  35,
+  36,
+  33,
+  36,
   30,
   38,
   27,
-  20,
+  21,
   23,
   29,
   14,
   13
  ],
  "weekdays": [
-  43,
-  74,
+  67,
+  84,
   52,
   67,
   42,
@@ -63,13 +63,13 @@
   121
  ],
  "depth": {
-  "25": 67,
+  "25": 69,
   "50": 64,
-  "75": 52,
-  "100": 41
+  "75": 53,
+  "100": 42
  },
  "dwell": {
-  "0-10": 37,
+  "0-10": 38,
   "10-30": 27,
   "30-60": 8,
   "60-120": 2,
@@ -80,7 +80,7 @@
   "Energy": {
    "seen": 37,
    "clicked": 0,
-   "reads": 176,
+   "reads": 182,
    "engaged": 4,
    "rate": 0,
    "engagedShare": 2
@@ -88,10 +88,10 @@
   "Transport": {
    "seen": 18,
    "clicked": 0,
-   "reads": 106,
+   "reads": 115,
    "engaged": 5,
    "rate": 0,
-   "engagedShare": 5
+   "engagedShare": 4
   },
   "Cities": {
    "seen": 13,
@@ -104,7 +104,7 @@
   "Nature": {
    "seen": 12,
    "clicked": 0,
-   "reads": 18,
+   "reads": 30,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -112,7 +112,7 @@
   "Policy": {
    "seen": 8,
    "clicked": 0,
-   "reads": 47,
+   "reads": 53,
    "engaged": 1,
    "rate": 0,
    "engagedShare": 2
@@ -181,7 +181,7 @@
  "bestHours": [
   8,
   17,
-  15
+  13
  ],
  "topStories": [],
  "bottomStories": []
