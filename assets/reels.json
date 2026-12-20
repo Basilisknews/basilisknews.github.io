@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:31:41.520Z",
+ "updated": "2026-12-20T04:01:25.383Z",
  "reels": [
   {
    "key": "f51f494c2340-q",
@@ -124,7 +124,7 @@
    "style": "stakes",
    "bsky": true,
    "ig": {
-    "views": 25,
+    "views": 27,
     "reach": 24,
     "likes": 0,
     "comments": 0,
@@ -384,13 +384,13 @@
    "ask": "Batteries or gas plants?",
    "bsky": true,
    "ig": {
-    "views": 6,
-    "reach": 6,
+    "views": 7,
+    "reach": 7,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2683
+    "ig_reels_avg_watch_time": 2828
    },
    "yt": {
     "views": 0,
@@ -740,7 +740,7 @@
    "ask": "Should Canada drill for heat too?",
    "bsky": true,
    "ig": {
-    "views": 0,
+    "views": 1,
     "reach": 0,
     "likes": 0,
     "comments": 0,
