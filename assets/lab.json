@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19T22:45:01.346Z",
+ "updated": "2026-12-20T03:30:00.703Z",
  "platforms": {
   "bluesky": {
-   "posts": 55,
-   "scored": 48,
+   "posts": 59,
+   "scored": 51,
    "avg": 3,
    "dims": {
     "hook": [
@@ -14,8 +14,8 @@
      },
      {
       "arm": "curiosity",
-      "n": 6,
-      "avg": 2.2
+      "n": 7,
+      "avg": 1.9
      },
      {
       "arm": "number",
@@ -29,8 +29,8 @@
      },
      {
       "arm": "headline",
-      "n": 25,
-      "avg": 4.3
+      "n": 27,
+      "avg": 4.4
      },
      {
       "arm": "question",
@@ -41,27 +41,27 @@
     "tags": [
      {
       "arm": "max",
-      "n": 30,
-      "avg": 4.5
+      "n": 33,
+      "avg": 4.4
      }
     ],
     "cta": [
      {
       "arm": "none",
-      "n": 10,
-      "avg": 1.7
+      "n": 12,
+      "avg": 1.8
      },
      {
       "arm": "arrow",
-      "n": 38,
-      "avg": 3.3
+      "n": 39,
+      "avg": 3.4
      }
     ],
     "look": [
      {
       "arm": "dark",
-      "n": 15,
-      "avg": 4.8
+      "n": 18,
+      "avg": 4.6
      },
      {
       "arm": "bright",
@@ -99,7 +99,7 @@
      },
      {
       "arm": "late",
-      "n": 8,
+      "n": 11,
       "avg": 3.5
      }
     ]
@@ -141,9 +141,9 @@
    ]
   },
   "mastodon": {
-   "posts": 58,
-   "scored": 49,
-   "avg": 2.3,
+   "posts": 59,
+   "scored": 52,
+   "avg": 2.2,
    "dims": {
     "lead": [
      {
@@ -153,8 +153,8 @@
      },
      {
       "arm": "hook",
-      "n": 17,
-      "avg": 3.7
+      "n": 19,
+      "avg": 3.3
      },
      {
       "arm": "number",
@@ -163,27 +163,27 @@
      },
      {
       "arm": "stakes",
-      "n": 8,
-      "avg": 0.4
+      "n": 9,
+      "avg": 0.3
      }
     ],
     "body": [
      {
       "arm": "short",
-      "n": 30,
-      "avg": 3.2
+      "n": 32,
+      "avg": 3
      },
      {
       "arm": "full",
-      "n": 19,
+      "n": 20,
       "avg": 0.9
      }
     ],
     "tags": [
      {
       "arm": "max",
-      "n": 31,
-      "avg": 2.9
+      "n": 34,
+      "avg": 2.7
      }
     ],
     "slot": [
@@ -199,8 +199,8 @@
      },
      {
       "arm": "evening",
-      "n": 16,
-      "avg": 4.3
+      "n": 19,
+      "avg": 3.6
      },
      {
       "arm": "late",
@@ -244,14 +244,14 @@
   },
   "facebook": {
    "posts": 55,
-   "scored": 48,
-   "avg": 4,
+   "scored": 51,
+   "avg": 3.8,
    "dims": {
     "hook": [
      {
       "arm": "hook",
-      "n": 13,
-      "avg": 5.5
+      "n": 15,
+      "avg": 4.8
      },
      {
       "arm": "curiosity",
@@ -270,15 +270,15 @@
      },
      {
       "arm": "question",
-      "n": 7,
-      "avg": 5
+      "n": 8,
+      "avg": 4.5
      }
     ],
     "ending": [
      {
       "arm": "question",
-      "n": 26,
-      "avg": 4.1
+      "n": 29,
+      "avg": 3.7
      },
      {
       "arm": "cta",
@@ -294,7 +294,7 @@
     "tags": [
      {
       "arm": "max",
-      "n": 30,
+      "n": 33,
       "avg": 0.7
      }
     ],
@@ -311,8 +311,8 @@
      },
      {
       "arm": "evening",
-      "n": 7,
-      "avg": 6.9
+      "n": 10,
+      "avg": 4.9
      },
      {
       "arm": "late",

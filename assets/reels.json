@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:47:38.210Z",
+ "updated": "2026-12-20T03:31:41.520Z",
  "reels": [
   {
    "key": "f51f494c2340-q",
@@ -124,13 +124,13 @@
    "style": "stakes",
    "bsky": true,
    "ig": {
-    "views": 19,
-    "reach": 18,
+    "views": 25,
+    "reach": 24,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1330
+    "ig_reels_avg_watch_time": 1171
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -205,7 +205,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 56,
+    "views": 59,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -258,13 +258,13 @@
    "ask": "Lakes or farmland for solar?",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2070
+    "ig_reels_avg_watch_time": 1210
    },
    "fb": {
     "post_video_avg_time_watched": 0,
@@ -304,7 +304,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 38,
+    "views": 40,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -363,7 +363,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 9,
+    "views": 27,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -443,13 +443,13 @@
    ],
    "ask": "Good neighbour or not?",
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 3381
+    "ig_reels_avg_watch_time": 2084
    },
    "yt": {
     "views": 0,
@@ -473,13 +473,13 @@
    "style": "reveal",
    "bsky": true,
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 656
+    "ig_reels_avg_watch_time": 646
    },
    "yt": {
     "views": 0,
@@ -562,13 +562,13 @@
    "ask": "Build it or scrap it?",
    "bsky": true,
    "ig": {
-    "views": 13,
-    "reach": 12,
+    "views": 18,
+    "reach": 16,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1579
+    "ig_reels_avg_watch_time": 1688
    },
    "yt": {
     "views": 0,
@@ -591,13 +591,13 @@
    ],
    "style": "versus",
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 605
+    "ig_reels_avg_watch_time": 1731
    },
    "yt": {
     "views": 0,
@@ -651,13 +651,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 670
    },
    "yt": {
     "views": 0,
@@ -710,16 +710,16 @@
    "style": "reveal",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 777
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -747,6 +747,123 @@
     "shares": 0,
     "saved": 0,
     "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "808376d1b790",
+   "day": "2026-12-19",
+   "headline": "Report: Texas clean energy projects worth $75 billion to the state",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Texas solar and wind is paying out. Guess the total.",
+   "lines": [
+    "Private land.",
+    "Wind and sun.",
+    "Tax money too."
+   ],
+   "style": "stakes",
+   "ig": {
+    "views": 9,
+    "reach": 7,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 2159
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "24f8b2f1cab2",
+   "day": "2026-12-19",
+   "headline": "First U.S. carbon-capture gas plant faces backlash in Decatur, Illinois",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "A gas plant that buries its carbon. It's the first one.",
+   "lines": [
+    "Decatur, Illinois.",
+    "Corn country.",
+    "CO2 underground."
+   ],
+   "style": "record",
+   "bsky": true,
+   "ig": {
+    "views": 3,
+    "reach": 3,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 1716
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "81969a28cb02-q",
+   "day": "2026-12-19",
+   "headline": "Octopus Energy buys 250 MW of solar in California and Illinois",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Should UK firms own U.S. solar? Octopus just bought two farms.",
+   "lines": [
+    "Sunny California.",
+    "Flat Illinois.",
+    "A first battery."
+   ],
+   "ask": "Good for the U.S.?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 4,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "e63ed98f311a",
+   "day": "2026-12-19",
+   "headline": "Neoline wind-powered cargo ship reports 70% fuel savings",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Cargo ships are getting sails again. The fuel saved?",
+   "lines": [
+    "A French ship.",
+    "Giant sails.",
+    "Across the ocean."
+   ],
+   "style": "reveal",
+   "ig": {
+    "views": 2,
+    "reach": 2,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 584
    },
    "yt": {
     "views": 0,
@@ -823,7 +940,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 140,
+    "views": 141,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
