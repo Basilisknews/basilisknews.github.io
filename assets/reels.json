@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:33:16.877Z",
+ "updated": "2026-12-20T23:07:44.243Z",
  "reels": [
   {
    "key": "b07381a4e620-q",
@@ -16,13 +16,13 @@
    "ask": "Would you take the subway there?",
    "bsky": true,
    "ig": {
-    "views": 3,
-    "reach": 3,
+    "views": 7,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1393
+    "ig_reels_avg_watch_time": 2464
    },
    "yt": {
     "views": 29,
@@ -45,13 +45,13 @@
    ],
    "style": "record",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 2,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1709
    },
    "yt": {
     "views": 19,
@@ -75,16 +75,16 @@
    "ask": "Worth the cost?",
    "ig": {
     "views": 1,
-    "reach": 0,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 548
    },
    "yt": {
-    "views": 5,
-    "likes": 1,
+    "views": 18,
+    "likes": 0,
     "comments": 0,
     "privacy": "public"
    }
@@ -112,8 +112,8 @@
     "ig_reels_avg_watch_time": 1567
    },
    "yt": {
-    "views": 8,
-    "likes": 0,
+    "views": 33,
+    "likes": 1,
     "comments": 0,
     "privacy": "public"
    }
@@ -142,7 +142,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 2,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -171,7 +171,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 54,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -192,7 +192,7 @@
    "ask": "Would you notice the difference?",
    "bsky": true,
    "ig": {
-    "views": 4,
+    "views": 5,
     "reach": 4,
     "likes": 0,
     "comments": 0,
@@ -201,7 +201,7 @@
     "ig_reels_avg_watch_time": 1600
    },
    "yt": {
-    "views": 1,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -222,16 +222,16 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 545
+    "ig_reels_avg_watch_time": 1297
    },
    "yt": {
-    "views": 21,
+    "views": 30,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -281,13 +281,13 @@
    "style": "reveal",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 703
    },
    "yt": {
     "views": 0,
@@ -309,6 +309,155 @@
     "Will it hold?"
    ],
    "ask": "Will they keep it?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "46bf0b97bad9",
+   "day": "2026-12-20",
+   "headline": "Newfoundland and Labrador gets $14M for five clean energy projects",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Newfoundland just landed new clean energy cash. How much?",
+   "lines": [
+    "Five projects.",
+    "One Indigenous-led.",
+    "Labrador too."
+   ],
+   "style": "question",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "cdb23b94f414-q",
+   "day": "2026-12-20",
+   "headline": "UK falls £170m short of forest finance pledge, Carbon Brief finds",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Who should pay to save the trees? The UK just came up short.",
+   "lines": [
+    "A forest pledge.",
+    "Exceeded, it said.",
+    "The data disagrees."
+   ],
+   "ask": "Should they pay it all?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "a320e7d69a1b",
+   "day": "2026-12-20",
+   "headline": "Pomerleau wins $26.9M design contract for Gatineau heritage science lab",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Gatineau just hired a builder for a heritage lab. The design bill?",
+   "lines": [
+    "Pomerleau.",
+    "Not built yet.",
+    "Just the plans."
+   ],
+   "style": "reveal",
+   "ig": {
+    "views": 17,
+    "reach": 12,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 1249
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "46bf0b97bad9-q",
+   "day": "2026-12-20",
+   "headline": "Newfoundland and Labrador gets $14M for five clean energy projects",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Should your town get clean energy money? Newfoundland just did.",
+   "lines": [
+    "Five projects.",
+    "Coast to Labrador.",
+    "Indigenous-led."
+   ],
+   "ask": "Where should it go first?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "a320e7d69a1b-q",
+   "day": "2026-12-20",
+   "headline": "Pomerleau wins $26.9M design contract for Gatineau heritage science lab",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you pay this much just for blueprints? Gatineau just signed.",
+   "lines": [
+    "A heritage lab.",
+    "Pomerleau hired.",
+    "Design only."
+   ],
+   "ask": "Worth it?",
+   "bsky": true,
    "ig": {
     "views": 0,
     "reach": 0,
@@ -658,7 +807,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 15,
+    "views": 16,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -687,7 +836,7 @@
     "ig_reels_avg_watch_time": 618
    },
    "yt": {
-    "views": 21,
+    "views": 22,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -717,7 +866,7 @@
     "ig_reels_avg_watch_time": 2828
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -747,7 +896,7 @@
     "ig_reels_avg_watch_time": 989
    },
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -924,7 +1073,7 @@
     "ig_reels_avg_watch_time": 1636
    },
    "yt": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -984,7 +1133,7 @@
     "ig_reels_avg_watch_time": 670
    },
    "yt": {
-    "views": 1,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1190,7 +1339,7 @@
     "ig_reels_avg_watch_time": 630
    },
    "yt": {
-    "views": 21,
+    "views": 22,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
