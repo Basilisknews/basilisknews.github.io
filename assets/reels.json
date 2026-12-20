@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:43:34.058Z",
+ "updated": "2026-12-20T18:33:36.360Z",
  "reels": [
   {
    "key": "b07381a4e620-q",
@@ -15,6 +15,152 @@
    ],
    "ask": "Would you take the subway there?",
    "bsky": true,
+   "ig": {
+    "views": 2,
+    "reach": 2,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 1284
+   },
+   "yt": {
+    "views": 14,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "b07381a4e620",
+   "day": "2026-12-20",
+   "headline": "Final tunnel boring machine arrives for Yonge North Subway Extension",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Markham's final tunnel digger just arrived. How many on site now?",
+   "lines": [
+    "Yonge North.",
+    "A new subway.",
+    "Deep underground."
+   ],
+   "style": "record",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 8,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "f10f55034193-q",
+   "day": "2026-12-20",
+   "headline": "Google-backed Illinois gas plant with carbon capture starts construction",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you live next to this plant? It stores its own CO2 underground.",
+   "lines": [
+    "Google money.",
+    "Illinois farmland.",
+    "A pricey first."
+   ],
+   "ask": "Worth the cost?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "f10f55034193",
+   "day": "2026-12-20",
+   "headline": "Google-backed Illinois gas plant with carbon capture starts construction",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "A US first? A gas plant that buries its carbon. How much a year?",
+   "lines": [
+    "Decatur, Illinois.",
+    "Backed by Google.",
+    "Pumped underground."
+   ],
+   "style": "record",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 2,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "41a8a0a20622-q",
+   "day": "2026-12-20",
+   "headline": "Group pushes $3,500 EV rebates in up to 10 states, starting with Michigan",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would money off get you into an EV? Ten more states may offer it.",
+   "lines": [
+    "Michigan first.",
+    "Then Texas.",
+    "Like California."
+   ],
+   "ask": "Would it change your mind?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "41a8a0a20622",
+   "day": "2026-12-20",
+   "headline": "Group pushes $3,500 EV rebates in up to 10 states, starting with Michigan",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "The US EV tax credit just died. How far did sales fall?",
+   "lines": [
+    "No federal credit.",
+    "Fewer buyers.",
+    "States step in."
+   ],
+   "style": "stakes",
    "ig": {
     "views": 0,
     "reach": 0,
@@ -235,7 +381,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 59,
+    "views": 57,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -393,7 +539,7 @@
     "ig_reels_avg_watch_time": 618
    },
    "yt": {
-    "views": 27,
+    "views": 21,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -542,7 +688,7 @@
     "ig_reels_avg_watch_time": 997
    },
    "yt": {
-    "views": 1,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -592,7 +738,7 @@
    "ask": "Build it or scrap it?",
    "bsky": true,
    "ig": {
-    "views": 21,
+    "views": 22,
     "reach": 18,
     "likes": 0,
     "comments": 0,
