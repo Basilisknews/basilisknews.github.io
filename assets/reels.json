@@ -1,6 +1,65 @@
 {
- "updated": "2026-12-21T04:07:33.727Z",
+ "updated": "2026-12-21T22:03:14.307Z",
  "reels": [
+  {
+   "key": "6d0177e5cbc8",
+   "day": "2026-12-21",
+   "headline": "Poland's PGE and Ocean Winds plan 1.3 GW Baltica 9+ offshore wind",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Poland is going big on sea wind. How big?",
+   "lines": [
+    "The Baltic Sea.",
+    "Giant turbines.",
+    "Far offshore."
+   ],
+   "style": "versus",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "0af9fde1994f-q",
+   "day": "2026-12-21",
+   "headline": "Ikea Canada passes one million zero-emission deliveries",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you want your sofa on an electric truck? Ikea Canada ships that way.",
+   "lines": [
+    "One year.",
+    "Big trucks next.",
+    "Zero exhaust."
+   ],
+   "ask": "Should every store deliver this way?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
   {
    "key": "b07381a4e620-q",
    "day": "2026-12-20",
@@ -16,16 +75,16 @@
    "ask": "Would you take the subway there?",
    "bsky": true,
    "ig": {
-    "views": 8,
-    "reach": 7,
+    "views": 11,
+    "reach": 10,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2156
+    "ig_reels_avg_watch_time": 2433
    },
    "yt": {
-    "views": 30,
+    "views": 31,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -45,16 +104,16 @@
    ],
    "style": "record",
    "ig": {
-    "views": 3,
-    "reach": 3,
+    "views": 4,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1396
+    "ig_reels_avg_watch_time": 1174
    },
    "yt": {
-    "views": 25,
+    "views": 26,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -74,16 +133,16 @@
    ],
    "ask": "Worth the cost?",
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 548
+    "ig_reels_avg_watch_time": 1317
    },
    "yt": {
-    "views": 19,
+    "views": 25,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -112,7 +171,7 @@
     "ig_reels_avg_watch_time": 1278
    },
    "yt": {
-    "views": 48,
+    "views": 47,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -133,16 +192,16 @@
    "ask": "Would it change your mind?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 515
    },
    "yt": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -162,16 +221,16 @@
    ],
    "style": "stakes",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 4,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 6299
    },
    "yt": {
-    "views": 54,
+    "views": 53,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -192,13 +251,13 @@
    "ask": "Would you notice the difference?",
    "bsky": true,
    "ig": {
-    "views": 6,
-    "reach": 6,
+    "views": 8,
+    "reach": 8,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1302
+    "ig_reels_avg_watch_time": 1897
    },
    "yt": {
     "views": 16,
@@ -222,16 +281,16 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 6,
-    "reach": 6,
+    "views": 8,
+    "reach": 8,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1139
+    "ig_reels_avg_watch_time": 1536
    },
    "yt": {
-    "views": 41,
+    "views": 40,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -251,16 +310,16 @@
    ],
    "ask": "Does your town recycle well?",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 4,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1433
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -340,13 +399,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 754
    },
    "yt": {
     "views": 0,
@@ -370,13 +429,13 @@
    "ask": "Should they pay it all?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1671
    },
    "yt": {
     "views": 0,
@@ -399,16 +458,16 @@
    ],
    "style": "reveal",
    "ig": {
-    "views": 17,
-    "reach": 16,
+    "views": 18,
+    "reach": 17,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2522
+    "ig_reels_avg_watch_time": 2551
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -459,13 +518,13 @@
    "ask": "Worth it?",
    "bsky": true,
    "ig": {
-    "views": 2,
-    "reach": 1,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 727
+    "ig_reels_avg_watch_time": 668
    },
    "yt": {
     "views": 0,
@@ -488,13 +547,13 @@
    ],
    "ask": "Price or reliability?",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 622
    },
    "yt": {
     "views": 0,
@@ -535,7 +594,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 25,
+    "views": 27,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -759,14 +818,6 @@
    ],
    "ask": "Lakes or farmland for solar?",
    "bsky": true,
-   "fb": {
-    "post_video_avg_time_watched": 0,
-    "post_video_view_time": 0,
-    "blue_reels_play_count": 0,
-    "fb_reels_total_plays": 0,
-    "fb_reels_replay_count": 0,
-    "post_video_followers": 0
-   },
    "ig": {
     "views": 3,
     "reach": 3,
@@ -775,6 +826,14 @@
     "shares": 0,
     "saved": 0,
     "ig_reels_avg_watch_time": 1210
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
    },
    "yt": {
     "views": 9,
@@ -895,7 +954,7 @@
     "ig_reels_avg_watch_time": 2828
    },
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1014,7 +1073,7 @@
     "ig_reels_avg_watch_time": 997
    },
    "yt": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1251,7 +1310,7 @@
     "ig_reels_avg_watch_time": 1116
    },
    "yt": {
-    "views": 3,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1280,7 +1339,7 @@
     "ig_reels_avg_watch_time": 2070
    },
    "yt": {
-    "views": 0,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1310,7 +1369,7 @@
     "ig_reels_avg_watch_time": 1480
    },
    "yt": {
-    "views": 7,
+    "views": 10,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1339,7 +1398,7 @@
     "ig_reels_avg_watch_time": 1167
    },
    "yt": {
-    "views": 5,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2809,7 +2868,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 21,
+    "views": 25,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2961,7 +3020,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 38,
+    "views": 43,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4845,7 +4904,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 180,
+    "views": 183,
     "likes": 0,
     "comments": 2,
     "privacy": "public"

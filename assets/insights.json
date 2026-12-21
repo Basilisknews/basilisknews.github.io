@@ -1,62 +1,62 @@
 {
- "updated": "2026-12-21T04:10:23.710Z",
- "sessions": 482,
+ "updated": "2026-12-21T21:58:33.017Z",
+ "sessions": 513,
  "multiPage": 13,
- "newVisitors": 472,
+ "newVisitors": 503,
  "returning": 10,
  "device": {
   "mobile": 99,
-  "desktop": 387
+  "desktop": 417
  },
  "sources": {
   "facebook": 22,
   "instagram": 0,
-  "bluesky": 98,
-  "mastodon": 48,
+  "bluesky": 100,
+  "mastodon": 52,
   "google": 7,
   "bing": 0,
   "duckduckgo": 0,
   "x": 0,
   "reddit": 0,
   "linkedin": 0,
-  "youtube": 193,
+  "youtube": 196,
   "groups": 0,
   "shares": 5,
   "ads": 0,
   "email": 0,
-  "direct": 80,
-  "other": 54
+  "direct": 81,
+  "other": 75
  },
  "hours": [
   15,
+  11,
   9,
-  8,
-  18,
-  17,
+  20,
+  19,
   17,
   20,
   28,
   40,
   30,
-  25,
+  26,
   34,
-  35,
-  37,
+  36,
+  41,
   34,
-  38,
-  34,
+  39,
+  36,
   42,
-  27,
-  22,
-  24,
   29,
-  15,
-  13
+  24,
+  25,
+  33,
+  18,
+  17
  ],
  "weekdays": [
-  81,
-  94,
-  52,
+  85,
+  121,
+  54,
   67,
   42,
   63,
@@ -69,7 +69,7 @@
   "100": 42
  },
  "dwell": {
-  "0-10": 38,
+  "0-10": 39,
   "10-30": 27,
   "30-60": 8,
   "60-120": 2,
@@ -80,7 +80,7 @@
   "Energy": {
    "seen": 37,
    "clicked": 0,
-   "reads": 194,
+   "reads": 205,
    "engaged": 4,
    "rate": 0,
    "engagedShare": 2
@@ -88,7 +88,7 @@
   "Transport": {
    "seen": 18,
    "clicked": 0,
-   "reads": 118,
+   "reads": 126,
    "engaged": 5,
    "rate": 0,
    "engagedShare": 4
@@ -96,7 +96,7 @@
   "Cities": {
    "seen": 13,
    "clicked": 0,
-   "reads": 28,
+   "reads": 31,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -104,7 +104,7 @@
   "Nature": {
    "seen": 12,
    "clicked": 0,
-   "reads": 32,
+   "reads": 33,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -112,7 +112,7 @@
   "Policy": {
    "seen": 8,
    "clicked": 0,
-   "reads": 53,
+   "reads": 57,
    "engaged": 1,
    "rate": 0,
    "engagedShare": 2
@@ -120,7 +120,7 @@
   "Business": {
    "seen": 13,
    "clicked": 0,
-   "reads": 50,
+   "reads": 51,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -180,8 +180,8 @@
  },
  "bestHours": [
   17,
-  8,
-  15
+  13,
+  8
  ],
  "topStories": [],
  "bottomStories": []
