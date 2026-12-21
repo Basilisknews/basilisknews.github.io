@@ -1,61 +1,61 @@
 {
- "updated": "2026-12-20T20:58:56.279Z",
- "sessions": 459,
+ "updated": "2026-12-21T04:10:23.710Z",
+ "sessions": 482,
  "multiPage": 13,
- "newVisitors": 449,
+ "newVisitors": 472,
  "returning": 10,
  "device": {
   "mobile": 99,
-  "desktop": 364
+  "desktop": 387
  },
  "sources": {
   "facebook": 22,
   "instagram": 0,
   "bluesky": 98,
-  "mastodon": 47,
+  "mastodon": 48,
   "google": 7,
   "bing": 0,
   "duckduckgo": 0,
   "x": 0,
   "reddit": 0,
   "linkedin": 0,
-  "youtube": 185,
+  "youtube": 193,
   "groups": 0,
   "shares": 5,
   "ads": 0,
   "email": 0,
   "direct": 80,
-  "other": 40
+  "other": 54
  },
  "hours": [
-  14,
-  8,
+  15,
+  9,
   8,
   18,
   17,
-  16,
-  19,
+  17,
+  20,
   28,
-  39,
-  28,
-  25,
-  31,
-  35,
-  36,
-  33,
-  36,
+  40,
   30,
+  25,
+  34,
+  35,
+  37,
+  34,
   38,
+  34,
+  42,
   27,
-  21,
-  23,
+  22,
+  24,
   29,
-  14,
+  15,
   13
  ],
  "weekdays": [
-  67,
-  84,
+  81,
+  94,
   52,
   67,
   42,
@@ -80,7 +80,7 @@
   "Energy": {
    "seen": 37,
    "clicked": 0,
-   "reads": 182,
+   "reads": 194,
    "engaged": 4,
    "rate": 0,
    "engagedShare": 2
@@ -88,7 +88,7 @@
   "Transport": {
    "seen": 18,
    "clicked": 0,
-   "reads": 115,
+   "reads": 118,
    "engaged": 5,
    "rate": 0,
    "engagedShare": 4
@@ -96,7 +96,7 @@
   "Cities": {
    "seen": 13,
    "clicked": 0,
-   "reads": 25,
+   "reads": 28,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -104,7 +104,7 @@
   "Nature": {
    "seen": 12,
    "clicked": 0,
-   "reads": 30,
+   "reads": 32,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -120,7 +120,7 @@
   "Business": {
    "seen": 13,
    "clicked": 0,
-   "reads": 49,
+   "reads": 50,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -128,7 +128,7 @@
   "Science": {
    "seen": 12,
    "clicked": 0,
-   "reads": 18,
+   "reads": 19,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -179,9 +179,9 @@
   }
  },
  "bestHours": [
-  8,
   17,
-  13
+  8,
+  15
  ],
  "topStories": [],
  "bottomStories": []

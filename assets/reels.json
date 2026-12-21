@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:01:32.746Z",
+ "updated": "2026-12-21T04:07:33.727Z",
  "reels": [
   {
    "key": "b07381a4e620-q",
@@ -25,7 +25,7 @@
     "ig_reels_avg_watch_time": 2156
    },
    "yt": {
-    "views": 29,
+    "views": 30,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -45,16 +45,16 @@
    ],
    "style": "record",
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1792
+    "ig_reels_avg_watch_time": 1396
    },
    "yt": {
-    "views": 23,
+    "views": 25,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -83,7 +83,7 @@
     "ig_reels_avg_watch_time": 548
    },
    "yt": {
-    "views": 18,
+    "views": 19,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -112,7 +112,7 @@
     "ig_reels_avg_watch_time": 1278
    },
    "yt": {
-    "views": 33,
+    "views": 48,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -192,16 +192,16 @@
    "ask": "Would you notice the difference?",
    "bsky": true,
    "ig": {
-    "views": 5,
-    "reach": 5,
+    "views": 6,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1408
+    "ig_reels_avg_watch_time": 1302
    },
    "yt": {
-    "views": 12,
+    "views": 16,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -222,16 +222,16 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 4,
-    "reach": 4,
+    "views": 6,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1273
+    "ig_reels_avg_watch_time": 1139
    },
    "yt": {
-    "views": 40,
+    "views": 41,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -459,13 +459,13 @@
    "ask": "Worth it?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 2,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 727
    },
    "yt": {
     "views": 0,
@@ -759,6 +759,14 @@
    ],
    "ask": "Lakes or farmland for solar?",
    "bsky": true,
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
    "ig": {
     "views": 3,
     "reach": 3,
@@ -768,16 +776,8 @@
     "saved": 0,
     "ig_reels_avg_watch_time": 1210
    },
-   "fb": {
-    "post_video_avg_time_watched": 0,
-    "post_video_view_time": 0,
-    "blue_reels_play_count": 0,
-    "fb_reels_total_plays": 0,
-    "fb_reels_replay_count": 0,
-    "post_video_followers": 0
-   },
    "yt": {
-    "views": 8,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -806,7 +806,7 @@
     "ig_reels_avg_watch_time": 1904
    },
    "yt": {
-    "views": 35,
+    "views": 39,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1014,7 +1014,7 @@
     "ig_reels_avg_watch_time": 997
    },
    "yt": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1368,7 +1368,7 @@
     "ig_reels_avg_watch_time": 630
    },
    "yt": {
-    "views": 22,
+    "views": 23,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
