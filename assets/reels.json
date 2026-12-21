@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:07:44.243Z",
+ "updated": "2026-12-21T01:01:32.746Z",
  "reels": [
   {
    "key": "b07381a4e620-q",
@@ -16,13 +16,13 @@
    "ask": "Would you take the subway there?",
    "bsky": true,
    "ig": {
-    "views": 7,
-    "reach": 6,
+    "views": 8,
+    "reach": 7,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2464
+    "ig_reels_avg_watch_time": 2156
    },
    "yt": {
     "views": 29,
@@ -46,15 +46,15 @@
    "style": "record",
    "ig": {
     "views": 2,
-    "reach": 1,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1709
+    "ig_reels_avg_watch_time": 1792
    },
    "yt": {
-    "views": 19,
+    "views": 23,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -103,13 +103,13 @@
    ],
    "style": "record",
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1567
+    "ig_reels_avg_watch_time": 1278
    },
    "yt": {
     "views": 33,
@@ -142,7 +142,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -193,12 +193,12 @@
    "bsky": true,
    "ig": {
     "views": 5,
-    "reach": 4,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1600
+    "ig_reels_avg_watch_time": 1408
    },
    "yt": {
     "views": 12,
@@ -222,16 +222,16 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 3,
-    "reach": 3,
+    "views": 4,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1297
+    "ig_reels_avg_watch_time": 1273
    },
    "yt": {
-    "views": 30,
+    "views": 40,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -281,13 +281,13 @@
    "style": "reveal",
    "bsky": true,
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 703
+    "ig_reels_avg_watch_time": 1174
    },
    "yt": {
     "views": 0,
@@ -400,12 +400,12 @@
    "style": "reveal",
    "ig": {
     "views": 17,
-    "reach": 12,
+    "reach": 16,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1249
+    "ig_reels_avg_watch_time": 2522
    },
    "yt": {
     "views": 0,
@@ -458,6 +458,35 @@
    ],
    "ask": "Worth it?",
    "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "8c1686b161e9-q",
+   "day": "2026-12-20",
+   "headline": "Canada funds five energy modelling projects with $3M",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Can math keep your lights on? Canada just funded five power models.",
+   "lines": [
+    "Five teams.",
+    "One grid.",
+    "Cheaper power?"
+   ],
+   "ask": "Price or reliability?",
    "ig": {
     "views": 0,
     "reach": 0,
@@ -1103,7 +1132,7 @@
     "ig_reels_avg_watch_time": 2099
    },
    "yt": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
