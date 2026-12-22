@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:33:40.887Z",
+ "updated": "2026-12-22T04:03:12.615Z",
  "reels": [
   {
    "key": "6d0177e5cbc8",
@@ -24,7 +24,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 6,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -149,6 +149,35 @@
    }
   },
   {
+   "key": "636a0d73f0c3-q",
+   "day": "2026-12-21",
+   "headline": "$7B clean hydrogen hubs program restored, California among awardees",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you drive a hydrogen truck? California's hub money is back.",
+   "lines": [
+    "Funding cut.",
+    "Funding back.",
+    "Now build."
+   ],
+   "ask": "Hydrogen or batteries?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
    "key": "b07381a4e620-q",
    "day": "2026-12-20",
    "headline": "Final tunnel boring machine arrives for Yonge North Subway Extension",
@@ -172,7 +201,7 @@
     "ig_reels_avg_watch_time": 2433
    },
    "yt": {
-    "views": 31,
+    "views": 32,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -230,7 +259,7 @@
     "ig_reels_avg_watch_time": 1317
    },
    "yt": {
-    "views": 28,
+    "views": 29,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -437,7 +466,7 @@
     "ig_reels_avg_watch_time": 1174
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
