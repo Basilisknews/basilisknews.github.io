@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-22T11:34:39.183Z",
- "sessions": 536,
+ "updated": "2026-12-22T15:54:24.944Z",
+ "sessions": 563,
  "multiPage": 13,
- "newVisitors": 526,
+ "newVisitors": 553,
  "returning": 10,
  "device": {
-  "mobile": 102,
-  "desktop": 437
+  "mobile": 109,
+  "desktop": 457
  },
  "sources": {
   "facebook": 22,
   "instagram": 0,
-  "bluesky": 102,
+  "bluesky": 107,
   "mastodon": 55,
   "google": 7,
   "bing": 0,
@@ -19,26 +19,26 @@
   "x": 0,
   "reddit": 0,
   "linkedin": 0,
-  "youtube": 202,
+  "youtube": 216,
   "groups": 0,
   "shares": 5,
   "ads": 0,
   "email": 0,
-  "direct": 81,
-  "other": 87
+  "direct": 83,
+  "other": 92
  },
  "hours": [
   17,
   11,
   9,
   20,
-  19,
-  17,
-  20,
-  28,
-  40,
-  30,
-  26,
+  22,
+  21,
+  22,
+  35,
+  45,
+  33,
+  27,
   34,
   37,
   46,
@@ -48,53 +48,53 @@
   43,
   29,
   28,
-  26,
-  34,
+  27,
+  39,
   20,
   19
  ],
  "weekdays": [
   85,
   131,
-  67,
+  96,
   67,
   42,
   63,
   121
  ],
  "depth": {
-  "25": 70,
-  "50": 65,
-  "75": 54,
-  "100": 43
+  "25": 74,
+  "50": 69,
+  "75": 57,
+  "100": 45
  },
  "dwell": {
-  "0-10": 39,
-  "10-30": 28,
-  "30-60": 8,
+  "0-10": 40,
+  "10-30": 30,
+  "30-60": 9,
   "60-120": 2,
   "120+": 0
  },
  "nextStory": 0,
  "topics": {
   "Energy": {
-   "seen": 37,
+   "seen": 39,
    "clicked": 0,
-   "reads": 215,
-   "engaged": 4,
+   "reads": 219,
+   "engaged": 5,
    "rate": 0,
    "engagedShare": 2
   },
   "Transport": {
-   "seen": 18,
+   "seen": 19,
    "clicked": 0,
-   "reads": 129,
+   "reads": 145,
    "engaged": 5,
    "rate": 0,
-   "engagedShare": 4
+   "engagedShare": 3
   },
   "Cities": {
-   "seen": 13,
+   "seen": 14,
    "clicked": 0,
    "reads": 31,
    "engaged": 0,
@@ -104,7 +104,7 @@
   "Nature": {
    "seen": 12,
    "clicked": 0,
-   "reads": 34,
+   "reads": 40,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -120,7 +120,7 @@
   "Business": {
    "seen": 13,
    "clicked": 0,
-   "reads": 51,
+   "reads": 52,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -146,17 +146,17 @@
    "rate": 0
   },
   "3": {
-   "seen": 11,
+   "seen": 12,
    "clicked": 0,
    "rate": 0
   },
   "4-6": {
-   "seen": 16,
+   "seen": 17,
    "clicked": 0,
    "rate": 0
   },
   "7-9": {
-   "seen": 11,
+   "seen": 12,
    "clicked": 0,
    "rate": 0
   },
@@ -168,7 +168,7 @@
  },
  "feedTest": {
   "ranked": {
-   "seen": 69,
+   "seen": 74,
    "clicked": 0,
    "rate": 0
   },
@@ -180,8 +180,8 @@
  },
  "bestHours": [
   13,
-  17,
-  8
+  8,
+  17
  ],
  "topStories": [],
  "bottomStories": []

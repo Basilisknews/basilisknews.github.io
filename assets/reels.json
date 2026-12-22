@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:23:56.539Z",
+ "updated": "2026-12-22T15:49:32.145Z",
  "reels": [
   {
    "key": "c83401fb63c0-q",
@@ -24,7 +24,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 11,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -45,16 +45,16 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 712
+    "ig_reels_avg_watch_time": 585
    },
    "yt": {
-    "views": 1,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -193,13 +193,13 @@
    "ask": "Do you trust your tap water?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 670
    },
    "yt": {
     "views": 0,
@@ -221,6 +221,124 @@
     "Then the taps."
    ],
    "style": "stakes",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "73fdf5109d34-q",
+   "day": "2026-12-22",
+   "headline": "Four data centers planned for drought-prone Caldwell County, Texas",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Water for homes or data centers? A dry Texas county may face it.",
+   "lines": [
+    "Caldwell County.",
+    "Often dry.",
+    "Big buildings coming."
+   ],
+   "ask": "Who should get the water first?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "73fdf5109d34",
+   "day": "2026-12-22",
+   "headline": "Four data centers planned for drought-prone Caldwell County, Texas",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "A dry Texas county may get thirsty data centers. How many?",
+   "lines": [
+    "Drought country.",
+    "Water runs short.",
+    "Servers need cooling."
+   ],
+   "style": "stakes",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "ebced8fab24f-q",
+   "day": "2026-12-22",
+   "headline": "BMW's Neue Klasse EVs reach 400 miles of range or more",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "How far must an EV go before you'd buy it? BMW just answered.",
+   "lines": [
+    "One charge.",
+    "A long highway.",
+    "Still going."
+   ],
+   "ask": "Is that enough range for you?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "ebced8fab24f",
+   "day": "2026-12-22",
+   "headline": "BMW's Neue Klasse EVs reach 400 miles of range or more",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "BMW's new electric cars outlast most rivals. How far do they go?",
+   "lines": [
+    "New i3.",
+    "New iX3.",
+    "Faster charging too."
+   ],
+   "style": "question",
    "bsky": true,
    "ig": {
     "views": 0,
@@ -261,7 +379,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 8,
+    "views": 10,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1723,7 +1841,7 @@
     "ig_reels_avg_watch_time": 1480
    },
    "yt": {
-    "views": 12,
+    "views": 13,
     "likes": 0,
     "comments": 0,
     "privacy": "public"

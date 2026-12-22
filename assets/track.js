@@ -19,7 +19,7 @@
   // The counter service takes about 30 hits per 10 seconds from one reader and refuses the rest. Firing every hit at once
   // (the feed alone sends 4 per card seen) went over that, and page views and visits got lost. So hits go through a queue:
   // views, visits and sources first, everything paced under the limit (shared across pages of the visit), refused hits retried.
-  const CORE = /^(v-total|d-|s-|u-|sess|p-|src-|in-)/;
+  const CORE = /^(v-total|d-|s-|u-|h-|hs-|sess|p-|src-|in-)/;
   // Views, visits and sources must never be lost, or the numbers stop adding up (a visit with no page view). So each of
   // them waits in a small outbox in this browser until the counter has taken it: if the reader leaves before it was
   // sent, or it was refused or the network failed, the next page this browser opens sends it (Dec 18).
@@ -102,11 +102,32 @@
       : /mastodon|mstdn|mas\.to|fosstodon|hachyderm/.test(host) ? 'mastodon' : /google\./.test(host) ? 'google' : /bing\./.test(host) ? 'bing'
       : /duckduckgo\./.test(host) ? 'duckduckgo' : /(^|\.)(t\.co|x\.com|twitter\.com)$/.test(host) ? 'x' : /reddit\./.test(host) ? 'reddit'
       : /linkedin\./.test(host) ? 'linkedin' : /youtube\.|youtu\.be/.test(host) ? 'youtube' : host === location.hostname ? 'direct' : 'other');
-    hit(`src-${src}`);
+    hit(`src-${src}`); ss.set('bsk-src', src);
     hit(`dev-${matchMedia('(max-width: 760px), (pointer: coarse)').matches ? 'mobile' : 'desktop'}`);
     hit(`hr-${String(now.getHours()).padStart(2, '0')}`); hit(`wd-${now.getDay()}`);
     try { const seen = localStorage.getItem('bsk-first'); hit(seen ? 'vis-back' : 'vis-new'); if (!seen) localStorage.setItem('bsk-first', day); } catch {}
   } else if (pages === 2) hit('s-2plus'); // a visit that went past its first page
+
+  // ---------- real readers (Dec 22) ----------
+  // Robots that open the links in our posts run this page too, so views, visits and "different readers" include them.
+  // A real reader is a browser that had the page on screen for 5 seconds AND moved, touched, scrolled or typed.
+  // Counted once a day per browser, in total and by where the visit came from. Scroll events alone don't count: pages
+  // and robots can scroll by themselves.
+  try {
+    if (!off && localStorage.getItem('bsk-real') !== day) {
+      const ACTS = ['pointermove', 'pointerdown', 'touchmove', 'wheel', 'keydown'];
+      let secs = 0, acted = false, counted = false;
+      const check = () => {
+        if (counted || !acted || secs < 5) return;
+        counted = true; clearInterval(tick); ACTS.forEach((n) => removeEventListener(n, act));
+        if (localStorage.getItem('bsk-real') === day) return; // another tab already counted this browser today
+        localStorage.setItem('bsk-real', day); hit(`h-${day}`); hit(`hs-${ss.get('bsk-src') || 'other'}`);
+      };
+      const act = (e) => { if (e.isTrusted) { acted = true; check(); } };
+      const tick = setInterval(() => { if (document.visibilityState === 'visible') { secs++; check(); } }, 1000);
+      ACTS.forEach((n) => addEventListener(n, act, { passive: true }));
+    }
+  } catch {}
 
   // ---------- reading a story page: how far and how long ----------
   if (isStory) {
