@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:57:28.927Z",
+ "updated": "2026-12-22T18:08:01.549Z",
  "reels": [
   {
    "key": "c83401fb63c0-q",
@@ -24,7 +24,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 8,
+    "views": 19,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -143,7 +143,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -172,7 +172,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 2,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -311,13 +311,13 @@
    ],
    "ask": "Is that enough range for you?",
    "ig": {
-    "views": 2,
-    "reach": 0,
+    "views": 22,
+    "reach": 13,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1600
    },
    "yt": {
     "views": 0,
@@ -340,6 +340,180 @@
    ],
    "style": "question",
    "bsky": true,
+   "ig": {
+    "views": 4,
+    "reach": 4,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 674
+   },
+   "yt": {
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "103e42f6bff0-q",
+   "day": "2026-12-22",
+   "headline": "Faraday Future to end EV production and sell its automotive business",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you buy a car from a startup? This one just gave up.",
+   "lines": [
+    "Faraday Future.",
+    "Twelve years in.",
+    "Everything for sale."
+   ],
+   "ask": "Startup car or big brand?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "103e42f6bff0",
+   "day": "2026-12-22",
+   "headline": "Faraday Future to end EV production and sell its automotive business",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "This EV startup just quit making cars. How much was spent?",
+   "lines": [
+    "Twelve years.",
+    "Big dreams.",
+    "Now for sale."
+   ],
+   "style": "reveal",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "1ded128cbf9b-q",
+   "day": "2026-12-22",
+   "headline": "Only 2.9% of EU passenger cars were fully electric in 2025, ACEA says",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Out of 100 cars in Europe, how many are electric? Guess low.",
+   "lines": [
+    "Paris. Berlin. Rome.",
+    "All passenger cars.",
+    "Lower than that."
+   ],
+   "ask": "What was your guess?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "1ded128cbf9b",
+   "day": "2026-12-22",
+   "headline": "Only 2.9% of EU passenger cars were fully electric in 2025, ACEA says",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Europe is buying EVs fast. How many of its cars are electric?",
+   "lines": [
+    "Every car counted.",
+    "Sales are soaring.",
+    "But on the road?"
+   ],
+   "style": "reveal",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "a08ff7d136c6-q",
+   "day": "2026-12-22",
+   "headline": "Metal and fiber recycling improved in 2026, but PET plastic lags",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Does your recycling really get recycled? Someone checked.",
+   "lines": [
+    "Past the blue bin.",
+    "Onto the belt.",
+    "Some gets lost."
+   ],
+   "ask": "Do you trust your recycling bin?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "a08ff7d136c6",
+   "day": "2026-12-22",
+   "headline": "Metal and fiber recycling improved in 2026, but PET plastic lags",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Someone just checked what recycling plants lose. How many items?",
+   "lines": [
+    "Metal: better.",
+    "Fiber: better.",
+    "Plastic: stuck."
+   ],
+   "style": "record",
    "ig": {
     "views": 0,
     "reach": 0,
@@ -585,7 +759,7 @@
     "ig_reels_avg_watch_time": 1174
    },
    "yt": {
-    "views": 27,
+    "views": 26,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -643,7 +817,7 @@
     "ig_reels_avg_watch_time": 1278
    },
    "yt": {
-    "views": 48,
+    "views": 54,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -1604,7 +1778,7 @@
     "ig_reels_avg_watch_time": 1736
    },
    "yt": {
-    "views": 1,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2759,7 +2933,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 11,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
