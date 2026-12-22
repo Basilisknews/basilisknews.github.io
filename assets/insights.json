@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-21T21:58:33.017Z",
- "sessions": 513,
+ "updated": "2026-12-22T03:52:49.318Z",
+ "sessions": 519,
  "multiPage": 13,
- "newVisitors": 503,
+ "newVisitors": 509,
  "returning": 10,
  "device": {
-  "mobile": 99,
-  "desktop": 417
+  "mobile": 101,
+  "desktop": 421
  },
  "sources": {
   "facebook": 22,
   "instagram": 0,
-  "bluesky": 100,
+  "bluesky": 101,
   "mastodon": 52,
   "google": 7,
   "bing": 0,
@@ -19,13 +19,13 @@
   "x": 0,
   "reddit": 0,
   "linkedin": 0,
-  "youtube": 196,
+  "youtube": 199,
   "groups": 0,
   "shares": 5,
   "ads": 0,
   "email": 0,
   "direct": 81,
-  "other": 75
+  "other": 77
  },
  "hours": [
   15,
@@ -45,17 +45,17 @@
   34,
   39,
   36,
-  42,
+  43,
   29,
-  24,
+  27,
   25,
-  33,
-  18,
+  34,
+  20,
   17
  ],
  "weekdays": [
   85,
-  121,
+  127,
   54,
   67,
   42,
@@ -63,10 +63,10 @@
   121
  ],
  "depth": {
-  "25": 69,
-  "50": 64,
-  "75": 53,
-  "100": 42
+  "25": 70,
+  "50": 65,
+  "75": 54,
+  "100": 43
  },
  "dwell": {
   "0-10": 39,
@@ -80,7 +80,7 @@
   "Energy": {
    "seen": 37,
    "clicked": 0,
-   "reads": 205,
+   "reads": 209,
    "engaged": 4,
    "rate": 0,
    "engagedShare": 2
@@ -112,7 +112,7 @@
   "Policy": {
    "seen": 8,
    "clicked": 0,
-   "reads": 57,
+   "reads": 58,
    "engaged": 1,
    "rate": 0,
    "engagedShare": 2

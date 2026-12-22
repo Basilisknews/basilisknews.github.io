@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21T22:00:00.479Z",
+ "updated": "2026-12-22T03:30:00.752Z",
  "platforms": {
   "bluesky": {
-   "posts": 66,
-   "scored": 55,
-   "avg": 3.4,
+   "posts": 67,
+   "scored": 59,
+   "avg": 3.5,
    "dims": {
     "hook": [
      {
@@ -29,8 +29,8 @@
      },
      {
       "arm": "headline",
-      "n": 31,
-      "avg": 4.8
+      "n": 35,
+      "avg": 4.9
      },
      {
       "arm": "question",
@@ -41,7 +41,7 @@
     "tags": [
      {
       "arm": "max",
-      "n": 37,
+      "n": 41,
       "avg": 4.8
      }
     ],
@@ -53,15 +53,15 @@
      },
      {
       "arm": "arrow",
-      "n": 43,
-      "avg": 3.8
+      "n": 47,
+      "avg": 3.9
      }
     ],
     "look": [
      {
       "arm": "dark",
-      "n": 19,
-      "avg": 4.6
+      "n": 23,
+      "avg": 4.7
      },
      {
       "arm": "bright",
@@ -72,8 +72,8 @@
     "format": [
      {
       "arm": "link",
-      "n": 1,
-      "avg": 5
+      "n": 5,
+      "avg": 5.2
      },
      {
       "arm": "image",
@@ -94,8 +94,8 @@
      },
      {
       "arm": "evening",
-      "n": 18,
-      "avg": 3.7
+      "n": 22,
+      "avg": 4
      },
      {
       "arm": "late",
@@ -141,9 +141,9 @@
    ]
   },
   "mastodon": {
-   "posts": 65,
-   "scored": 57,
-   "avg": 2,
+   "posts": 68,
+   "scored": 59,
+   "avg": 2.2,
    "dims": {
     "lead": [
      {
@@ -153,8 +153,8 @@
      },
      {
       "arm": "hook",
-      "n": 24,
-      "avg": 2.8
+      "n": 26,
+      "avg": 3
      },
      {
       "arm": "number",
@@ -170,20 +170,20 @@
     "body": [
      {
       "arm": "short",
-      "n": 36,
-      "avg": 2.7
+      "n": 37,
+      "avg": 2.8
      },
      {
       "arm": "full",
-      "n": 21,
-      "avg": 0.9
+      "n": 22,
+      "avg": 1.2
      }
     ],
     "tags": [
      {
       "arm": "max",
-      "n": 39,
-      "avg": 2.4
+      "n": 41,
+      "avg": 2.6
      }
     ],
     "slot": [
@@ -194,13 +194,13 @@
      },
      {
       "arm": "noon",
-      "n": 12,
-      "avg": 1.4
+      "n": 13,
+      "avg": 1.9
      },
      {
       "arm": "evening",
-      "n": 22,
-      "avg": 3.2
+      "n": 23,
+      "avg": 3.3
      },
      {
       "arm": "late",
