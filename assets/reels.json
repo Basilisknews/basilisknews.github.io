@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:33:23.208Z",
+ "updated": "2026-12-22T22:48:17.461Z",
  "reels": [
   {
    "key": "c83401fb63c0-q",
@@ -24,7 +24,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 20,
+    "views": 21,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -113,7 +113,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 3,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -350,7 +350,7 @@
     "ig_reels_avg_watch_time": 1075
    },
    "yt": {
-    "views": 1,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -428,13 +428,13 @@
    ],
    "ask": "What was your guess?",
    "ig": {
-    "views": 3,
-    "reach": 2,
+    "views": 4,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 6562
+    "ig_reels_avg_watch_time": 3635
    },
    "yt": {
     "views": 0,
@@ -544,13 +544,13 @@
    ],
    "ask": "Which reef would you save first?",
    "ig": {
-    "views": 7,
-    "reach": 7,
+    "views": 13,
+    "reach": 11,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 819
+    "ig_reels_avg_watch_time": 1363
    },
    "yt": {
     "views": 0,
@@ -573,16 +573,16 @@
    ],
    "style": "stakes",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 8,
+    "reach": 7,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 3631
    },
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -631,13 +631,13 @@
    ],
    "style": "question",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 3938
    },
    "yt": {
     "views": 0,
@@ -690,6 +690,124 @@
    ],
    "style": "reveal",
    "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "8527b2db8276-q",
+   "day": "2026-12-22",
+   "headline": "New York Gov. Hochul vetoes plug-in solar bill",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you plug a solar panel into your wall? New York said no.",
+   "lines": [
+    "No roof needed.",
+    "Renters too.",
+    "Other states said yes."
+   ],
+   "ask": "Should your state or province allow it?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "8527b2db8276",
+   "day": "2026-12-22",
+   "headline": "New York Gov. Hochul vetoes plug-in solar bill",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "New York just blocked plug-in solar. How many states said yes?",
+   "lines": [
+    "Made for renters.",
+    "Lower power bills.",
+    "Then a veto."
+   ],
+   "style": "versus",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "636a0d73f0c3",
+   "day": "2026-12-22",
+   "headline": "$7B clean hydrogen hubs program restored, California among awardees",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "A hydrogen plan came back from the dead. How much money?",
+   "lines": [
+    "On again.",
+    "Off again.",
+    "Now California."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "ebf86d0541f5-q",
+   "day": "2026-12-22",
+   "headline": "New Jersey approves 810MW of battery storage across five projects",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you live near a giant battery? New Jersey just approved five.",
+   "lines": [
+    "Garden State.",
+    "Grid backup.",
+    "All at once."
+   ],
+   "ask": "Good neighbour or not?",
    "ig": {
     "views": 0,
     "reach": 0,
@@ -876,7 +994,7 @@
     "ig_reels_avg_watch_time": 792
    },
    "yt": {
-    "views": 7,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
