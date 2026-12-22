@@ -1,6 +1,65 @@
 {
- "updated": "2026-12-22T04:03:12.615Z",
+ "updated": "2026-12-22T12:18:28.880Z",
  "reels": [
+  {
+   "key": "c83401fb63c0-q",
+   "day": "2026-12-22",
+   "headline": "Calgary airport's West Runway earns Envision Platinum, a Canadian first",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Can a runway be green? Calgary's just won the top award.",
+   "lines": [
+    "Calgary.",
+    "A runway rebuild.",
+    "Highest level."
+   ],
+   "ask": "Which airport should be next?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 2,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "c83401fb63c0",
+   "day": "2026-12-22",
+   "headline": "Calgary airport's West Runway earns Envision Platinum, a Canadian first",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "A Calgary runway just made history. How many others did it?",
+   "lines": [
+    "Calgary.",
+    "One rebuilt runway.",
+    "The top award."
+   ],
+   "style": "record",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
   {
    "key": "6d0177e5cbc8",
    "day": "2026-12-21",
@@ -24,7 +83,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 8,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -54,7 +113,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 15,
+    "views": 17,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -83,7 +142,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -112,7 +171,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -142,7 +201,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -162,16 +221,16 @@
    ],
    "ask": "Hydrogen or batteries?",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 4,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 792
    },
    "yt": {
-    "views": 0,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -377,7 +436,7 @@
     "ig_reels_avg_watch_time": 1897
    },
    "yt": {
-    "views": 16,
+    "views": 18,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1486,7 +1545,7 @@
     "ig_reels_avg_watch_time": 1480
    },
    "yt": {
-    "views": 11,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1515,7 +1574,7 @@
     "ig_reels_avg_watch_time": 1167
    },
    "yt": {
-    "views": 7,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3137,7 +3196,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 43,
+    "views": 45,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
