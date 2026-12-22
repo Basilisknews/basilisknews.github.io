@@ -553,3 +553,7 @@ h1.eyebrow{font-size:12px;font-weight:500;letter-spacing:.12em;line-height:1}
 .topnav a{white-space:nowrap}
 @media (max-width:1100px){.topnav{gap:14px}.topnav a{font-size:14px}}
 @media (max-width:960px){.topnav{display:none}}
+
+/* tracker pages (lib/trackers.js): on phones each row becomes a small card instead of a table wider than the screen */
+.track td:first-child{min-width:260px}
+@media (max-width:700px){.track thead{display:none}.track table,.track tbody,.track tr{display:block}.track tr{padding:14px 16px;border-bottom:1px solid var(--line)}.track tr:last-child{border-bottom:0}.track td,.track td:not(:first-child){display:inline;padding:0;border:0;text-align:left;white-space:normal;color:var(--muted);font-size:14px}.track td:first-child{display:block;min-width:0;margin-bottom:6px;color:inherit;font-size:16px}.track td:not(:first-child):not(:last-child)::after{content:" \00b7 "}}
