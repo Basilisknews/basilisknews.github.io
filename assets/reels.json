@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:08:01.549Z",
+ "updated": "2026-12-22T20:33:23.208Z",
  "reels": [
   {
    "key": "c83401fb63c0-q",
@@ -24,7 +24,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 19,
+    "views": 20,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -54,7 +54,7 @@
     "ig_reels_avg_watch_time": 585
    },
    "yt": {
-    "views": 12,
+    "views": 15,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -113,7 +113,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 1,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -172,7 +172,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -223,13 +223,13 @@
    "style": "stakes",
    "bsky": true,
    "ig": {
-    "views": 0,
+    "views": 1,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1569
    },
    "yt": {
     "views": 0,
@@ -311,13 +311,13 @@
    ],
    "ask": "Is that enough range for you?",
    "ig": {
-    "views": 22,
-    "reach": 13,
+    "views": 23,
+    "reach": 15,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1600
+    "ig_reels_avg_watch_time": 2064
    },
    "yt": {
     "views": 0,
@@ -341,13 +341,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 4,
-    "reach": 4,
+    "views": 7,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 674
+    "ig_reels_avg_watch_time": 1075
    },
    "yt": {
     "views": 1,
@@ -428,13 +428,13 @@
    ],
    "ask": "What was your guess?",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 3,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 6562
    },
    "yt": {
     "views": 0,
@@ -457,16 +457,16 @@
    ],
    "style": "reveal",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 602
    },
    "yt": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -514,6 +514,182 @@
     "Plastic: stuck."
    ],
    "style": "record",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "9965f1f906f0-q",
+   "day": "2026-12-22",
+   "headline": "Mass coral bleaching expected worldwide over next six months",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Ever swum over a coral reef? They're about to lose colour.",
+   "lines": [
+    "Around the world.",
+    "Climate change.",
+    "The clock is running."
+   ],
+   "ask": "Which reef would you save first?",
+   "ig": {
+    "views": 7,
+    "reach": 7,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 819
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "9965f1f906f0",
+   "day": "2026-12-22",
+   "headline": "Mass coral bleaching expected worldwide over next six months",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "The world's coral reefs are about to bleach. How soon?",
+   "lines": [
+    "Reefs worldwide.",
+    "Colour fades.",
+    "Damage: catastrophic."
+   ],
+   "style": "stakes",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "69078e26cdf3-q",
+   "day": "2026-12-22",
+   "headline": "Glass recycling grants go to Kentucky, Ohio, Pennsylvania and Michigan",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Where do your empty jars go? Four states just got glass money.",
+   "lines": [
+    "Bottles.",
+    "Jars.",
+    "New jobs too."
+   ],
+   "ask": "Can you recycle glass at home?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "69078e26cdf3",
+   "day": "2026-12-22",
+   "headline": "Glass recycling grants go to Kentucky, Ohio, Pennsylvania and Michigan",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Old glass just won grants in four states. Guess the total.",
+   "lines": [
+    "Jobs in Kentucky.",
+    "Pickups in Ohio.",
+    "Mobile bins in Michigan."
+   ],
+   "style": "question",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "054cbeadba6e-q",
+   "day": "2026-12-22",
+   "headline": "Orlando utility will keep burning coal and curtail solar under new plan",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Coal or sun for your lights? Orlando's utility just chose.",
+   "lines": [
+    "Central Florida.",
+    "Plenty of sun.",
+    "The coal keeps burning."
+   ],
+   "ask": "What would you have picked?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "054cbeadba6e",
+   "day": "2026-12-22",
+   "headline": "Orlando utility will keep burning coal and curtail solar under new plan",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Orlando's utility just picked coal over sun. How many customers?",
+   "lines": [
+    "Sunshine State.",
+    "Coal stays.",
+    "Solar gets cut back."
+   ],
+   "style": "reveal",
+   "bsky": true,
    "ig": {
     "views": 0,
     "reach": 0,
@@ -612,7 +788,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 1,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -671,7 +847,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 3,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
