@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:18:28.880Z",
+ "updated": "2026-12-22T14:23:56.539Z",
  "reels": [
   {
    "key": "c83401fb63c0-q",
@@ -24,7 +24,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 2,
+    "views": 11,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -43,6 +43,184 @@
     "The top award."
    ],
    "style": "record",
+   "bsky": true,
+   "ig": {
+    "views": 1,
+    "reach": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 712
+   },
+   "yt": {
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "ba3f9946186a-q",
+   "day": "2026-12-22",
+   "headline": "Uber drivers in California can now charge EVs through the Driver app",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you want an electric Uber? Charging just got easier.",
+   "lines": [
+    "One app.",
+    "Tap to charge.",
+    "Big California cities."
+   ],
+   "ask": "Electric or gas for your next ride?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "ba3f9946186a",
+   "day": "2026-12-22",
+   "headline": "Uber drivers in California can now charge EVs through the Driver app",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Uber just put EV chargers in its app. How many cities so far?",
+   "lines": [
+    "California first.",
+    "Find a plug.",
+    "Pay in the app."
+   ],
+   "style": "question",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "9bec78e56f32-q",
+   "day": "2026-12-22",
+   "headline": "Curio wins $5M DOE contract for nuclear fuel recycling pilot",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Bottles, cans... nuclear fuel? Would you recycle that too?",
+   "lines": [
+    "One company.",
+    "A small pilot.",
+    "Government money."
+   ],
+   "ask": "Smart idea or too risky?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "9bec78e56f32",
+   "day": "2026-12-22",
+   "headline": "Curio wins $5M DOE contract for nuclear fuel recycling pilot",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "The U.S. just paid to recycle nuclear fuel. Guess the price.",
+   "lines": [
+    "One company.",
+    "Two years.",
+    "Prove it works."
+   ],
+   "style": "reveal",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 2,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "1c61a4db8a97-q",
+   "day": "2026-12-22",
+   "headline": "Dow released likely carcinogen into Mississippi River, report says",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Where does your tap water start? In Louisiana, it's this river.",
+   "lines": [
+    "The Mississippi.",
+    "A plastics chemical.",
+    "Upstream of homes."
+   ],
+   "ask": "Do you trust your tap water?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "1c61a4db8a97",
+   "day": "2026-12-22",
+   "headline": "Dow released likely carcinogen into Mississippi River, report says",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "A toxin went into the Mississippi. How many people drink from it?",
+   "lines": [
+    "Used for plastics.",
+    "Released upstream.",
+    "Then the taps."
+   ],
+   "style": "stakes",
    "bsky": true,
    "ig": {
     "views": 0,
@@ -83,7 +261,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 9,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3082,7 +3260,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 23,
+    "views": 24,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
