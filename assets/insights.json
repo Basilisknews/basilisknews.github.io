@@ -1,50 +1,50 @@
 {
- "updated": "2026-12-23T13:45:38.333Z",
- "sessions": 667,
+ "updated": "2026-12-23T18:01:35.412Z",
+ "sessions": 691,
  "multiPage": 13,
- "newVisitors": 654,
+ "newVisitors": 678,
  "returning": 13,
  "device": {
-  "mobile": 122,
-  "desktop": 546
+  "mobile": 123,
+  "desktop": 571
  },
  "sources": {
   "facebook": 22,
   "instagram": 0,
   "bluesky": 116,
-  "mastodon": 64,
+  "mastodon": 65,
   "google": 9,
   "bing": 0,
   "duckduckgo": 0,
   "x": 0,
   "reddit": 0,
   "linkedin": 0,
-  "youtube": 283,
+  "youtube": 304,
   "groups": 0,
   "shares": 5,
   "ads": 0,
   "email": 0,
-  "direct": 86,
-  "other": 107
+  "direct": 87,
+  "other": 109
  },
  "hours": [
   18,
-  14,
+  15,
   10,
   20,
   29,
   22,
-  29,
+  30,
   47,
-  51,
-  36,
-  31,
+  56,
   39,
   39,
+  47,
+  44,
   49,
   43,
   45,
-  42,
+  43,
   52,
   41,
   33,
@@ -57,8 +57,8 @@
   85,
   131,
   163,
-  108,
-  42,
+  132,
+  43,
   63,
   121
  ],
@@ -78,17 +78,17 @@
  "nextStory": 0,
  "topics": {
   "Energy": {
-   "seen": 39,
+   "seen": 40,
    "clicked": 0,
-   "reads": 255,
+   "reads": 257,
    "engaged": 5,
    "rate": 0,
    "engagedShare": 2
   },
   "Transport": {
-   "seen": 19,
+   "seen": 20,
    "clicked": 0,
-   "reads": 172,
+   "reads": 191,
    "engaged": 5,
    "rate": 0,
    "engagedShare": 3
@@ -104,7 +104,7 @@
   "Nature": {
    "seen": 12,
    "clicked": 0,
-   "reads": 52,
+   "reads": 53,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -120,7 +120,7 @@
   "Business": {
    "seen": 13,
    "clicked": 0,
-   "reads": 59,
+   "reads": 64,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -136,7 +136,7 @@
  },
  "positions": {
   "1": {
-   "seen": 14,
+   "seen": 15,
    "clicked": 0,
    "rate": 0
   },
@@ -151,7 +151,7 @@
    "rate": 0
   },
   "4-6": {
-   "seen": 17,
+   "seen": 18,
    "clicked": 0,
    "rate": 0
   },
@@ -168,7 +168,7 @@
  },
  "feedTest": {
   "ranked": {
-   "seen": 74,
+   "seen": 76,
    "clicked": 0,
    "rate": 0
   },
@@ -179,8 +179,8 @@
   }
  },
  "bestHours": [
-  17,
   8,
+  17,
   21
  ],
  "topStories": [],

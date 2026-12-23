@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:02:28.200Z",
+ "updated": "2026-12-23T16:17:29.669Z",
  "reels": [
   {
    "key": "fe8c5d785b74-q",
@@ -215,7 +215,7 @@
    "style": "stakes",
    "bsky": true,
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -236,13 +236,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1248
    },
    "yt": {
     "views": 0,
@@ -285,6 +285,280 @@
     "Months ahead."
    ],
    "style": "reveal",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "1006b75621ea",
+   "day": "2026-12-23",
+   "headline": "Five North Carolina towns win federal grant for clean microgrids",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Small towns just won their own mini power grids. How many?",
+   "lines": [
+    "North Carolina.",
+    "Costly power.",
+    "Shaky reliability."
+   ],
+   "style": "stakes",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "355de506555e",
+   "day": "2026-12-23",
+   "headline": "EVs in 2026: U.S. share slips to 6.4% while EU reaches 24.2%",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "America just slowed down on electric cars. Did Europe follow?",
+   "lines": [
+    "U.S. sales slip.",
+    "Across the Atlantic?",
+    "Not even close."
+   ],
+   "style": "versus",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "38a37b01b2cc",
+   "day": "2026-12-23",
+   "headline": "Lightshift signs 15-year Virginia battery contract with Dominion",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "A power company just signed a battery. How long is the deal?",
+   "lines": [
+    "Southeast Virginia.",
+    "One big battery.",
+    "A long promise."
+   ],
+   "style": "question",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "278fd3176633",
+   "day": "2026-12-23",
+   "headline": "China installs record 123.3 GWh of EV batteries in one month",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "China just broke its EV battery record. How big was one month?",
+   "lines": [
+    "One country.",
+    "One month.",
+    "Never this high."
+   ],
+   "style": "record",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "32a5e676b04c",
+   "day": "2026-12-23",
+   "headline": "Be.EV buys FOR EV, growing to over 50 charging sites in Scotland",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "This EV charging firm had one site in Scotland. Now guess.",
+   "lines": [
+    "Scotland.",
+    "One lonely site.",
+    "Then a buyout."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "8db221e38bba",
+   "day": "2026-12-23",
+   "headline": "Snowmelt forecasts help 405 East Coast solar sites recover faster",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Snow just met its match on solar panels. How many sites?",
+   "lines": [
+    "Storm coming.",
+    "Panels tilt first.",
+    "Then the melt."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "a87602a0a000",
+   "day": "2026-12-23",
+   "headline": "EPA finalizes heavy-duty truck engine rule, sees $18B in savings",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "The U.S. just changed its truck exhaust rules. Who saves what?",
+   "lines": [
+    "Big rigs.",
+    "New engine rules.",
+    "Critics object."
+   ],
+   "style": "stakes",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "1bb1ca096aa5-q",
+   "day": "2026-12-23",
+   "headline": "Lucid recalls nearly 28,000 Air EVs over passenger airbag",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Could an update fix your car's airbag? Not for these EV owners.",
+   "lines": [
+    "Lucid Air sedans.",
+    "The passenger side.",
+    "Back to the shop."
+   ],
+   "ask": "Do you trust fixes by software?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "f5247055808b-q",
+   "day": "2026-12-23",
+   "headline": "Orders to keep Washington coal plant open have cost at least $43M",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you pay to keep an old coal plant open? These customers are.",
+   "lines": [
+    "Washington state.",
+    "Due to retire.",
+    "The fifth order."
+   ],
+   "ask": "Who should pay that bill?",
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "8beca4933d0e-q",
+   "day": "2026-12-23",
+   "headline": "Portugal uncovers alleged EV charging card fraud",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you buy an unlimited EV charging card online? Police say beware.",
+   "lines": [
+    "A great deal.",
+    "Sold online.",
+    "An alleged fraud."
+   ],
+   "ask": "Would you have spotted it?",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "cf4c0d179fe2-q",
+   "day": "2026-12-23",
+   "headline": "Wawa now offers EV charging at more than 300 stores",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Where would you rather charge: a gas station or a sandwich shop?",
+   "lines": [
+    "Plug in.",
+    "Order lunch.",
+    "Back on the road."
+   ],
+   "ask": "What food stop needs chargers next?",
    "bsky": true,
    "ig": {
     "views": 0,
@@ -384,7 +658,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 2,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -414,7 +688,7 @@
     "ig_reels_avg_watch_time": 1242
    },
    "yt": {
-    "views": 7,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -621,7 +895,7 @@
     "ig_reels_avg_watch_time": 1903
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -729,13 +1003,13 @@
    ],
    "ask": "What was your guess?",
    "ig": {
-    "views": 11,
-    "reach": 10,
+    "views": 12,
+    "reach": 11,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2048
+    "ig_reels_avg_watch_time": 1929
    },
    "yt": {
     "views": 0,
@@ -767,7 +1041,7 @@
     "ig_reels_avg_watch_time": 689
    },
    "yt": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -854,7 +1128,7 @@
     "ig_reels_avg_watch_time": 1200
    },
    "yt": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -883,7 +1157,7 @@
     "ig_reels_avg_watch_time": 2644
    },
    "yt": {
-    "views": 4,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1060,7 +1334,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1119,7 +1393,7 @@
     "ig_reels_avg_watch_time": 2512
    },
    "yt": {
-    "views": 3,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1149,7 +1423,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1385,7 +1659,7 @@
     "ig_reels_avg_watch_time": 5103
    },
    "yt": {
-    "views": 18,
+    "views": 19,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1564,7 +1838,7 @@
     "ig_reels_avg_watch_time": 3290
    },
    "yt": {
-    "views": 2,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1705,16 +1979,16 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 68,
-    "reach": 60,
+    "views": 69,
+    "reach": 61,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 3411
+    "ig_reels_avg_watch_time": 3369
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2215,7 +2489,7 @@
     "ig_reels_avg_watch_time": 6299
    },
    "yt": {
-    "views": 62,
+    "views": 63,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2482,7 +2756,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
