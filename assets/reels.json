@@ -1,6 +1,307 @@
 {
- "updated": "2026-12-23T11:59:33.234Z",
+ "updated": "2026-12-23T14:02:28.200Z",
  "reels": [
+  {
+   "key": "fe8c5d785b74-q",
+   "day": "2026-12-23",
+   "headline": "Zeta solar and battery project finished early in central California",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Can batteries carry California at peak? One just got built.",
+   "lines": [
+    "Everyone's home.",
+    "Demand spikes.",
+    "Battery kicks in."
+   ],
+   "ask": "Batteries or gas plants for peak power?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "1006b75621ea-q",
+   "day": "2026-12-23",
+   "headline": "Five North Carolina towns win federal grant for clean microgrids",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Should your town own its power grid? Farmville already does.",
+   "lines": [
+    "Farmville, N.C.",
+    "Its own wires.",
+    "Still pricey power."
+   ],
+   "ask": "Should your town run its own grid?",
+   "ig": {
+    "views": 2,
+    "reach": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 2970
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "355de506555e-q",
+   "day": "2026-12-23",
+   "headline": "EVs in 2026: U.S. share slips to 6.4% while EU reaches 24.2%",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Is your next car electric? Most Americans just said no.",
+   "lines": [
+    "New cars sold.",
+    "America's best quarter.",
+    "Still tiny."
+   ],
+   "ask": "Gas or electric for your next car?",
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "38a37b01b2cc-q",
+   "day": "2026-12-23",
+   "headline": "Lightshift signs 15-year Virginia battery contract with Dominion",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you live near a giant battery? Virginia wants many more.",
+   "lines": [
+    "One signed.",
+    "Many more coming.",
+    "Deadline: 2039."
+   ],
+   "ask": "Would you live next to one?",
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "278fd3176633-q",
+   "day": "2026-12-23",
+   "headline": "China installs record 123.3 GWh of EV batteries in one month",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Who's winning the battery race? China just had its biggest month.",
+   "lines": [
+    "Car after car.",
+    "Iron-based batteries.",
+    "A first."
+   ],
+   "ask": "Can anyone catch China?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "32a5e676b04c-q",
+   "day": "2026-12-23",
+   "headline": "Be.EV buys FOR EV, growing to over 50 charging sites in Scotland",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you drive an EV across Scotland? Chargers just got a boost.",
+   "lines": [
+    "Hills. Lochs.",
+    "Need a plug?",
+    "Big money in."
+   ],
+   "ask": "Would you road trip in an EV?",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "8db221e38bba-q",
+   "day": "2026-12-23",
+   "headline": "Snowmelt forecasts help 405 East Coast solar sites recover faster",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Do solar panels work in snow? The East Coast tested a fix.",
+   "lines": [
+    "Buried panels.",
+    "No shovel needed?",
+    "Check the melt."
+   ],
+   "ask": "Solar in snow country: yes or no?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "a87602a0a000-q",
+   "day": "2026-12-23",
+   "headline": "EPA finalizes heavy-duty truck engine rule, sees $18B in savings",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Cheaper trucks or cleaner exhaust? The U.S. just picked a rule.",
+   "lines": [
+    "Every highway.",
+    "Diesel engines.",
+    "A price tag."
+   ],
+   "ask": "Cheaper trucks or cleaner air?",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "cefbb9c5994b",
+   "day": "2026-12-23",
+   "headline": "Jaguar permanently limits I-Pace battery charging over fire risk",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Jaguar is locking part of its EV batteries. Where is the limit?",
+   "lines": [
+    "A fire risk.",
+    "Thousands of cars.",
+    "The change is permanent."
+   ],
+   "style": "stakes",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "36aebedf0ae8",
+   "day": "2026-12-23",
+   "headline": "Windrose electric semi drives 206,760 miles in 272 days",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "One electric semi just drove around the Earth. How many miles?",
+   "lines": [
+    "Not once.",
+    "More than eight times.",
+    "Still rolling."
+   ],
+   "style": "record",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "14e4393590f4",
+   "day": "2026-12-23",
+   "headline": "BYD brings its five-minute Flash Charger to Manchester, UK",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "An EV charger as quick as a coffee stop is coming. How much range?",
+   "lines": [
+    "Manchester, England.",
+    "Plug in.",
+    "Wait five minutes."
+   ],
+   "style": "question",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "fe8c5d785b74",
+   "day": "2026-12-23",
+   "headline": "Zeta solar and battery project finished early in central California",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "A huge California battery just finished early. How much can it hold?",
+   "lines": [
+    "Central California.",
+    "Sun, stored.",
+    "Months ahead."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
   {
    "key": "c83401fb63c0-q",
    "day": "2026-12-22",
@@ -113,7 +414,7 @@
     "ig_reels_avg_watch_time": 1242
    },
    "yt": {
-    "views": 5,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -311,13 +612,13 @@
    ],
    "ask": "Is that enough range for you?",
    "ig": {
-    "views": 25,
-    "reach": 17,
+    "views": 26,
+    "reach": 18,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1963
+    "ig_reels_avg_watch_time": 1903
    },
    "yt": {
     "views": 0,
@@ -428,13 +729,13 @@
    ],
    "ask": "What was your guess?",
    "ig": {
-    "views": 10,
-    "reach": 9,
+    "views": 11,
+    "reach": 10,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2206
+    "ig_reels_avg_watch_time": 2048
    },
    "yt": {
     "views": 0,
@@ -515,13 +816,13 @@
    ],
    "style": "record",
    "ig": {
-    "views": 1,
-    "reach": 0,
+    "views": 2,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 504
+    "ig_reels_avg_watch_time": 500
    },
    "yt": {
     "views": 1,
@@ -544,16 +845,16 @@
    ],
    "ask": "Which reef would you save first?",
    "ig": {
-    "views": 17,
-    "reach": 16,
+    "views": 19,
+    "reach": 18,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1284
+    "ig_reels_avg_watch_time": 1200
    },
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -573,13 +874,13 @@
    ],
    "style": "stakes",
    "ig": {
-    "views": 11,
-    "reach": 10,
+    "views": 12,
+    "reach": 11,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2865
+    "ig_reels_avg_watch_time": 2644
    },
    "yt": {
     "views": 4,
@@ -602,13 +903,13 @@
    ],
    "ask": "Can you recycle glass at home?",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 467
    },
    "yt": {
     "views": 1,
@@ -759,7 +1060,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -818,7 +1119,7 @@
     "ig_reels_avg_watch_time": 2512
    },
    "yt": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -995,7 +1296,7 @@
     "ig_reels_avg_watch_time": 2065
    },
    "yt": {
-    "views": 1,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1135,13 +1436,13 @@
    "ask": "Too much, or fair?",
    "bsky": true,
    "ig": {
-    "views": 5,
-    "reach": 5,
+    "views": 6,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1602
+    "ig_reels_avg_watch_time": 1421
    },
    "yt": {
     "views": 4,
@@ -1165,13 +1466,13 @@
    "ask": "Worth digging for?",
    "bsky": true,
    "ig": {
-    "views": 4,
-    "reach": 4,
+    "views": 5,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 802
+    "ig_reels_avg_watch_time": 738
    },
    "yt": {
     "views": 3,
@@ -1233,7 +1534,7 @@
     "ig_reels_avg_watch_time": 1443
    },
    "yt": {
-    "views": 1,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1284,13 +1585,13 @@
    "ask": "Does this change your mind?",
    "bsky": true,
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 4923
+    "ig_reels_avg_watch_time": 3476
    },
    "yt": {
     "views": 0,
@@ -1404,13 +1705,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 66,
-    "reach": 58,
+    "views": 68,
+    "reach": 60,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 3508
+    "ig_reels_avg_watch_time": 3411
    },
    "yt": {
     "views": 0,
@@ -1493,16 +1794,16 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 4,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 4973
+    "ig_reels_avg_watch_time": 3392
    },
    "yt": {
-    "views": 2,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1524,7 +1825,7 @@
    "bsky": true,
    "ig": {
     "views": 6,
-    "reach": 6,
+    "reach": 7,
     "likes": 0,
     "comments": 0,
     "shares": 0,
