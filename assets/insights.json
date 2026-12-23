@@ -1,44 +1,44 @@
 {
- "updated": "2026-12-23T09:27:33.713Z",
- "sessions": 643,
+ "updated": "2026-12-23T13:45:38.333Z",
+ "sessions": 667,
  "multiPage": 13,
- "newVisitors": 631,
- "returning": 12,
+ "newVisitors": 654,
+ "returning": 13,
  "device": {
-  "mobile": 119,
-  "desktop": 527
+  "mobile": 122,
+  "desktop": 546
  },
  "sources": {
   "facebook": 22,
   "instagram": 0,
-  "bluesky": 114,
-  "mastodon": 62,
-  "google": 8,
+  "bluesky": 116,
+  "mastodon": 64,
+  "google": 9,
   "bing": 0,
   "duckduckgo": 0,
   "x": 0,
   "reddit": 0,
   "linkedin": 0,
-  "youtube": 266,
+  "youtube": 283,
   "groups": 0,
   "shares": 5,
   "ads": 0,
   "email": 0,
   "direct": 86,
-  "other": 106
+  "other": 107
  },
  "hours": [
   18,
   14,
   10,
   20,
-  24,
-  21,
-  24,
-  35,
-  49,
+  29,
+  22,
+  29,
+  47,
+  51,
   36,
-  30,
+  31,
   39,
   39,
   49,
@@ -46,7 +46,7 @@
   45,
   42,
   52,
-  39,
+  41,
   33,
   35,
   50,
@@ -57,20 +57,20 @@
   85,
   131,
   163,
-  81,
+  108,
   42,
   63,
   121
  ],
  "depth": {
-  "25": 78,
-  "50": 74,
-  "75": 60,
-  "100": 46
+  "25": 81,
+  "50": 78,
+  "75": 63,
+  "100": 47
  },
  "dwell": {
   "0-10": 40,
-  "10-30": 32,
+  "10-30": 35,
   "30-60": 9,
   "60-120": 2,
   "120+": 0
@@ -80,7 +80,7 @@
   "Energy": {
    "seen": 39,
    "clicked": 0,
-   "reads": 246,
+   "reads": 255,
    "engaged": 5,
    "rate": 0,
    "engagedShare": 2
@@ -88,7 +88,7 @@
   "Transport": {
    "seen": 19,
    "clicked": 0,
-   "reads": 164,
+   "reads": 172,
    "engaged": 5,
    "rate": 0,
    "engagedShare": 3
@@ -104,7 +104,7 @@
   "Nature": {
    "seen": 12,
    "clicked": 0,
-   "reads": 50,
+   "reads": 52,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -112,7 +112,7 @@
   "Policy": {
    "seen": 8,
    "clicked": 0,
-   "reads": 73,
+   "reads": 76,
    "engaged": 1,
    "rate": 0,
    "engagedShare": 1
@@ -128,7 +128,7 @@
   "Science": {
    "seen": 12,
    "clicked": 0,
-   "reads": 28,
+   "reads": 32,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -180,8 +180,8 @@
  },
  "bestHours": [
   17,
-  21,
-  8
+  8,
+  21
  ],
  "topStories": [],
  "bottomStories": []
