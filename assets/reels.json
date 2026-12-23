@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:48:17.461Z",
+ "updated": "2026-12-23T01:02:57.777Z",
  "reels": [
   {
    "key": "c83401fb63c0-q",
@@ -45,13 +45,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 161,
+    "reach": 157,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 585
+    "ig_reels_avg_watch_time": 758
    },
    "yt": {
     "views": 15,
@@ -113,7 +113,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 2,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -223,13 +223,13 @@
    "style": "stakes",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 0,
+    "views": 2,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1569
+    "ig_reels_avg_watch_time": 1404
    },
    "yt": {
     "views": 0,
@@ -341,13 +341,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 7,
-    "reach": 6,
+    "views": 8,
+    "reach": 7,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1075
+    "ig_reels_avg_watch_time": 980
    },
    "yt": {
     "views": 4,
@@ -428,13 +428,13 @@
    ],
    "ask": "What was your guess?",
    "ig": {
-    "views": 4,
-    "reach": 4,
+    "views": 5,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 3635
+    "ig_reels_avg_watch_time": 3027
    },
    "yt": {
     "views": 0,
@@ -515,13 +515,13 @@
    ],
    "style": "record",
    "ig": {
-    "views": 0,
+    "views": 1,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 504
    },
    "yt": {
     "views": 0,
@@ -544,13 +544,13 @@
    ],
    "ask": "Which reef would you save first?",
    "ig": {
-    "views": 13,
-    "reach": 11,
+    "views": 16,
+    "reach": 14,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1363
+    "ig_reels_avg_watch_time": 1302
    },
    "yt": {
     "views": 0,
@@ -582,7 +582,7 @@
     "ig_reels_avg_watch_time": 3631
    },
    "yt": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -691,13 +691,13 @@
    "style": "reveal",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 598
    },
    "yt": {
     "views": 0,
@@ -759,7 +759,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -808,6 +808,123 @@
     "All at once."
    ],
    "ask": "Good neighbour or not?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "ebf86d0541f5",
+   "day": "2026-12-22",
+   "headline": "New Jersey approves 810MW of battery storage across five projects",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "New Jersey just okayed five giant batteries. How much power?",
+   "lines": [
+    "Five sites.",
+    "One state.",
+    "Ready for peaks."
+   ],
+   "style": "record",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "5743bd1142f9-q",
+   "day": "2026-12-22",
+   "headline": "Washington State passes heat pump-forward commercial energy code",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you swap your AC for a heat pump? Washington buildings will be nudged.",
+   "lines": [
+    "Office towers.",
+    "New rules.",
+    "From May."
+   ],
+   "ask": "Heat pump or AC?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "5743bd1142f9",
+   "day": "2026-12-22",
+   "headline": "Washington State passes heat pump-forward commercial energy code",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "The office AC just died. Washington wants this instead. How many states?",
+   "lines": [
+    "Old AC.",
+    "New heat pump.",
+    "Starts in May."
+   ],
+   "style": "versus",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "827e0120998d-q",
+   "day": "2026-12-22",
+   "headline": "Trump administration orders Minnesota coal plant to stay open",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Should a coal plant get a second life? Minnesota's just did.",
+   "lines": [
+    "Days left.",
+    "Federal order.",
+    "Still burning."
+   ],
+   "ask": "Keep it or close it?",
    "ig": {
     "views": 0,
     "reach": 0,
@@ -3808,7 +3925,7 @@
     "post_video_followers": 0
    },
    "yt": {
-    "views": 25,
+    "views": 30,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
