@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:17:29.669Z",
+ "updated": "2026-12-23T18:32:27.331Z",
  "reels": [
   {
    "key": "fe8c5d785b74-q",
@@ -44,13 +44,13 @@
    ],
    "ask": "Should your town run its own grid?",
    "ig": {
-    "views": 2,
-    "reach": 1,
+    "views": 10,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2970
+    "ig_reels_avg_watch_time": 1183
    },
    "yt": {
     "views": 0,
@@ -490,13 +490,13 @@
    "ask": "Do you trust fixes by software?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 4390
    },
    "yt": {
     "views": 0,
@@ -577,6 +577,304 @@
    }
   },
   {
+   "key": "a3d453d1d90b-q",
+   "day": "2026-12-23",
+   "headline": "GM EV drivers get access to 900 more fast chargers",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Do you pick a car for its charging network? GM's just grew.",
+   "lines": [
+    "One pass.",
+    "Three car brands.",
+    "More fast plugs."
+   ],
+   "ask": "Would that sway you?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "7d466ed5777a-q",
+   "day": "2026-12-23",
+   "headline": "BYD takes Nurburgring production EV record from Porsche",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Porsche or BYD? One just lost the most famous lap in the world.",
+   "lines": [
+    "Same track.",
+    "Both electric.",
+    "One new record."
+   ],
+   "ask": "Which would you drive?",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "9b99089804d5-q",
+   "day": "2026-12-23",
+   "headline": "BYD's bigger Qin Plus EV still starts around $15,000",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "What should a new electric family car cost? BYD has an answer.",
+   "lines": [
+    "More room.",
+    "More range.",
+    "Four doors."
+   ],
+   "ask": "Would you buy one at that price?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 4,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "82ac3e5108f2-q",
+   "day": "2026-12-23",
+   "headline": "Study: EVs could cost $2,900 less than gas cars in a decade",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "If an EV cost less than a gas car, would you switch? A study says wait.",
+   "lines": [
+    "No rebates.",
+    "No tax credits.",
+    "About ten years."
+   ],
+   "ask": "What price would make you switch?",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "48a2cee57a15-q",
+   "day": "2026-12-23",
+   "headline": "Denmark hits its EV goal four years early with 777,000 on the road",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Could you give up gas cars for good? Denmark almost has.",
+   "lines": [
+    "One small country.",
+    "A big goal.",
+    "Met years early."
+   ],
+   "ask": "Could your country do it?",
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "a20561b208c0-q",
+   "day": "2026-12-23",
+   "headline": "Caterpillar's electric mining shovel packs 2,682 horsepower",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "What is the biggest thing that can run on electricity? Try this.",
+   "lines": [
+    "A mining shovel.",
+    "Over a million pounds.",
+    "No exhaust."
+   ],
+   "ask": "What should go electric next?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "55b96687ecd4-q",
+   "day": "2026-12-23",
+   "headline": "Hanoi replaces diesel buses on six routes with 57 electric ones",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "How fast can a city ditch diesel buses? Hanoi is flying.",
+   "lines": [
+    "Route by route.",
+    "No more fumes.",
+    "All in one year."
+   ],
+   "ask": "Is your city this quick?",
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "1bb1ca096aa5",
+   "day": "2026-12-23",
+   "headline": "Lucid recalls nearly 28,000 Air EVs over passenger airbag",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Lucid is calling back its luxury EVs. How many cars?",
+   "lines": [
+    "The passenger airbag.",
+    "No software fix.",
+    "A shop visit needed."
+   ],
+   "style": "stakes",
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "f5247055808b",
+   "day": "2026-12-23",
+   "headline": "Orders to keep Washington coal plant open have cost at least $43M",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "A coal plant was told not to retire. Who pays, and how much?",
+   "lines": [
+    "Washington state.",
+    "The fifth order.",
+    "Ratepayers get the bill."
+   ],
+   "style": "stakes",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "8beca4933d0e",
+   "day": "2026-12-23",
+   "headline": "Portugal uncovers alleged EV charging card fraud",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Police say a ring sold unlimited EV charging. How many cards?",
+   "lines": [
+    "Sold online.",
+    "Too good to be true.",
+    "Portugal stepped in."
+   ],
+   "style": "reveal",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "cf4c0d179fe2",
+   "day": "2026-12-23",
+   "headline": "Wawa now offers EV charging at more than 300 stores",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "You can now charge your car and grab a hoagie. At how many Wawas?",
+   "lines": [
+    "Park.",
+    "Plug in.",
+    "Order a sandwich."
+   ],
+   "style": "question",
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "a3d453d1d90b",
+   "day": "2026-12-23",
+   "headline": "GM EV drivers get access to 900 more fast chargers",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Chevy EV drivers just got more fast chargers. How many?",
+   "lines": [
+    "Chevy.",
+    "GMC.",
+    "Cadillac too."
+   ],
+   "style": "question",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
    "key": "c83401fb63c0-q",
    "day": "2026-12-22",
    "headline": "Calgary airport's West Runway earns Envision Platinum, a Canadian first",
@@ -599,7 +897,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 22,
+    "views": 18,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -620,13 +918,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 162,
-    "reach": 158,
+    "views": 163,
+    "reach": 159,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 757
+    "ig_reels_avg_watch_time": 756
    },
    "yt": {
     "views": 17,
@@ -718,7 +1016,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 1,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -925,7 +1223,7 @@
     "ig_reels_avg_watch_time": 1379
    },
    "yt": {
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1266,13 +1564,13 @@
    "style": "reveal",
    "bsky": true,
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 926
+    "ig_reels_avg_watch_time": 860
    },
    "yt": {
     "views": 0,
@@ -1393,7 +1691,7 @@
     "ig_reels_avg_watch_time": 2512
    },
    "yt": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1629,7 +1927,7 @@
     "ig_reels_avg_watch_time": 1491
    },
    "yt": {
-    "views": 4,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1710,13 +2008,13 @@
    "ask": "Too much, or fair?",
    "bsky": true,
    "ig": {
-    "views": 6,
-    "reach": 6,
+    "views": 7,
+    "reach": 7,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1421
+    "ig_reels_avg_watch_time": 1493
    },
    "yt": {
     "views": 4,
@@ -1808,7 +2106,7 @@
     "ig_reels_avg_watch_time": 1443
    },
    "yt": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1829,13 +2127,13 @@
    "ask": "What would you want in return?",
    "bsky": true,
    "ig": {
-    "views": 17,
-    "reach": 15,
+    "views": 19,
+    "reach": 16,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 3290
+    "ig_reels_avg_watch_time": 3159
    },
    "yt": {
     "views": 4,
@@ -1859,13 +2157,13 @@
    "ask": "Does this change your mind?",
    "bsky": true,
    "ig": {
-    "views": 3,
-    "reach": 3,
+    "views": 4,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 3476
+    "ig_reels_avg_watch_time": 2827
    },
    "yt": {
     "views": 0,
@@ -2047,7 +2345,7 @@
     "ig_reels_avg_watch_time": 2282
    },
    "yt": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2578,7 +2876,7 @@
     "ig_reels_avg_watch_time": 1433
    },
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
