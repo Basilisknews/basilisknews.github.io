@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-23T04:27:35.855Z",
- "sessions": 641,
+ "updated": "2026-12-23T09:27:33.713Z",
+ "sessions": 643,
  "multiPage": 13,
- "newVisitors": 630,
- "returning": 11,
+ "newVisitors": 631,
+ "returning": 12,
  "device": {
-  "mobile": 117,
-  "desktop": 526
+  "mobile": 119,
+  "desktop": 527
  },
  "sources": {
   "facebook": 22,
   "instagram": 0,
-  "bluesky": 113,
+  "bluesky": 114,
   "mastodon": 62,
   "google": 8,
   "bing": 0,
@@ -24,12 +24,12 @@
   "shares": 5,
   "ads": 0,
   "email": 0,
-  "direct": 85,
+  "direct": 86,
   "other": 106
  },
  "hours": [
-  17,
-  13,
+  18,
+  14,
   10,
   20,
   24,
@@ -44,7 +44,7 @@
   49,
   43,
   45,
-  41,
+  42,
   52,
   39,
   33,
@@ -56,8 +56,8 @@
  "weekdays": [
   85,
   131,
-  162,
-  79,
+  163,
+  81,
   42,
   63,
   121
@@ -88,7 +88,7 @@
   "Transport": {
    "seen": 19,
    "clicked": 0,
-   "reads": 163,
+   "reads": 164,
    "engaged": 5,
    "rate": 0,
    "engagedShare": 3
@@ -128,7 +128,7 @@
   "Science": {
    "seen": 12,
    "clicked": 0,
-   "reads": 27,
+   "reads": 28,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
