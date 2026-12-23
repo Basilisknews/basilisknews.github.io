@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T22:45:00.780Z",
+ "updated": "2026-12-23T01:00:00.889Z",
  "platforms": {
   "bluesky": {
-   "posts": 76,
-   "scored": 62,
+   "posts": 79,
+   "scored": 63,
    "avg": 3.5,
    "dims": {
     "hook": [
@@ -29,7 +29,7 @@
      },
      {
       "arm": "headline",
-      "n": 38,
+      "n": 39,
       "avg": 4.8
      },
      {
@@ -41,8 +41,8 @@
     "tags": [
      {
       "arm": "max",
-      "n": 44,
-      "avg": 4.8
+      "n": 45,
+      "avg": 4.7
      }
     ],
     "cta": [
@@ -53,15 +53,15 @@
      },
      {
       "arm": "arrow",
-      "n": 49,
+      "n": 50,
       "avg": 4
      }
     ],
     "look": [
      {
       "arm": "dark",
-      "n": 26,
-      "avg": 4.7
+      "n": 27,
+      "avg": 4.6
      },
      {
       "arm": "bright",
@@ -77,8 +77,8 @@
      },
      {
       "arm": "image",
-      "n": 0,
-      "avg": null
+      "n": 1,
+      "avg": 2
      }
     ],
     "slot": [
@@ -94,8 +94,8 @@
      },
      {
       "arm": "evening",
-      "n": 24,
-      "avg": 4.2
+      "n": 25,
+      "avg": 4.1
      },
      {
       "arm": "late",
@@ -141,9 +141,9 @@
    ]
   },
   "mastodon": {
-   "posts": 74,
-   "scored": 62,
-   "avg": 2.1,
+   "posts": 77,
+   "scored": 63,
+   "avg": 2.3,
    "dims": {
     "lead": [
      {
@@ -153,8 +153,8 @@
      },
      {
       "arm": "hook",
-      "n": 29,
-      "avg": 2.9
+      "n": 30,
+      "avg": 3.1
      },
      {
       "arm": "number",
@@ -170,8 +170,8 @@
     "body": [
      {
       "arm": "short",
-      "n": 40,
-      "avg": 2.7
+      "n": 41,
+      "avg": 2.8
      },
      {
       "arm": "full",
@@ -182,8 +182,8 @@
     "tags": [
      {
       "arm": "max",
-      "n": 44,
-      "avg": 2.5
+      "n": 45,
+      "avg": 2.7
      }
     ],
     "slot": [
@@ -199,8 +199,8 @@
      },
      {
       "arm": "evening",
-      "n": 24,
-      "avg": 3.3
+      "n": 25,
+      "avg": 3.6
      },
      {
       "arm": "late",
