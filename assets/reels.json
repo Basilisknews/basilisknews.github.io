@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:32:27.331Z",
+ "updated": "2026-12-24T14:59:57.300Z",
  "reels": [
   {
    "key": "fe8c5d785b74-q",
@@ -15,16 +15,16 @@
    ],
    "ask": "Batteries or gas plants for peak power?",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 301
    },
    "yt": {
-    "views": 1,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -45,12 +45,12 @@
    "ask": "Should your town run its own grid?",
    "ig": {
     "views": 10,
-    "reach": 6,
+    "reach": 7,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1183
+    "ig_reels_avg_watch_time": 1227
    },
    "yt": {
     "views": 0,
@@ -93,7 +93,7 @@
    ],
    "ask": "Would you live next to one?",
    "yt": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -114,13 +114,13 @@
    "ask": "Can anyone catch China?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 683
    },
    "yt": {
     "views": 0,
@@ -144,7 +144,7 @@
    "ask": "Would you road trip in an EV?",
    "bsky": true,
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -173,7 +173,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -194,7 +194,7 @@
    "ask": "Cheaper trucks or cleaner air?",
    "bsky": true,
    "yt": {
-    "views": 0,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -215,7 +215,7 @@
    "style": "stakes",
    "bsky": true,
    "yt": {
-    "views": 1,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -236,13 +236,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 5,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1248
+    "ig_reels_avg_watch_time": 2977
    },
    "yt": {
     "views": 0,
@@ -266,7 +266,7 @@
    "style": "question",
    "bsky": true,
    "yt": {
-    "views": 0,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -296,7 +296,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -317,7 +317,7 @@
    "style": "stakes",
    "bsky": true,
    "yt": {
-    "views": 0,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -337,13 +337,13 @@
    ],
    "style": "versus",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 4,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 868
    },
    "yt": {
     "views": 0,
@@ -388,16 +388,16 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 15,
+    "reach": 13,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1989
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -448,7 +448,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -469,7 +469,7 @@
    "style": "stakes",
    "bsky": true,
    "yt": {
-    "views": 0,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -490,13 +490,13 @@
    "ask": "Do you trust fixes by software?",
    "bsky": true,
    "ig": {
-    "views": 3,
-    "reach": 3,
+    "views": 42,
+    "reach": 40,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 4390
+    "ig_reels_avg_watch_time": 1884
    },
    "yt": {
     "views": 0,
@@ -561,16 +561,16 @@
    "ask": "What food stop needs chargers next?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 761
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -591,13 +591,13 @@
    "ask": "Would that sway you?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 8,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1892
    },
    "yt": {
     "views": 0,
@@ -621,7 +621,7 @@
    "ask": "Which would you drive?",
    "bsky": true,
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -651,7 +651,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 4,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -672,7 +672,7 @@
    "ask": "What price would make you switch?",
    "bsky": true,
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -761,7 +761,7 @@
    ],
    "style": "stakes",
    "yt": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -819,7 +819,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -839,7 +839,7 @@
    ],
    "style": "question",
    "yt": {
-    "views": 0,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -859,6 +859,57 @@
    ],
    "style": "question",
    "ig": {
+    "views": 55,
+    "reach": 54,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 1491
+   },
+   "yt": {
+    "views": 2,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "7d466ed5777a",
+   "day": "2026-12-23",
+   "headline": "BYD takes Nurburgring production EV record from Porsche",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "BYD just beat Porsche on its home turf. By how much?",
+   "lines": [
+    "The Nordschleife.",
+    "A stock electric car.",
+    "The clock stopped."
+   ],
+   "style": "versus",
+   "bsky": true,
+   "yt": {
+    "views": 4,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "b515d2fab35f-q",
+   "day": "2026-12-23",
+   "headline": "CATL and Changan plan battery swapping for one million vehicles",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Swap your car battery or charge it? China is going big on swaps.",
+   "lines": [
+    "Empty battery.",
+    "Quick swap.",
+    "Drive off."
+   ],
+   "ask": "Swap it or charge it?",
+   "bsky": true,
+   "ig": {
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -867,6 +918,78 @@
     "saved": 0,
     "ig_reels_avg_watch_time": 0
    },
+   "yt": {
+    "views": 5,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "53874b268e85-q",
+   "day": "2026-12-23",
+   "headline": "Snow and frost can cut winter rooftop solar output by nearly 17%",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Do solar panels work in snow? Norway just put them to the test.",
+   "lines": [
+    "White roof.",
+    "Frozen glass.",
+    "Still running?"
+   ],
+   "ask": "Would you put solar on a snowy roof?",
+   "bsky": true,
+   "yt": {
+    "views": 4,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "54b3ceef8238-q",
+   "day": "2026-12-23",
+   "headline": "U.S. battery imports likely face a 25% tariff, Intertek CEA says",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Should imported batteries cost more? A U.S. probe is under way.",
+   "lines": [
+    "At the port.",
+    "Under investigation.",
+    "Then the bill."
+   ],
+   "ask": "Good for U.S. factories, or bad for you?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "323d7e40c971-q",
+   "day": "2026-12-23",
+   "headline": "Louisiana approves 7 new Entergy gas plants for Meta",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you want gas plants built for Facebook? Louisiana said yes.",
+   "lines": [
+    "One tech giant.",
+    "Not one plant.",
+    "More."
+   ],
+   "ask": "Fair deal or too much?",
+   "bsky": true,
    "yt": {
     "views": 0,
     "likes": 0,
@@ -927,7 +1050,7 @@
     "ig_reels_avg_watch_time": 756
    },
    "yt": {
-    "views": 17,
+    "views": 19,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -956,7 +1079,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -986,7 +1109,7 @@
     "ig_reels_avg_watch_time": 1242
    },
    "yt": {
-    "views": 9,
+    "views": 10,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1368,7 +1491,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1426,7 +1549,7 @@
     "ig_reels_avg_watch_time": 1200
    },
    "yt": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1446,16 +1569,16 @@
    ],
    "style": "stakes",
    "ig": {
-    "views": 12,
-    "reach": 11,
+    "views": 13,
+    "reach": 12,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2644
+    "ig_reels_avg_watch_time": 2502
    },
    "yt": {
-    "views": 6,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1513,7 +1636,7 @@
     "ig_reels_avg_watch_time": 3938
    },
    "yt": {
-    "views": 1,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1564,13 +1687,13 @@
    "style": "reveal",
    "bsky": true,
    "ig": {
-    "views": 3,
-    "reach": 3,
+    "views": 4,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 860
+    "ig_reels_avg_watch_time": 765
    },
    "yt": {
     "views": 0,
@@ -1602,7 +1725,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1632,7 +1755,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 4,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1691,7 +1814,7 @@
     "ig_reels_avg_watch_time": 2512
    },
    "yt": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1721,7 +1844,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 3,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1808,7 +1931,7 @@
     "ig_reels_avg_watch_time": 4196
    },
    "yt": {
-    "views": 4,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1868,7 +1991,7 @@
     "ig_reels_avg_watch_time": 2065
    },
    "yt": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1948,16 +2071,16 @@
    "ask": "When will your country get there?",
    "bsky": true,
    "ig": {
-    "views": 8,
-    "reach": 7,
+    "views": 10,
+    "reach": 9,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 5103
+    "ig_reels_avg_watch_time": 4110
    },
    "yt": {
-    "views": 19,
+    "views": 29,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1978,16 +2101,16 @@
    "ask": "Fair, or a mistake?",
    "bsky": true,
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1458
+    "ig_reels_avg_watch_time": 2049
    },
    "yt": {
-    "views": 4,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2017,7 +2140,7 @@
     "ig_reels_avg_watch_time": 1493
    },
    "yt": {
-    "views": 4,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2038,16 +2161,16 @@
    "ask": "Worth digging for?",
    "bsky": true,
    "ig": {
-    "views": 5,
-    "reach": 5,
+    "views": 6,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 738
+    "ig_reels_avg_watch_time": 690
    },
    "yt": {
-    "views": 3,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2106,7 +2229,7 @@
     "ig_reels_avg_watch_time": 1443
    },
    "yt": {
-    "views": 4,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2128,15 +2251,15 @@
    "bsky": true,
    "ig": {
     "views": 19,
-    "reach": 16,
+    "reach": 17,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 3159
+    "ig_reels_avg_watch_time": 3135
    },
    "yt": {
-    "views": 4,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2166,7 +2289,7 @@
     "ig_reels_avg_watch_time": 2827
    },
    "yt": {
-    "views": 0,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2226,7 +2349,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2277,13 +2400,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 69,
-    "reach": 61,
+    "views": 74,
+    "reach": 66,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 3369
+    "ig_reels_avg_watch_time": 3201
    },
    "yt": {
     "views": 1,
@@ -2315,7 +2438,7 @@
     "ig_reels_avg_watch_time": 1508
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2345,7 +2468,7 @@
     "ig_reels_avg_watch_time": 2282
    },
    "yt": {
-    "views": 3,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2375,7 +2498,7 @@
     "ig_reels_avg_watch_time": 3392
    },
    "yt": {
-    "views": 4,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2426,16 +2549,16 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 3,
-    "reach": 3,
+    "views": 5,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1141
+    "ig_reels_avg_watch_time": 1200
    },
    "yt": {
-    "views": 3,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2582,7 +2705,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2670,7 +2793,7 @@
     "ig_reels_avg_watch_time": 1174
    },
    "yt": {
-    "views": 26,
+    "views": 28,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2728,7 +2851,7 @@
     "ig_reels_avg_watch_time": 1278
    },
    "yt": {
-    "views": 54,
+    "views": 53,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -2847,7 +2970,7 @@
     "ig_reels_avg_watch_time": 1536
    },
    "yt": {
-    "views": 40,
+    "views": 38,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3221,7 +3344,7 @@
     "ig_reels_avg_watch_time": 2000
    },
    "yt": {
-    "views": 41,
+    "views": 42,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3600,8 +3723,8 @@
     "ig_reels_avg_watch_time": 1411
    },
    "yt": {
-    "views": 0,
-    "likes": 0,
+    "views": 2,
+    "likes": 1,
     "comments": 0,
     "privacy": "public"
    }
@@ -3778,7 +3901,7 @@
     "ig_reels_avg_watch_time": 670
    },
    "yt": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -5577,7 +5700,7 @@
     "ig_reels_avg_watch_time": 8728
    },
    "yt": {
-    "views": 47,
+    "views": 48,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -6847,7 +6970,7 @@
     "ig_reels_avg_watch_time": 4098
    },
    "yt": {
-    "views": 172,
+    "views": 174,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
