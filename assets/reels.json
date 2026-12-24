@@ -1,6 +1,703 @@
 {
- "updated": "2026-12-24T14:59:57.300Z",
+ "updated": "2026-12-24T17:01:53.991Z",
  "reels": [
+  {
+   "key": "b0c7f91daf87-q",
+   "day": "2026-12-24",
+   "headline": "Ottawa reopens Zero Emission Transit Fund with up to $1 billion",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Is your bus still burning diesel? Ottawa just put up money.",
+   "lines": [
+    "Your stop.",
+    "Your city applies.",
+    "One project's limit?"
+   ],
+   "ask": "Which route should go electric first?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 10,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "3bb6b45a42b8-q",
+   "day": "2026-12-24",
+   "headline": "Everett, Massachusetts approves $280M deal for Trimount battery",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "A giant battery in your city? Everett just voted yes.",
+   "lines": [
+    "Not a phone battery.",
+    "Not a car battery.",
+    "A city-size deal."
+   ],
+   "ask": "Would you vote yes in your city?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 11,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "ec1ee79bd61a-q",
+   "day": "2026-12-24",
+   "headline": "U.S. energy storage hits record 6.7 GW in Q3 2026",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Should data centers bring their own batteries? A record just fell.",
+   "lines": [
+    "Rows of servers.",
+    "Rows of batteries.",
+    "Now look to 2031."
+   ],
+   "ask": "Should data centers bring batteries?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "16f631361f42-q",
+   "day": "2026-12-24",
+   "headline": "Hamburg opens all-electric depot for about 130 battery buses",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Diesel bus or electric bus? One city just built a home for its pick.",
+   "lines": [
+    "Hamburg, Germany.",
+    "Plugs, not pumps.",
+    "A whole fleet."
+   ],
+   "ask": "Diesel or electric for your ride?",
+   "ig": {
+    "views": 1,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 1329
+   },
+   "yt": {
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "a14ec9595e88-q",
+   "day": "2026-12-24",
+   "headline": "UK could cut its 2030 EV sales target by 30 percent",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would your next car be electric? Britain may ease the push.",
+   "lines": [
+    "Showroom floor.",
+    "Gas or plug?",
+    "The goal shrinks."
+   ],
+   "ask": "Gas or electric for your next car?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 9,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "257ae6389a25-q",
+   "day": "2026-12-24",
+   "headline": "BYD's 5-minute EV charging catches BMW's attention",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Gas pump or EV plug: which is faster? The gap just shrank.",
+   "lines": [
+    "Pull in.",
+    "Plug in.",
+    "Don't sit down."
+   ],
+   "ask": "Would this get you into an EV?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "9756dfc10584-q",
+   "day": "2026-12-24",
+   "headline": "CenterPoint sees $5B upside from data centers in South Texas",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Will data centers raise your power bill? One utility says no.",
+   "lines": [
+    "Your bill.",
+    "Their servers.",
+    "Texas bets big."
+   ],
+   "ask": "Do you buy it?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "17969c11234d-q",
+   "day": "2026-12-24",
+   "headline": "Ecoer launches R32 home heat pumps with COP of up to 3.3",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Furnace or heat pump? A new one just hit the U.S. market.",
+   "lines": [
+    "Your basement.",
+    "Your winter.",
+    "One unit of power in."
+   ],
+   "ask": "Furnace or heat pump at your place?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "b515d2fab35f",
+   "day": "2026-12-24",
+   "headline": "CATL and Changan plan battery swapping for one million vehicles",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "China's battery giant wants to skip charging. For how many cars?",
+   "lines": [
+    "Pull in.",
+    "Battery out.",
+    "Fresh one in."
+   ],
+   "style": "question",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "53874b268e85",
+   "day": "2026-12-24",
+   "headline": "Snow and frost can cut winter rooftop solar output by nearly 17%",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Snow on solar panels was just measured. How much power is lost?",
+   "lines": [
+    "Southern Norway.",
+    "Snow. Frost.",
+    "Panels side by side."
+   ],
+   "style": "question",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "54b3ceef8238",
+   "day": "2026-12-24",
+   "headline": "U.S. battery imports likely face a 25% tariff, Intertek CEA says",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Batteries are now a security issue. How big could the tax be?",
+   "lines": [
+    "Ships arrive.",
+    "Batteries inside.",
+    "A new bill."
+   ],
+   "style": "stakes",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "323d7e40c971",
+   "day": "2026-12-24",
+   "headline": "Louisiana approves 7 new Entergy gas plants for Meta",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Louisiana just approved gas plants for Meta. Guess how many.",
+   "lines": [
+    "One company.",
+    "A fast approval.",
+    "Critics object."
+   ],
+   "style": "stakes",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "3bb6b45a42b8",
+   "day": "2026-12-24",
+   "headline": "Everett, Massachusetts approves $280M deal for Trimount battery",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "A city just said yes to a giant battery. The deal? Wild.",
+   "lines": [
+    "Everett, Massachusetts.",
+    "One council vote.",
+    "One huge battery."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "ec1ee79bd61a",
+   "day": "2026-12-24",
+   "headline": "U.S. energy storage hits record 6.7 GW in Q3 2026",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "America just had its biggest battery quarter ever. How big?",
+   "lines": [
+    "Three months.",
+    "Data centers want in.",
+    "Record broken."
+   ],
+   "style": "record",
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "16f631361f42",
+   "day": "2026-12-24",
+   "headline": "Hamburg opens all-electric depot for about 130 battery buses",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Hamburg just opened an all-electric bus depot. How many buses?",
+   "lines": [
+    "Northeast Hamburg.",
+    "Long bendy buses too.",
+    "All electric."
+   ],
+   "style": "record",
+   "bsky": true,
+   "yt": {
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "0851e831ff06-q",
+   "day": "2026-12-24",
+   "headline": "California home batteries sent out 745 MW as a virtual power plant",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you share your home battery? Californians did, all at once.",
+   "lines": [
+    "One house.",
+    "Then many.",
+    "One power plant."
+   ],
+   "ask": "Would you lend yours to the grid?",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "257ae6389a25",
+   "day": "2026-12-24",
+   "headline": "BYD's 5-minute EV charging catches BMW's attention",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "EV charging is now racing the gas pump. How fast is it?",
+   "lines": [
+    "Plug in.",
+    "Grab a coffee.",
+    "Even BMW noticed."
+   ],
+   "style": "versus",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "9756dfc10584",
+   "day": "2026-12-24",
+   "headline": "CenterPoint sees $5B upside from data centers in South Texas",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Data centers could cut power bills, a Texas utility says. How much?",
+   "lines": [
+    "South Texas.",
+    "Hungry servers.",
+    "A sunny forecast."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "17969c11234d",
+   "day": "2026-12-24",
+   "headline": "Ecoer launches R32 home heat pumps with COP of up to 3.3",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "This new heater gives more than it takes. How much more?",
+   "lines": [
+    "Outside air.",
+    "A little power.",
+    "Lots of heat."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "1ca0ca857d1b-q",
+   "day": "2026-12-24",
+   "headline": "Toyota says solid-state EV batteries are on track for 2027 or 2028",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you wait for this EV? Toyota says its new battery is close.",
+   "lines": [
+    "Fully charged.",
+    "City after city.",
+    "Still driving."
+   ],
+   "ask": "Buy an EV now or wait for this?",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "1ca96028e359-q",
+   "day": "2026-12-24",
+   "headline": "Chalmers researchers test used EV batteries in about 3 minutes",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you trust a used battery? Sweden just built a quick test.",
+   "lines": [
+    "Old battery.",
+    "Unknown past.",
+    "Clock starts."
+   ],
+   "ask": "Would this sell you on a used EV?",
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "50c63350ed7c-q",
+   "day": "2026-12-24",
+   "headline": "BlueWave raises $149M for 12 solar and storage projects in two states",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Solar panels on a working farm? They just got funded.",
+   "lines": [
+    "Panels up.",
+    "Farming goes on.",
+    "Batteries too."
+   ],
+   "ask": "Would you want this on your farm?",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "9b99089804d5",
+   "day": "2026-12-24",
+   "headline": "BYD's bigger Qin Plus EV still starts around $15,000",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "BYD made its family EV bigger. The price? Look at this.",
+   "lines": [
+    "More space.",
+    "More range.",
+    "Newer tech."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "82ac3e5108f2",
+   "day": "2026-12-24",
+   "headline": "Study: EVs could cost $2,900 less than gas cars in a decade",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "EVs could soon be cheaper than gas cars. By how much?",
+   "lines": [
+    "No tax credits.",
+    "No rebates.",
+    "Just the sticker price."
+   ],
+   "style": "versus",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "48a2cee57a15",
+   "day": "2026-12-24",
+   "headline": "Denmark hits its EV goal four years early with 777,000 on the road",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Almost nobody in Denmark buys a new gas car now. How many EVs?",
+   "lines": [
+    "A goal set in 2020.",
+    "Due by 2030.",
+    "Already met."
+   ],
+   "style": "record",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "a20561b208c0",
+   "day": "2026-12-24",
+   "headline": "Caterpillar's electric mining shovel packs 2,682 horsepower",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "This electric digger weighs over a million pounds. How strong is it?",
+   "lines": [
+    "Made to move mountains.",
+    "No exhaust.",
+    "Pure electric muscle."
+   ],
+   "style": "record",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "0851e831ff06",
+   "day": "2026-12-24",
+   "headline": "California home batteries sent out 745 MW as a virtual power plant",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "California's home batteries acted as one. How much power came out?",
+   "lines": [
+    "No smokestack.",
+    "Just homes.",
+    "All together."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "55b96687ecd4",
+   "day": "2026-12-24",
+   "headline": "Hanoi replaces diesel buses on six routes with 57 electric ones",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Hanoi is wiping out diesel buses. How many electric ones this year?",
+   "lines": [
+    "Six more routes.",
+    "Diesel gone.",
+    "One busy city."
+   ],
+   "style": "record",
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
   {
    "key": "fe8c5d785b74-q",
    "day": "2026-12-23",
@@ -236,13 +933,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 5,
+    "views": 6,
     "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2977
+    "ig_reels_avg_watch_time": 7330
    },
    "yt": {
     "views": 0,
@@ -397,7 +1094,7 @@
     "ig_reels_avg_watch_time": 1989
    },
    "yt": {
-    "views": 1,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -439,13 +1136,13 @@
    "style": "reveal",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 703
    },
    "yt": {
     "views": 1,
@@ -490,13 +1187,13 @@
    "ask": "Do you trust fixes by software?",
    "bsky": true,
    "ig": {
-    "views": 42,
-    "reach": 40,
+    "views": 43,
+    "reach": 42,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1884
+    "ig_reels_avg_watch_time": 2164
    },
    "yt": {
     "views": 0,
@@ -651,7 +1348,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 6,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -868,7 +1565,7 @@
     "ig_reels_avg_watch_time": 1491
    },
    "yt": {
-    "views": 2,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -919,7 +1616,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 5,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1755,7 +2452,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 7,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2349,7 +3046,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 2,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2379,7 +3076,7 @@
     "ig_reels_avg_watch_time": 2166
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2468,7 +3165,7 @@
     "ig_reels_avg_watch_time": 2282
    },
    "yt": {
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4698,7 +5395,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 7,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
