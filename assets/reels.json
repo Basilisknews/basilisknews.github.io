@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:01:53.991Z",
+ "updated": "2026-12-24T19:17:46.176Z",
  "reels": [
   {
    "key": "b0c7f91daf87-q",
@@ -24,7 +24,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 10,
+    "views": 20,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -53,7 +53,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 11,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -82,7 +82,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 1,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -102,16 +102,16 @@
    ],
    "ask": "Diesel or electric for your ride?",
    "ig": {
-    "views": 1,
-    "reach": 0,
+    "views": 7,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1329
+    "ig_reels_avg_watch_time": 2506
    },
    "yt": {
-    "views": 1,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -141,7 +141,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 9,
+    "views": 11,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -162,16 +162,16 @@
    "ask": "Would this get you into an EV?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 640
    },
    "yt": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -230,7 +230,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -251,16 +251,16 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 5,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 957
    },
    "yt": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -281,7 +281,7 @@
    "style": "question",
    "bsky": true,
    "yt": {
-    "views": 0,
+    "views": 22,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -457,7 +457,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -499,7 +499,7 @@
    "ask": "Buy an EV now or wait for this?",
    "bsky": true,
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -570,7 +570,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -621,7 +621,7 @@
    "style": "record",
    "bsky": true,
    "yt": {
-    "views": 0,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -691,6 +691,284 @@
     "One busy city."
    ],
    "style": "record",
+   "yt": {
+    "views": 3,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "53c1667f7058-q",
+   "day": "2026-12-24",
+   "headline": "UK and EU agree to hold off tariffs on electric cars until end of 2029",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Should electric cars be taxed at the border? Britain and Europe said no.",
+   "lines": [
+    "Days to spare.",
+    "A deal is made.",
+    "Prices are spared."
+   ],
+   "ask": "Do tariffs help or hurt buyers?",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "717a452c052e-q",
+   "day": "2026-12-24",
+   "headline": "Partnership plans more than 1,250 rental homes across Ontario",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Is it too hard to find a rental in your city? Ontario has a new plan.",
+   "lines": [
+    "Toronto and Ottawa.",
+    "Guelph too.",
+    "Eight projects."
+   ],
+   "ask": "What rent would be fair?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "1ca0ca857d1b",
+   "day": "2026-12-24",
+   "headline": "Toyota says solid-state EV batteries are on track for 2027 or 2028",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Toyota says its dream battery is on track. How far could it go?",
+   "lines": [
+    "Years of talk.",
+    "Now a date.",
+    "One charge."
+   ],
+   "style": "question",
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "1ca96028e359",
+   "day": "2026-12-24",
+   "headline": "Chalmers researchers test used EV batteries in about 3 minutes",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "A used battery just lost its secrets. How fast is the test?",
+   "lines": [
+    "No history.",
+    "No records.",
+    "No problem."
+   ],
+   "style": "question",
+   "ig": {
+    "views": 5,
+    "reach": 4,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 846
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "50c63350ed7c",
+   "day": "2026-12-24",
+   "headline": "BlueWave raises $149M for 12 solar and storage projects in two states",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Farms are about to share land with solar. Guess the money raised.",
+   "lines": [
+    "Massachusetts.",
+    "New York too.",
+    "Crops and panels."
+   ],
+   "style": "reveal",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "405d6a9aa4fc-q",
+   "day": "2026-12-24",
+   "headline": "Electric escort tug starts work in Gothenburg",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Can a battery pull a giant ship? This tugboat just started trying.",
+   "lines": [
+    "A Swedish port.",
+    "Quiet engines.",
+    "Diesel for backup."
+   ],
+   "ask": "What boat should go electric next?",
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "a1ac1009126d-q",
+   "day": "2026-12-24",
+   "headline": "Indiana's 1.3 GW Mammoth solar project is fully running",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Can a farm grow crops and power? Indiana's Mammoth is testing it.",
+   "lines": [
+    "Rows of panels.",
+    "Crops in between.",
+    "Now fully running."
+   ],
+   "ask": "Would you want one next door?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "3f3f1e05b09e-q",
+   "day": "2026-12-24",
+   "headline": "SEG Solar plans a $350M automated solar panel factory in Texas",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you buy Texas-made solar panels? A new factory is planned.",
+   "lines": [
+    "Greater Houston.",
+    "Built for automation.",
+    "The third plant."
+   ],
+   "ask": "Does made in America matter to you?",
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "678a2013f835-q",
+   "day": "2026-12-24",
+   "headline": "Hawaii hurricane triggers first payouts from coral reef insurance",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you insure a coral reef? Hawaii's policy just paid out.",
+   "lines": [
+    "A hurricane hit.",
+    "Giant corals.",
+    "Flipped over."
+   ],
+   "ask": "Should reefs have insurance?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "bf2344e10ec4-q",
+   "day": "2026-12-24",
+   "headline": "Biggest U.S. grid operator falls 16.3 GW short in power auction",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would your lights stay on? The biggest U.S. grid is short.",
+   "lines": [
+    "An auction.",
+    "Not enough power.",
+    "Third time running."
+   ],
+   "ask": "Do you have a backup plan?",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "0b63f1494594-q",
+   "day": "2026-12-24",
+   "headline": "U.S. clean energy investment plans up 80% on all of 2025",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "New solar farm or battery plant near you? Plans just jumped.",
+   "lines": [
+    "Nine months.",
+    "Beat all year.",
+    "Fewer cancellations."
+   ],
+   "ask": "What should your town build?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
    "yt": {
     "views": 0,
     "likes": 0,
@@ -912,7 +1190,7 @@
    "style": "stakes",
    "bsky": true,
    "yt": {
-    "views": 3,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1458,7 +1736,7 @@
    ],
    "style": "stakes",
    "yt": {
-    "views": 2,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1658,13 +1936,13 @@
    "ask": "Good for U.S. factories, or bad for you?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1526
    },
    "yt": {
     "views": 0,
@@ -3637,7 +3915,7 @@
     "ig_reels_avg_watch_time": 1897
    },
    "yt": {
-    "views": 18,
+    "views": 19,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -7847,7 +8125,7 @@
     "ig_reels_avg_watch_time": 1832
    },
    "yt": {
-    "views": 211,
+    "views": 214,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
