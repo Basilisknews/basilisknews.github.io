@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:17:46.176Z",
+ "updated": "2026-12-24T21:32:26.121Z",
  "reels": [
   {
    "key": "b0c7f91daf87-q",
@@ -24,7 +24,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 20,
+    "views": 39,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -53,7 +53,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 8,
+    "views": 19,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -111,7 +111,7 @@
     "ig_reels_avg_watch_time": 2506
    },
    "yt": {
-    "views": 0,
+    "views": 15,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -141,7 +141,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 11,
+    "views": 24,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -162,16 +162,16 @@
    "ask": "Would this get you into an EV?",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 640
+    "ig_reels_avg_watch_time": 1842
    },
    "yt": {
-    "views": 2,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -200,7 +200,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 1,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -260,7 +260,7 @@
     "ig_reels_avg_watch_time": 957
    },
    "yt": {
-    "views": 2,
+    "views": 16,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -600,7 +600,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -621,7 +621,7 @@
    "style": "record",
    "bsky": true,
    "yt": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -782,13 +782,13 @@
    ],
    "style": "question",
    "ig": {
-    "views": 5,
-    "reach": 4,
+    "views": 6,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 846
+    "ig_reels_avg_watch_time": 831
    },
    "yt": {
     "views": 0,
@@ -910,13 +910,13 @@
    "ask": "Should reefs have insurance?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 2878
    },
    "yt": {
     "views": 0,
@@ -959,6 +959,280 @@
     "Fewer cancellations."
    ],
    "ask": "What should your town build?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "9c2d654a1ea0-q",
+   "day": "2026-12-24",
+   "headline": "Shell sells stake in solar developer Silicon Ranch for $1.46B",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Should an oil giant own solar farms? Shell just sold out.",
+   "lines": [
+    "Shell leaves.",
+    "A buyer steps in.",
+    "Big money."
+   ],
+   "ask": "Should oil companies own solar?",
+   "bsky": true,
+   "yt": {
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "a4615aa4ced4-q",
+   "day": "2026-12-24",
+   "headline": "RadianX camera solar panel claims 61% more energy facing away from sun",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Is your yard too shady for solar? This panel faced away.",
+   "lines": [
+    "Not in full sun.",
+    "A rival beside it.",
+    "It won."
+   ],
+   "ask": "Where would you put one?",
+   "bsky": true,
+   "ig": {
+    "views": 1,
+    "reach": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 648
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "c2ae54786607-q",
+   "day": "2026-12-24",
+   "headline": "Alabama has not paid required ratepayer watchdog funding for 13 years",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Who fights for you on your power bill? Alabama hasn't paid up.",
+   "lines": [
+    "One advocate.",
+    "Money required.",
+    "Not delivered."
+   ],
+   "ask": "Who should fight for your bill?",
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "bc0ee519dd92-q",
+   "day": "2026-12-24",
+   "headline": "ZET Scale plans to put 2,500 Tesla electric semis on the road",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Diesel or electric semi beside you? A big order is planned.",
+   "lines": [
+    "Same highway.",
+    "No diesel smoke.",
+    "Not one truck."
+   ],
+   "ask": "Diesel or electric?",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "0987a11d5e39-q",
+   "day": "2026-12-24",
+   "headline": "Photosynthesis rose about 25% last century as CO2 climbed",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Are the trees near you working harder? New research says yes.",
+   "lines": [
+    "More CO2.",
+    "Busier leaves.",
+    "For a century."
+   ],
+   "ask": "Can trees keep up with us?",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "18556c810504-q",
+   "day": "2026-12-24",
+   "headline": "Cheapest EV leases right now start at $389 a month",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "What would you pay a month for an electric car? Guess the lowest.",
+   "lines": [
+    "A new car.",
+    "No gas stops.",
+    "Per month."
+   ],
+   "ask": "Would you lease one at that price?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "b03ce471de81-q",
+   "day": "2026-12-24",
+   "headline": "Solar cargo e-bike crosses the Alps on a 1,300 km test ride",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you cross the Alps on a solar bike? Someone did.",
+   "lines": [
+    "Panels on board.",
+    "A heatwave.",
+    "Mountains ahead."
+   ],
+   "ask": "Would you try it?",
+   "bsky": true,
+   "ig": {
+    "views": 5,
+    "reach": 5,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 866
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "8bb843dc078e-q",
+   "day": "2026-12-24",
+   "headline": "Nio launches the all-new ET5T electric wagon from $41,575",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you buy a car and rent its battery? This one lets you.",
+   "lines": [
+    "New from Nio.",
+    "Buy the car.",
+    "Or buy it all."
+   ],
+   "ask": "Rent the battery or buy it?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "678a2013f835",
+   "day": "2026-12-24",
+   "headline": "Hawaii hurricane triggers first payouts from coral reef insurance",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "A hurricane just flipped giant corals in Hawaii. How wide?",
+   "lines": [
+    "Fierce winds.",
+    "Underwater wreckage.",
+    "Upside down."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "bf2344e10ec4",
+   "day": "2026-12-24",
+   "headline": "Biggest U.S. grid operator falls 16.3 GW short in power auction",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "America's biggest power grid just came up short. By how much?",
+   "lines": [
+    "Third miss.",
+    "Gap doubled.",
+    "Lights at stake."
+   ],
+   "style": "stakes",
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "0b63f1494594",
+   "day": "2026-12-24",
+   "headline": "U.S. clean energy investment plans up 80% on all of 2025",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Clean energy just beat a whole year in nine months. By how much?",
+   "lines": [
+    "Solar and more.",
+    "Fewer cancellations.",
+    "Three months left."
+   ],
+   "style": "versus",
    "bsky": true,
    "ig": {
     "views": 0,
@@ -1393,7 +1667,7 @@
    "style": "reveal",
    "bsky": true,
    "yt": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1794,7 +2068,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1843,7 +2117,7 @@
     "ig_reels_avg_watch_time": 1491
    },
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1915,7 +2189,7 @@
    "ask": "Would you put solar on a snowy roof?",
    "bsky": true,
    "yt": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2700,7 +2974,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 3,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4846,7 +5120,7 @@
     "ig_reels_avg_watch_time": 2099
    },
    "yt": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -5673,7 +5947,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 8,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
