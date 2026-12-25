@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:16:25.152Z",
+ "updated": "2026-12-25T18:31:31.051Z",
  "reels": [
   {
    "key": "96b683b629f5-q",
@@ -287,13 +287,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 933
    },
    "yt": {
     "views": 0,
@@ -573,13 +573,13 @@
    "ask": "Gas or electric for your next car?",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 3,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 110
+    "ig_reels_avg_watch_time": 421
    },
    "yt": {
     "views": 27,
@@ -612,7 +612,7 @@
     "ig_reels_avg_watch_time": 2249
    },
    "yt": {
-    "views": 9,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -641,7 +641,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 3,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -671,7 +671,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 8,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -701,7 +701,7 @@
     "ig_reels_avg_watch_time": 937
    },
    "yt": {
-    "views": 30,
+    "views": 31,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -826,7 +826,7 @@
    "style": "record",
    "bsky": true,
    "yt": {
-    "views": 14,
+    "views": 15,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1041,7 +1041,7 @@
     "ig_reels_avg_watch_time": 852
    },
    "yt": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1575,13 +1575,13 @@
    "ask": "Would you try it?",
    "bsky": true,
    "ig": {
-    "views": 8,
-    "reach": 7,
+    "views": 9,
+    "reach": 8,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 922
+    "ig_reels_avg_watch_time": 969
    },
    "yt": {
     "views": 0,
@@ -2010,7 +2010,7 @@
     "ig_reels_avg_watch_time": 623
    },
    "yt": {
-    "views": 14,
+    "views": 17,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2059,7 +2059,7 @@
    ],
    "ask": "Would you drive one for work?",
    "yt": {
-    "views": 17,
+    "views": 15,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2088,7 +2088,7 @@
     "ig_reels_avg_watch_time": 2920
    },
    "yt": {
-    "views": 36,
+    "views": 32,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2108,7 +2108,7 @@
    ],
    "ask": "Is your region off coal yet?",
    "yt": {
-    "views": 4,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2235,7 +2235,7 @@
     "ig_reels_avg_watch_time": 1181
    },
    "yt": {
-    "views": 16,
+    "views": 17,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2304,13 +2304,13 @@
    ],
    "style": "stakes",
    "ig": {
-    "views": 3,
-    "reach": 3,
+    "views": 4,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 717
+    "ig_reels_avg_watch_time": 743
    },
    "yt": {
     "views": 0,
@@ -2908,7 +2908,7 @@
     "ig_reels_avg_watch_time": 1989
    },
    "yt": {
-    "views": 2,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4147,7 +4147,7 @@
     "ig_reels_avg_watch_time": 3938
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -5098,7 +5098,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 10,
+    "views": 11,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
