@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T01:01:34.958Z",
+ "updated": "2026-12-25T03:00:43.238Z",
  "platforms": {
   "bluesky": {
-   "posts": 115,
-   "scored": 76,
-   "avg": 3.3,
+   "posts": 121,
+   "scored": 79,
+   "avg": 3.2,
    "dims": {
     "hook": [
      {
@@ -19,8 +19,8 @@
      },
      {
       "arm": "number",
-      "n": 6,
-      "avg": 0.3
+      "n": 8,
+      "avg": 0.8
      },
      {
       "arm": "stakes",
@@ -29,8 +29,8 @@
      },
      {
       "arm": "headline",
-      "n": 50,
-      "avg": 4.1
+      "n": 51,
+      "avg": 4.2
      },
      {
       "arm": "question",
@@ -41,19 +41,19 @@
     "tags": [
      {
       "arm": "max",
-      "n": 58,
-      "avg": 4.1
+      "n": 61,
+      "avg": 4
      }
     ],
     "cta": [
      {
       "arm": "none",
-      "n": 16,
-      "avg": 1.8
+      "n": 17,
+      "avg": 1.9
      },
      {
       "arm": "arrow",
-      "n": 60,
+      "n": 62,
       "avg": 3.6
      }
     ],
@@ -65,19 +65,19 @@
      },
      {
       "arm": "bright",
-      "n": 25,
-      "avg": 4
+      "n": 28,
+      "avg": 3.9
      }
     ],
     "format": [
      {
       "arm": "link",
-      "n": 13,
+      "n": 15,
       "avg": 3.6
      },
      {
       "arm": "image",
-      "n": 9,
+      "n": 10,
       "avg": 2.2
      }
     ],
@@ -94,12 +94,12 @@
      },
      {
       "arm": "evening",
-      "n": 28,
+      "n": 29,
       "avg": 3.9
      },
      {
       "arm": "late",
-      "n": 20,
+      "n": 22,
       "avg": 3.4
      }
     ]
@@ -142,7 +142,7 @@
   },
   "mastodon": {
    "posts": 104,
-   "scored": 74,
+   "scored": 77,
    "avg": 2,
    "dims": {
     "lead": [
@@ -153,7 +153,7 @@
      },
      {
       "arm": "hook",
-      "n": 41,
+      "n": 44,
       "avg": 2.3
      },
      {
@@ -170,19 +170,19 @@
     "body": [
      {
       "arm": "short",
-      "n": 50,
+      "n": 52,
       "avg": 2.4
      },
      {
       "arm": "full",
-      "n": 24,
-      "avg": 1.1
+      "n": 25,
+      "avg": 1
      }
     ],
     "tags": [
      {
       "arm": "max",
-      "n": 56,
+      "n": 59,
       "avg": 2.2
      }
     ],
@@ -199,8 +199,8 @@
      },
      {
       "arm": "evening",
-      "n": 29,
-      "avg": 3.1
+      "n": 32,
+      "avg": 3
      },
      {
       "arm": "late",

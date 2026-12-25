@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:32:40.104Z",
+ "updated": "2026-12-25T01:31:45.595Z",
  "reels": [
   {
    "key": "b0c7f91daf87-q",
@@ -24,7 +24,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 39,
+    "views": 42,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -73,13 +73,13 @@
    ],
    "ask": "Should data centers bring batteries?",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 2,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 2134
    },
    "yt": {
     "views": 3,
@@ -141,7 +141,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 24,
+    "views": 26,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -162,16 +162,16 @@
    "ask": "Would this get you into an EV?",
    "bsky": true,
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 4,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1842
+    "ig_reels_avg_watch_time": 2249
    },
    "yt": {
-    "views": 7,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -230,7 +230,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 7,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -260,7 +260,7 @@
     "ig_reels_avg_watch_time": 957
    },
    "yt": {
-    "views": 16,
+    "views": 21,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -281,7 +281,7 @@
    "style": "question",
    "bsky": true,
    "yt": {
-    "views": 22,
+    "views": 30,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -385,7 +385,7 @@
    "style": "record",
    "bsky": true,
    "yt": {
-    "views": 1,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -519,7 +519,7 @@
    ],
    "ask": "Would this sell you on a used EV?",
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -591,13 +591,13 @@
    "style": "versus",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1042
+    "ig_reels_avg_watch_time": 852
    },
    "yt": {
     "views": 1,
@@ -782,13 +782,13 @@
    ],
    "style": "question",
    "ig": {
-    "views": 6,
-    "reach": 5,
+    "views": 7,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 831
+    "ig_reels_avg_watch_time": 800
    },
    "yt": {
     "views": 0,
@@ -840,7 +840,7 @@
    ],
    "ask": "What boat should go electric next?",
    "yt": {
-    "views": 0,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -861,12 +861,12 @@
    "ask": "Would you want one next door?",
    "ig": {
     "views": 1,
-    "reach": 0,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 513
    },
    "yt": {
     "views": 0,
@@ -1164,13 +1164,13 @@
    "ask": "Rent the battery or buy it?",
    "bsky": true,
    "ig": {
-    "views": 6,
-    "reach": 6,
+    "views": 7,
+    "reach": 7,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2926
+    "ig_reels_avg_watch_time": 2602
    },
    "yt": {
     "views": 0,
@@ -1244,7 +1244,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1307,13 +1307,13 @@
    "style": "stakes",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1523
    },
    "yt": {
     "views": 0,
@@ -1387,13 +1387,13 @@
    ],
    "style": "question",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 684
    },
    "yt": {
     "views": 0,
@@ -1438,13 +1438,13 @@
    "style": "reveal",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 12,
+    "reach": 11,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 2137
    },
    "yt": {
     "views": 0,
@@ -1510,6 +1510,56 @@
    "style": "question",
    "bsky": true,
    "ig": {
+    "views": 6,
+    "reach": 5,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 1340
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "405d6a9aa4fc",
+   "day": "2026-12-24",
+   "headline": "Electric escort tug starts work in Gothenburg",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "A battery tugboat just started pulling giant ships. How much is electric?",
+   "lines": [
+    "The Port of Gothenburg.",
+    "A huge battery.",
+    "Diesel only for backup."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "a1ac1009126d",
+   "day": "2026-12-24",
+   "headline": "Indiana's 1.3 GW Mammoth solar project is fully running",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Indiana just finished a solar farm named Mammoth. Guess how many homes.",
+   "lines": [
+    "Indiana farmland.",
+    "Panels and crops.",
+    "Fully switched on."
+   ],
+   "style": "reveal",
+   "ig": {
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -1518,6 +1568,124 @@
     "saved": 0,
     "ig_reels_avg_watch_time": 0
    },
+   "yt": {
+    "views": 3,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "3f3f1e05b09e",
+   "day": "2026-12-24",
+   "headline": "SEG Solar plans a $350M automated solar panel factory in Texas",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Houston is getting another solar panel factory. The price? Wild.",
+   "lines": [
+    "Oil country.",
+    "Automated lines.",
+    "Panels made in Texas."
+   ],
+   "style": "reveal",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 5,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "696f7c066e22-q",
+   "day": "2026-12-24",
+   "headline": "Spanish trucking firm Ferquiastur adds 30 electric IVECO semis",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Diesel or electric for a big rig? One Spanish firm just chose.",
+   "lines": [
+    "A trucking company.",
+    "No tailpipes.",
+    "Huge power."
+   ],
+   "ask": "Would you drive one for work?",
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "4d730b6e279f-q",
+   "day": "2026-12-24",
+   "headline": "Plan for wood-burning power plant in Springfield, Massachusetts ends",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you want a wood-burning power plant in town? This city waited it out.",
+   "lines": [
+    "High asthma rates.",
+    "A long fight.",
+    "The developer quit."
+   ],
+   "ask": "Is burning wood clean energy?",
+   "ig": {
+    "views": 1,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "64180affb53b-q",
+   "day": "2026-12-24",
+   "headline": "South Korea plans to close 60 coal units by 2040",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Should every country set a coal deadline? South Korea just did.",
+   "lines": [
+    "Smokestacks.",
+    "Still running today.",
+    "All to shut."
+   ],
+   "ask": "Is your region off coal yet?",
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "7abfb0c925f2-q",
+   "day": "2026-12-24",
+   "headline": "Bakery giant Bimbo now runs more than 4,500 electric trucks",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you notice if your bread truck went electric? Many already have.",
+   "lines": [
+    "Fresh bread.",
+    "Quiet streets.",
+    "Three continents."
+   ],
+   "ask": "Which delivery truck should go next?",
    "yt": {
     "views": 0,
     "likes": 0,
@@ -1739,7 +1907,7 @@
    "style": "stakes",
    "bsky": true,
    "yt": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1891,7 +2059,7 @@
    "style": "question",
    "bsky": true,
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1993,7 +2161,7 @@
    "style": "stakes",
    "bsky": true,
    "yt": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3309,7 +3477,7 @@
     "ig_reels_avg_watch_time": 4136
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -8674,7 +8842,7 @@
     "ig_reels_avg_watch_time": 1832
    },
    "yt": {
-    "views": 214,
+    "views": 218,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
