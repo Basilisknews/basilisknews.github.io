@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:27:37.582Z",
+ "updated": "2026-12-25T07:34:25.249Z",
  "networks": {
   "youtube": {
    "ok": true,
@@ -10,7 +10,7 @@
    "posts": 284,
    "week": {
     "posts": 228,
-    "views": 1458,
+    "views": 1484,
     "likes": 6,
     "comments": 2
    }
@@ -26,8 +26,8 @@
     "posts": 222,
     "likes": 0,
     "comments": 0,
-    "reach": 825,
-    "views": 964,
+    "reach": 834,
+    "views": 974,
     "profileViews": 0
    }
   },
@@ -55,8 +55,8 @@
    "posts": 443,
    "week": {
     "posts": 206,
-    "likes": 81,
-    "reposts": 17,
+    "likes": 83,
+    "reposts": 20,
     "comments": 66
    }
   },
