@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25T04:00:28.517Z",
+ "updated": "2026-12-25T11:39:22.812Z",
  "platforms": {
   "bluesky": {
-   "posts": 121,
-   "scored": 79,
+   "posts": 127,
+   "scored": 85,
    "avg": 3.2,
    "dims": {
     "hook": [
@@ -14,13 +14,13 @@
      },
      {
       "arm": "curiosity",
-      "n": 7,
+      "n": 8,
       "avg": 1.9
      },
      {
       "arm": "number",
-      "n": 8,
-      "avg": 0.8
+      "n": 9,
+      "avg": 0.9
      },
      {
       "arm": "stakes",
@@ -29,8 +29,8 @@
      },
      {
       "arm": "headline",
-      "n": 51,
-      "avg": 4.2
+      "n": 55,
+      "avg": 4.1
      },
      {
       "arm": "question",
@@ -41,50 +41,45 @@
     "tags": [
      {
       "arm": "max",
-      "n": 61,
-      "avg": 4
+      "n": 67,
+      "avg": 3.9
      }
     ],
     "cta": [
      {
       "arm": "none",
-      "n": 17,
+      "n": 18,
       "avg": 1.9
      },
      {
       "arm": "arrow",
-      "n": 62,
-      "avg": 3.6
+      "n": 67,
+      "avg": 3.5
      }
     ],
     "look": [
      {
       "arm": "dark",
-      "n": 33,
-      "avg": 4.2
+      "n": 35,
+      "avg": 4.1
      },
      {
       "arm": "bright",
-      "n": 28,
-      "avg": 3.9
+      "n": 32,
+      "avg": 3.8
      }
     ],
     "format": [
      {
       "arm": "link",
-      "n": 15,
-      "avg": 3.6
-     },
-     {
-      "arm": "image",
-      "n": 10,
-      "avg": 2.2
+      "n": 21,
+      "avg": 3.3
      }
     ],
     "slot": [
      {
       "arm": "morning",
-      "n": 16,
+      "n": 17,
       "avg": 2.5
      },
      {
@@ -94,13 +89,13 @@
      },
      {
       "arm": "evening",
-      "n": 29,
-      "avg": 3.9
+      "n": 32,
+      "avg": 3.8
      },
      {
       "arm": "late",
-      "n": 22,
-      "avg": 3.4
+      "n": 24,
+      "avg": 3.3
      }
     ]
    },
@@ -141,8 +136,8 @@
    ]
   },
   "mastodon": {
-   "posts": 104,
-   "scored": 77,
+   "posts": 110,
+   "scored": 80,
    "avg": 2,
    "dims": {
     "lead": [
@@ -153,13 +148,13 @@
      },
      {
       "arm": "hook",
-      "n": 44,
-      "avg": 2.3
+      "n": 46,
+      "avg": 2.4
      },
      {
       "arm": "number",
-      "n": 3,
-      "avg": 0
+      "n": 4,
+      "avg": 0.8
      },
      {
       "arm": "stakes",
@@ -170,8 +165,8 @@
     "body": [
      {
       "arm": "short",
-      "n": 52,
-      "avg": 2.4
+      "n": 55,
+      "avg": 2.5
      },
      {
       "arm": "full",
@@ -182,8 +177,8 @@
     "tags": [
      {
       "arm": "max",
-      "n": 59,
-      "avg": 2.2
+      "n": 62,
+      "avg": 2.3
      }
     ],
     "slot": [
@@ -199,8 +194,8 @@
      },
      {
       "arm": "evening",
-      "n": 32,
-      "avg": 3
+      "n": 35,
+      "avg": 3.1
      },
      {
       "arm": "late",

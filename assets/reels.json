@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:32:28.200Z",
+ "updated": "2026-12-25T11:40:42.506Z",
  "reels": [
   {
    "key": "b0c7f91daf87-q",
@@ -24,7 +24,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 42,
+    "views": 43,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -73,13 +73,13 @@
    ],
    "ask": "Should data centers bring batteries?",
    "ig": {
-    "views": 2,
-    "reach": 1,
+    "views": 4,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2134
+    "ig_reels_avg_watch_time": 1399
    },
    "yt": {
     "views": 3,
@@ -102,16 +102,16 @@
    ],
    "ask": "Diesel or electric for your ride?",
    "ig": {
-    "views": 11,
-    "reach": 8,
+    "views": 14,
+    "reach": 10,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 3000
+    "ig_reels_avg_watch_time": 2642
    },
    "yt": {
-    "views": 19,
+    "views": 22,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -260,7 +260,7 @@
     "ig_reels_avg_watch_time": 957
    },
    "yt": {
-    "views": 22,
+    "views": 24,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -281,7 +281,7 @@
    "style": "question",
    "bsky": true,
    "yt": {
-    "views": 31,
+    "views": 32,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -385,7 +385,7 @@
    "style": "record",
    "bsky": true,
    "yt": {
-    "views": 4,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -457,7 +457,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -499,7 +499,7 @@
    "ask": "Buy an EV now or wait for this?",
    "bsky": true,
    "yt": {
-    "views": 4,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -540,7 +540,7 @@
    "ask": "Would you want this on your farm?",
    "bsky": true,
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -570,7 +570,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 2,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -600,7 +600,7 @@
     "ig_reels_avg_watch_time": 852
    },
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -642,13 +642,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 2,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1004
    },
    "yt": {
     "views": 0,
@@ -782,13 +782,13 @@
    ],
    "style": "question",
    "ig": {
-    "views": 7,
-    "reach": 6,
+    "views": 8,
+    "reach": 7,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 800
+    "ig_reels_avg_watch_time": 1190
    },
    "yt": {
     "views": 0,
@@ -811,13 +811,13 @@
    ],
    "style": "reveal",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 2,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 589
    },
    "yt": {
     "views": 0,
@@ -910,13 +910,13 @@
    "ask": "Should reefs have insurance?",
    "bsky": true,
    "ig": {
-    "views": 3,
-    "reach": 3,
+    "views": 5,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2495
+    "ig_reels_avg_watch_time": 2220
    },
    "yt": {
     "views": 0,
@@ -961,13 +961,13 @@
    "ask": "What should your town build?",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 550
+    "ig_reels_avg_watch_time": 575
    },
    "yt": {
     "views": 0,
@@ -991,7 +991,7 @@
    "ask": "Should oil companies own solar?",
    "bsky": true,
    "yt": {
-    "views": 3,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1062,7 +1062,7 @@
    "ask": "Diesel or electric?",
    "bsky": true,
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1104,13 +1104,13 @@
    "ask": "Would you lease one at that price?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 757
    },
    "yt": {
     "views": 0,
@@ -1134,13 +1134,13 @@
    "ask": "Would you try it?",
    "bsky": true,
    "ig": {
-    "views": 6,
+    "views": 8,
     "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 986
+    "ig_reels_avg_watch_time": 963
    },
    "yt": {
     "views": 0,
@@ -1387,16 +1387,16 @@
    ],
    "style": "question",
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 6,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 551
+    "ig_reels_avg_watch_time": 697
    },
    "yt": {
-    "views": 0,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1468,7 +1468,7 @@
    "ask": "Water or land?",
    "bsky": true,
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1510,13 +1510,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 7,
-    "reach": 6,
+    "views": 8,
+    "reach": 7,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1193
+    "ig_reels_avg_watch_time": 1111
    },
    "yt": {
     "views": 0,
@@ -1560,16 +1560,16 @@
    ],
    "style": "reveal",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 623
    },
    "yt": {
-    "views": 7,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1598,7 +1598,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 8,
+    "views": 30,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1618,7 +1618,7 @@
    ],
    "ask": "Would you drive one for work?",
    "yt": {
-    "views": 10,
+    "views": 16,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1638,16 +1638,16 @@
    ],
    "ask": "Is burning wood clean energy?",
    "ig": {
-    "views": 9,
-    "reach": 9,
+    "views": 10,
+    "reach": 10,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1772
+    "ig_reels_avg_watch_time": 2920
    },
    "yt": {
-    "views": 4,
+    "views": 33,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1667,7 +1667,7 @@
    ],
    "ask": "Is your region off coal yet?",
    "yt": {
-    "views": 1,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1687,7 +1687,7 @@
    ],
    "ask": "Which delivery truck should go next?",
    "yt": {
-    "views": 2,
+    "views": 18,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1707,16 +1707,16 @@
    ],
    "ask": "Should cars do this too?",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 727
    },
    "yt": {
-    "views": 0,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1745,7 +1745,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1765,7 +1765,7 @@
    ],
    "ask": "Space or batteries?",
    "yt": {
-    "views": 0,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1785,16 +1785,16 @@
    ],
    "ask": "Swap or charge?",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 9,
+    "reach": 9,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1181
    },
    "yt": {
-    "views": 0,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1823,7 +1823,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1863,13 +1863,13 @@
    ],
    "style": "stakes",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 717
    },
    "yt": {
     "views": 0,
@@ -1892,7 +1892,7 @@
    ],
    "style": "reveal",
    "yt": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1975,14 +1975,95 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 898
    },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "218909f4946f-q",
+   "day": "2026-12-24",
+   "headline": "Fire hits 200MW Flatland battery storage site in Arizona",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you live next to a giant battery? One near Randolph, Arizona caught fire.",
+   "lines": [
+    "Desert site.",
+    "Transformer blamed.",
+    "Fire crews."
+   ],
+   "ask": "Would you live next to one?",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "bfe13a31fa7d",
+   "day": "2026-12-24",
+   "headline": "Japan plans space solar test while it wastes solar power on Earth",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Japan wants solar power from space. Guess how much it wastes on Earth.",
+   "lines": [
+    "A satellite.",
+    "A beam of power.",
+    "Unused panels below."
+   ],
+   "style": "versus",
+   "yt": {
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "ff4c7f9d7cf8",
+   "day": "2026-12-24",
+   "headline": "Nio reaches 10,000 battery swap and charging locations in China",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "One carmaker lets you swap your EV battery. In how many places?",
+   "lines": [
+    "Drive in.",
+    "Battery out.",
+    "Fresh one in."
+   ],
+   "style": "question",
+   "yt": {
+    "views": 2,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "4365f97f55d1",
+   "day": "2026-12-24",
+   "headline": "U.S. reinstates $189M grant for clean cement startup Brimstone",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "A cement startup just got its cancelled grant back. How much?",
+   "lines": [
+    "Cement for buildings.",
+    "Cut last year.",
+    "Now it's back."
+   ],
+   "style": "reveal",
    "yt": {
     "views": 0,
     "likes": 0,
@@ -2062,7 +2143,7 @@
    ],
    "ask": "Gas or electric for your next car?",
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2162,7 +2243,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 1,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2183,7 +2264,7 @@
    "ask": "Cheaper trucks or cleaner air?",
    "bsky": true,
    "yt": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2204,7 +2285,7 @@
    "style": "stakes",
    "bsky": true,
    "yt": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2306,7 +2387,7 @@
    "style": "stakes",
    "bsky": true,
    "yt": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2386,7 +2467,7 @@
     "ig_reels_avg_watch_time": 1989
    },
    "yt": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2488,7 +2569,7 @@
     "ig_reels_avg_watch_time": 2164
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2589,7 +2670,7 @@
     "ig_reels_avg_watch_time": 1892
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2750,7 +2831,7 @@
    ],
    "style": "stakes",
    "yt": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2857,7 +2938,7 @@
     "ig_reels_avg_watch_time": 1491
    },
    "yt": {
-    "views": 2,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2908,7 +2989,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 10,
+    "views": 11,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3567,7 +3648,7 @@
     "ig_reels_avg_watch_time": 2502
    },
    "yt": {
-    "views": 7,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3980,7 +4061,7 @@
     "ig_reels_avg_watch_time": 2065
    },
    "yt": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4218,7 +4299,7 @@
     "ig_reels_avg_watch_time": 1443
    },
    "yt": {
-    "views": 8,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4782,7 +4863,7 @@
     "ig_reels_avg_watch_time": 1174
    },
    "yt": {
-    "views": 28,
+    "views": 29,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -7115,14 +7196,6 @@
    ],
    "ask": "Want one off your coast?",
    "bsky": true,
-   "fb": {
-    "post_video_avg_time_watched": 0,
-    "post_video_view_time": 0,
-    "blue_reels_play_count": 0,
-    "fb_reels_total_plays": 0,
-    "fb_reels_replay_count": 0,
-    "post_video_followers": 0
-   },
    "ig": {
     "views": 3,
     "reach": 3,
@@ -7131,6 +7204,14 @@
     "shares": 0,
     "saved": 0,
     "ig_reels_avg_watch_time": 791
+   },
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
    }
   },
   {
