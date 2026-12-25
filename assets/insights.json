@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-25T11:34:24.968Z",
- "sessions": 844,
- "multiPage": 14,
- "newVisitors": 829,
- "returning": 15,
+ "updated": "2026-12-25T16:04:00.935Z",
+ "sessions": 877,
+ "multiPage": 16,
+ "newVisitors": 857,
+ "returning": 20,
  "device": {
-  "mobile": 139,
-  "desktop": 706
+  "mobile": 146,
+  "desktop": 732
  },
  "sources": {
   "facebook": 22,
   "instagram": 0,
-  "bluesky": 130,
-  "mastodon": 76,
+  "bluesky": 140,
+  "mastodon": 78,
   "google": 9,
   "bing": 0,
   "duckduckgo": 0,
   "x": 0,
   "reddit": 0,
   "linkedin": 0,
-  "youtube": 395,
+  "youtube": 416,
   "groups": 0,
   "shares": 5,
   "ads": 0,
@@ -32,16 +32,16 @@
   28,
   21,
   24,
-  32,
-  24,
+  34,
+  27,
   30,
-  53,
-  58,
-  43,
-  63,
-  55,
   60,
-  63,
+  58,
+  46,
+  65,
+  55,
+  71,
+  71,
   55,
   54,
   60,
@@ -59,19 +59,19 @@
   163,
   151,
   137,
-  107,
+  144,
   121
  ],
  "depth": {
-  "25": 93,
-  "50": 91,
-  "75": 71,
-  "100": 53
+  "25": 104,
+  "50": 102,
+  "75": 78,
+  "100": 57
  },
  "dwell": {
-  "0-10": 45,
-  "10-30": 39,
-  "30-60": 10,
+  "0-10": 48,
+  "10-30": 42,
+  "30-60": 11,
   "60-120": 2,
   "120+": 0
  },
@@ -80,7 +80,7 @@
   "Energy": {
    "seen": 40,
    "clicked": 0,
-   "reads": 305,
+   "reads": 315,
    "engaged": 6,
    "rate": 0,
    "engagedShare": 2
@@ -88,8 +88,8 @@
   "Transport": {
    "seen": 20,
    "clicked": 0,
-   "reads": 239,
-   "engaged": 5,
+   "reads": 252,
+   "engaged": 6,
    "rate": 0,
    "engagedShare": 2
   },
@@ -104,7 +104,7 @@
   "Nature": {
    "seen": 12,
    "clicked": 0,
-   "reads": 58,
+   "reads": 59,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -112,7 +112,7 @@
   "Policy": {
    "seen": 8,
    "clicked": 0,
-   "reads": 89,
+   "reads": 93,
    "engaged": 1,
    "rate": 0,
    "engagedShare": 1
@@ -120,7 +120,7 @@
   "Business": {
    "seen": 13,
    "clicked": 0,
-   "reads": 82,
+   "reads": 87,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -179,9 +179,9 @@
   }
  },
  "bestHours": [
-  17,
-  10,
-  13
+  12,
+  13,
+  10
  ],
  "topStories": [],
  "bottomStories": []

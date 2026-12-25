@@ -1,6 +1,307 @@
 {
- "updated": "2026-12-25T11:40:42.506Z",
+ "updated": "2026-12-25T14:02:48.885Z",
  "reels": [
+  {
+   "key": "96b683b629f5-q",
+   "day": "2026-12-25",
+   "headline": "Texas clears Xcel to recover costs of six battery storage projects",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Who should pay for giant batteries? Texas just ruled.",
+   "lines": [
+    "The utility?",
+    "The customers?",
+    "Count the batteries."
+   ],
+   "ask": "Who should pay for them?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "32c7e4568496-q",
+   "day": "2026-12-25",
+   "headline": "Highland Electric Fleets adds edge computing to school bus yards",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "A data center next to the school buses? It's the new plan.",
+   "lines": [
+    "Yellow buses.",
+    "Humming servers.",
+    "Same power line."
+   ],
+   "ask": "Smart idea or strange mix?",
+   "ig": {
+    "views": 1,
+    "reach": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 654
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "c5a3f261a476-q",
+   "day": "2026-12-25",
+   "headline": "States push factory decarbonization as federal programs are cut",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Who should clean up smokestacks? States just stepped in.",
+   "lines": [
+    "Steel. Smoke. Heat.",
+    "Washington out.",
+    "States in."
+   ],
+   "ask": "States or Washington?",
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "1fc383937ef3-q",
+   "day": "2026-12-25",
+   "headline": "Kim Long Motor opens battery plant in Vietnam with BYD technology",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you trust a battery made in Vietnam? A plant just opened.",
+   "lines": [
+    "New factory floor.",
+    "Chinese know-how.",
+    "Rolling off now."
+   ],
+   "ask": "Does it matter where it's made?",
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "c893eb76031c-q",
+   "day": "2026-12-25",
+   "headline": "Green SM launches all-electric taxi service in Stockholm",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Gas taxi or electric taxi? Stockholm just got a new pick.",
+   "lines": [
+    "Hail a ride.",
+    "No tailpipe.",
+    "Going global."
+   ],
+   "ask": "Which one would you hail?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "d7df30b4f773",
+   "day": "2026-12-25",
+   "headline": "Canada added 1,500 EV fast-charging ports in 2026",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Canada just had a big fast charger year. How many new plugs?",
+   "lines": [
+    "Quebec.",
+    "Ontario.",
+    "B.C. too."
+   ],
+   "style": "question",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "d2d64d097eeb-q",
+   "day": "2026-12-25",
+   "headline": "UK prime minister Andy Burnham's 10-year plan on climate and energy",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Is climate a security threat? Britain's new plan says yes.",
+   "lines": [
+    "New PM.",
+    "Energy and nature.",
+    "One decade."
+   ],
+   "ask": "Security issue or not?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "218909f4946f",
+   "day": "2026-12-25",
+   "headline": "Fire hits 200MW Flatland battery storage site in Arizona",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "A battery site caught fire. The suspect wasn't a battery. How big?",
+   "lines": [
+    "Arizona desert.",
+    "A transformer.",
+    "Under watch."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "4497670939da-q",
+   "day": "2026-12-25",
+   "headline": "Dominican Republic switches on first grid-connected battery storage project",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you trust a giant battery to keep your lights on? This island now does.",
+   "lines": [
+    "Caribbean sun.",
+    "Main grid.",
+    "Now live."
+   ],
+   "ask": "Batteries or diesel?",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "b4abef9402b1",
+   "day": "2026-12-25",
+   "headline": "EV sales in Canada up nearly 50% through Q3, Statistics Canada data shows",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Canadians are buying EVs again. How big is the jump?",
+   "lines": [
+    "Statistics Canada.",
+    "New records.",
+    "Coast to coast."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "ig": {
+    "views": 1,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "c7ba28b1d947-q",
+   "day": "2026-12-25",
+   "headline": "SunWize brings small-format solar panel manufacturing back to the US",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you pay more for a solar panel made in America? SunWize is betting yes.",
+   "lines": [
+    "Small panels.",
+    "Remote sites.",
+    "Made here."
+   ],
+   "ask": "Pay more for made at home?",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "96b683b629f5",
+   "day": "2026-12-25",
+   "headline": "Texas clears Xcel to recover costs of six battery storage projects",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Texas just said yes to giant batteries. How many?",
+   "lines": [
+    "Texas.",
+    "Oklahoma. New Mexico.",
+    "One big decision."
+   ],
+   "style": "question",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
   {
    "key": "b0c7f91daf87-q",
    "day": "2026-12-24",
@@ -103,12 +404,12 @@
    "ask": "Diesel or electric for your ride?",
    "ig": {
     "views": 14,
-    "reach": 10,
+    "reach": 11,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2642
+    "ig_reels_avg_watch_time": 2879
    },
    "yt": {
     "views": 22,
@@ -251,16 +552,16 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 5,
-    "reach": 5,
+    "views": 6,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 957
+    "ig_reels_avg_watch_time": 937
    },
    "yt": {
-    "views": 24,
+    "views": 29,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -478,7 +779,7 @@
    "style": "reveal",
    "bsky": true,
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -570,7 +871,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 4,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -642,13 +943,13 @@
    "style": "record",
    "bsky": true,
    "ig": {
-    "views": 2,
-    "reach": 1,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1004
+    "ig_reels_avg_watch_time": 780
    },
    "yt": {
     "views": 0,
@@ -713,7 +1014,7 @@
    "ask": "Do tariffs help or hurt buyers?",
    "bsky": true,
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -812,12 +1113,12 @@
    "style": "reveal",
    "ig": {
     "views": 2,
-    "reach": 1,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 589
+    "ig_reels_avg_watch_time": 583
    },
    "yt": {
     "views": 0,
@@ -1135,12 +1436,12 @@
    "bsky": true,
    "ig": {
     "views": 8,
-    "reach": 6,
+    "reach": 7,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 963
+    "ig_reels_avg_watch_time": 922
    },
    "yt": {
     "views": 0,
@@ -1358,7 +1659,7 @@
    "style": "reveal",
    "bsky": true,
    "ig": {
-    "views": 0,
+    "views": 1,
     "reach": 0,
     "likes": 0,
     "comments": 0,
@@ -1396,7 +1697,7 @@
     "ig_reels_avg_watch_time": 697
    },
    "yt": {
-    "views": 3,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1417,7 +1718,7 @@
    "style": "question",
    "bsky": true,
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1447,7 +1748,7 @@
     "ig_reels_avg_watch_time": 2137
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1569,7 +1870,7 @@
     "ig_reels_avg_watch_time": 623
    },
    "yt": {
-    "views": 12,
+    "views": 14,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1618,7 +1919,7 @@
    ],
    "ask": "Would you drive one for work?",
    "yt": {
-    "views": 16,
+    "views": 17,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1647,7 +1948,7 @@
     "ig_reels_avg_watch_time": 2920
    },
    "yt": {
-    "views": 33,
+    "views": 36,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1687,7 +1988,7 @@
    ],
    "ask": "Which delivery truck should go next?",
    "yt": {
-    "views": 18,
+    "views": 19,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1736,13 +2037,13 @@
    ],
    "style": "record",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 581
    },
    "yt": {
     "views": 5,
@@ -1794,7 +2095,7 @@
     "ig_reels_avg_watch_time": 1181
    },
    "yt": {
-    "views": 8,
+    "views": 16,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1975,16 +2276,16 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 898
+    "ig_reels_avg_watch_time": 1843
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -7196,6 +7497,14 @@
    ],
    "ask": "Want one off your coast?",
    "bsky": true,
+   "fb": {
+    "post_video_avg_time_watched": 0,
+    "post_video_view_time": 0,
+    "blue_reels_play_count": 0,
+    "fb_reels_total_plays": 0,
+    "fb_reels_replay_count": 0,
+    "post_video_followers": 0
+   },
    "ig": {
     "views": 3,
     "reach": 3,
@@ -7204,14 +7513,6 @@
     "shares": 0,
     "saved": 0,
     "ig_reels_avg_watch_time": 791
-   },
-   "fb": {
-    "post_video_avg_time_watched": 0,
-    "post_video_view_time": 0,
-    "blue_reels_play_count": 0,
-    "fb_reels_total_plays": 0,
-    "fb_reels_replay_count": 0,
-    "post_video_followers": 0
    }
   },
   {
