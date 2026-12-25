@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:31:31.051Z",
+ "updated": "2026-12-25T20:32:40.686Z",
  "reels": [
   {
    "key": "96b683b629f5-q",
@@ -114,13 +114,13 @@
    "ask": "Which one would you hail?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 707
    },
    "yt": {
     "views": 0,
@@ -287,7 +287,7 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 1,
+    "views": 2,
     "reach": 1,
     "likes": 0,
     "comments": 0,
@@ -337,7 +337,7 @@
    ],
    "style": "stakes",
    "ig": {
-    "views": 0,
+    "views": 1,
     "reach": 0,
     "likes": 0,
     "comments": 0,
@@ -388,13 +388,13 @@
    "style": "reveal",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 4,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 334
    },
    "yt": {
     "views": 0,
@@ -433,13 +433,317 @@
    "ask": "Is your next car electric?",
    "bsky": true,
    "ig": {
+    "views": 2,
+    "reach": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 4538
+   }
+  },
+  {
+   "key": "e0ab0ff4271a-q",
+   "day": "2026-12-25",
+   "headline": "Toyota's electric bZ Woodland goes 268 miles on a charge",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "How far would you trust an electric SUV? Toyota's went farther.",
+   "lines": [
+    "Full battery.",
+    "Past the forecast.",
+    "Still going."
+   ],
+   "ask": "Is that enough for you?",
+   "ig": {
     "views": 1,
     "reach": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 8019
+    "ig_reels_avg_watch_time": 668
+   }
+  },
+  {
+   "key": "eaa25168ec3b-q",
+   "day": "2026-12-25",
+   "headline": "Hyundai Santa Fe to get a 600-mile extended-range EV in 2027",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "What range would get you to go electric? Hyundai is aiming high.",
+   "lines": [
+    "Kids in back.",
+    "Long highway.",
+    "Keep driving."
+   ],
+   "ask": "Would that get you to switch?",
+   "ig": {
+    "views": 2,
+    "reach": 2,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 701
+   }
+  },
+  {
+   "key": "2e15d07dc486-q",
+   "day": "2026-12-25",
+   "headline": "VinFast adds free e-bike and home charger to its $40K electric SUV",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would a free e-bike sell you a car? VinFast is trying it.",
+   "lines": [
+    "Car in the driveway.",
+    "Bike beside it.",
+    "Charger included."
+   ],
+   "ask": "Deal or no deal?",
+   "ig": {
+    "views": 3,
+    "reach": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 1038
+   }
+  },
+  {
+   "key": "33de8a38dbeb-q",
+   "day": "2026-12-25",
+   "headline": "Hubber plans 30 members-only EV charging hubs in London by 2028",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Should an EV charger be members only? Some new London ones are.",
+   "lines": [
+    "Pull up.",
+    "Not a member?",
+    "No plug."
+   ],
+   "ask": "Members only or open to all?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "key": "3a68db64bebf-q",
+   "day": "2026-12-25",
+   "headline": "MAN delivers first 12-tonne eTGL electric trucks in Germany",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you want electric delivery trucks on your street? Berlin has one.",
+   "lines": [
+    "Morning drop-off.",
+    "No tailpipe.",
+    "Not a van."
+   ],
+   "ask": "Should your city go electric too?",
+   "ig": {
+    "views": 3,
+    "reach": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 803
+   }
+  },
+  {
+   "key": "50377d8b2619-q",
+   "day": "2026-12-25",
+   "headline": "UK adds £6 million for rapid EV charging on England's highways",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you road trip in an electric car? England just added money.",
+   "lines": [
+    "Long highway.",
+    "Battery dropping.",
+    "Next plug?"
+   ],
+   "ask": "Gas or electric for a road trip?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "key": "527d2921d0df-q",
+   "day": "2026-12-25",
+   "headline": "Solaris wins order for 20 electric buses in Gdynia, Poland",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Is your bus still a diesel? One Polish city is switching some.",
+   "lines": [
+    "Your stop.",
+    "No exhaust.",
+    "A whole order."
+   ],
+   "ask": "Is your city's bus electric yet?",
+   "ig": {
+    "views": 1,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "key": "95ff8a885bfb-q",
+   "day": "2026-12-25",
+   "headline": "India seeks bids for solar with 4,800 MWh of batteries in Ladakh",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Can solar panels work after dark? India's plan adds batteries.",
+   "lines": [
+    "Sun goes down.",
+    "Ladakh.",
+    "Batteries on."
+   ],
+   "ask": "Where would you build one?",
+   "bsky": true,
+   "ig": {
+    "views": 3,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "key": "71ac39c3513b-q",
+   "day": "2026-12-25",
+   "headline": "Vireon turned down over €10 million for Norway hydrogen truck stations",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Hydrogen or battery trucks? A Norway builder just walked away.",
+   "lines": [
+    "Four stations.",
+    "Money on the table.",
+    "No thanks."
+   ],
+   "ask": "Hydrogen or battery?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "key": "6b1516c37cbe-q",
+   "day": "2026-12-25",
+   "headline": "Dutch renewable diesel for barges doubled to about €1.40 a litre",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you pay more for cleaner fuel? Dutch barges face this.",
+   "lines": [
+    "Fill the tank.",
+    "Same river.",
+    "Double the price."
+   ],
+   "ask": "Would you pay double?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "key": "7dcd419b2e4e-q",
+   "day": "2026-12-25",
+   "headline": "Google signs 1 GW of flexible data center power deals in the U.S.",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Your lights or Google's computers first? Some of its work can wait.",
+   "lines": [
+    "Hot day.",
+    "Grid straining.",
+    "Computers pause."
+   ],
+   "ask": "Who should cut back first?",
+   "bsky": true,
+   "ig": {
+    "views": 1,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "key": "e0ab0ff4271a",
+   "day": "2026-12-25",
+   "headline": "Toyota's electric bZ Woodland goes 268 miles on a charge",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Toyota's electric SUV just beat expectations. How far did it go?",
+   "lines": [
+    "One charge.",
+    "Still rolling.",
+    "Rivals went farther."
+   ],
+   "style": "question",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "key": "eaa25168ec3b",
+   "day": "2026-12-25",
+   "headline": "Hyundai Santa Fe to get a 600-mile extended-range EV in 2027",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Hyundai's family SUV is about to go much farther. How far?",
+   "lines": [
+    "New look.",
+    "Coming 2027.",
+    "A Hyundai first."
+   ],
+   "style": "question",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
    }
   },
   {
@@ -552,7 +856,7 @@
     "ig_reels_avg_watch_time": 2879
    },
    "yt": {
-    "views": 23,
+    "views": 25,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1011,7 +1315,7 @@
     "ig_reels_avg_watch_time": 13469
    },
    "yt": {
-    "views": 11,
+    "views": 14,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1432,7 +1736,7 @@
    "ask": "Should oil companies own solar?",
    "bsky": true,
    "yt": {
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1453,13 +1757,13 @@
    "ask": "Where would you put one?",
    "bsky": true,
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 685
+    "ig_reels_avg_watch_time": 463
    },
    "yt": {
     "views": 0,
@@ -1614,7 +1918,7 @@
     "ig_reels_avg_watch_time": 2602
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1858,7 +2162,7 @@
    "style": "question",
    "bsky": true,
    "yt": {
-    "views": 1,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1879,7 +2183,7 @@
    "style": "reveal",
    "bsky": true,
    "ig": {
-    "views": 12,
+    "views": 13,
     "reach": 11,
     "likes": 0,
     "comments": 0,
@@ -1930,7 +2234,7 @@
    "style": "stakes",
    "bsky": true,
    "yt": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2157,7 +2461,7 @@
     "ig_reels_avg_watch_time": 727
    },
    "yt": {
-    "views": 12,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2186,7 +2490,7 @@
     "ig_reels_avg_watch_time": 581
    },
    "yt": {
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2333,7 +2637,7 @@
    ],
    "style": "reveal",
    "yt": {
-    "views": 2,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2564,7 +2868,7 @@
     "ig_reels_avg_watch_time": 1227
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3081,7 +3385,7 @@
     "ig_reels_avg_watch_time": 761
    },
    "yt": {
-    "views": 1,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3350,7 +3654,7 @@
    ],
    "style": "question",
    "yt": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4031,7 +4335,7 @@
     "ig_reels_avg_watch_time": 500
    },
    "yt": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4089,7 +4393,7 @@
     "ig_reels_avg_watch_time": 2502
    },
    "yt": {
-    "views": 8,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -5098,7 +5402,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 11,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -6145,7 +6449,7 @@
     "ig_reels_avg_watch_time": 2828
    },
    "yt": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -9585,7 +9889,7 @@
     "ig_reels_avg_watch_time": 1560
    },
    "yt": {
-    "views": 58,
+    "views": 60,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
