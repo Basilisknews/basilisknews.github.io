@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T15:45:00.931Z",
+ "updated": "2026-12-25T18:05:00.628Z",
  "platforms": {
   "bluesky": {
-   "posts": 127,
-   "scored": 85,
-   "avg": 3.2,
+   "posts": 133,
+   "scored": 91,
+   "avg": 3.1,
    "dims": {
     "hook": [
      {
@@ -24,13 +24,13 @@
      },
      {
       "arm": "stakes",
-      "n": 8,
-      "avg": 2.5
+      "n": 9,
+      "avg": 2.2
      },
      {
       "arm": "headline",
-      "n": 55,
-      "avg": 4.1
+      "n": 60,
+      "avg": 3.9
      },
      {
       "arm": "question",
@@ -41,20 +41,20 @@
     "tags": [
      {
       "arm": "max",
-      "n": 67,
-      "avg": 3.9
+      "n": 73,
+      "avg": 3.8
      }
     ],
     "cta": [
      {
       "arm": "none",
-      "n": 18,
-      "avg": 1.9
+      "n": 19,
+      "avg": 2
      },
      {
       "arm": "arrow",
-      "n": 67,
-      "avg": 3.5
+      "n": 72,
+      "avg": 3.4
      }
     ],
     "look": [
@@ -65,22 +65,22 @@
      },
      {
       "arm": "bright",
-      "n": 32,
-      "avg": 3.8
+      "n": 38,
+      "avg": 3.5
      }
     ],
     "format": [
      {
       "arm": "link",
-      "n": 21,
-      "avg": 3.3
+      "n": 25,
+      "avg": 3.1
      }
     ],
     "slot": [
      {
       "arm": "morning",
-      "n": 17,
-      "avg": 2.5
+      "n": 18,
+      "avg": 2.4
      },
      {
       "arm": "noon",
@@ -94,8 +94,8 @@
      },
      {
       "arm": "late",
-      "n": 24,
-      "avg": 3.3
+      "n": 29,
+      "avg": 3.1
      }
     ]
    },
@@ -136,20 +136,20 @@
    ]
   },
   "mastodon": {
-   "posts": 110,
-   "scored": 80,
-   "avg": 2,
+   "posts": 116,
+   "scored": 86,
+   "avg": 2.2,
    "dims": {
     "lead": [
      {
       "arm": "headline",
-      "n": 21,
-      "avg": 2.2
+      "n": 22,
+      "avg": 2.3
      },
      {
       "arm": "hook",
-      "n": 46,
-      "avg": 2.4
+      "n": 50,
+      "avg": 2.2
      },
      {
       "arm": "number",
@@ -158,34 +158,34 @@
      },
      {
       "arm": "stakes",
-      "n": 9,
-      "avg": 0.3
+      "n": 10,
+      "avg": 2.3
      }
     ],
     "body": [
      {
       "arm": "short",
-      "n": 55,
-      "avg": 2.5
+      "n": 60,
+      "avg": 2.6
      },
      {
       "arm": "full",
-      "n": 25,
+      "n": 26,
       "avg": 1
      }
     ],
     "tags": [
      {
       "arm": "max",
-      "n": 62,
-      "avg": 2.3
+      "n": 68,
+      "avg": 2.4
      }
     ],
     "slot": [
      {
       "arm": "morning",
-      "n": 20,
-      "avg": 1.2
+      "n": 22,
+      "avg": 1.1
      },
      {
       "arm": "noon",
@@ -194,13 +194,13 @@
      },
      {
       "arm": "evening",
-      "n": 35,
-      "avg": 3.1
+      "n": 37,
+      "avg": 3
      },
      {
       "arm": "late",
-      "n": 6,
-      "avg": 0.7
+      "n": 8,
+      "avg": 3
      }
     ]
    },
@@ -216,22 +216,22 @@
      }
     },
     {
+     "headline": "Dow released likely carcinogen into Mississippi River, report says",
+     "score": 20,
+     "arms": {
+      "lead": "stakes",
+      "body": "short",
+      "tags": "max",
+      "slot": "late"
+     }
+    },
+    {
      "headline": "New England offshore wind stalls, and states look to Canada for help",
      "score": 13,
      "arms": {
       "lead": "headline",
       "body": "short",
       "tags": 7,
-      "slot": "evening"
-     }
-    },
-    {
-     "headline": "CATL opens 6.9 GWh battery cell factory in Indonesia",
-     "score": 12,
-     "arms": {
-      "lead": "headline",
-      "body": "short",
-      "tags": "max",
       "slot": "evening"
      }
     }

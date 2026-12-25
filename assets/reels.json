@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:02:48.885Z",
+ "updated": "2026-12-25T16:16:25.152Z",
  "reels": [
   {
    "key": "96b683b629f5-q",
@@ -164,13 +164,13 @@
    ],
    "ask": "Security issue or not?",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 764
    },
    "yt": {
     "views": 0,
@@ -236,13 +236,13 @@
    "style": "reveal",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 0,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 701
    },
    "yt": {
     "views": 0,
@@ -303,6 +303,146 @@
    }
   },
   {
+   "key": "32c7e4568496",
+   "day": "2026-12-25",
+   "headline": "Highland Electric Fleets adds edge computing to school bus yards",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "School bus yards are getting computers. Why? Spare power.",
+   "lines": [
+    "Buses parked.",
+    "Plugs waiting.",
+    "No grid upgrade."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "c5a3f261a476",
+   "day": "2026-12-25",
+   "headline": "States push factory decarbonization as federal programs are cut",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Washington quit on cleaner factories. States didn't.",
+   "lines": [
+    "Smokestacks.",
+    "Federal help cut.",
+    "How much pollution?"
+   ],
+   "style": "stakes",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "1fc383937ef3",
+   "day": "2026-12-25",
+   "headline": "Kim Long Motor opens battery plant in Vietnam with BYD technology",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Vietnam just opened a battery factory. It's set to grow.",
+   "lines": [
+    "Hue, Vietnam.",
+    "BYD's technology.",
+    "Then phase two."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "c893eb76031c",
+   "day": "2026-12-25",
+   "headline": "Green SM launches all-electric taxi service in Stockholm",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Stockholm's new taxis came from Vietnam. No gas at all.",
+   "lines": [
+    "Vietnam to Sweden.",
+    "All electric.",
+    "Not its first stop."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "d2d64d097eeb",
+   "day": "2026-12-25",
+   "headline": "UK prime minister Andy Burnham's 10-year plan on climate and energy",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Britain calls climate a security threat now. How long is the plan?",
+   "lines": [
+    "London.",
+    "New PM.",
+    "Big promise."
+   ],
+   "style": "stakes",
+   "bsky": true
+  },
+  {
+   "key": "b4abef9402b1-q",
+   "day": "2026-12-25",
+   "headline": "EV sales in Canada up nearly 50% through Q3, Statistics Canada data shows",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would your next car be electric? One in seven new ones in Canada is.",
+   "lines": [
+    "Through Q3.",
+    "Provincial records.",
+    "Still climbing."
+   ],
+   "ask": "Is your next car electric?",
+   "bsky": true,
+   "ig": {
+    "views": 1,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 8019
+   }
+  },
+  {
    "key": "b0c7f91daf87-q",
    "day": "2026-12-24",
    "headline": "Ottawa reopens Zero Emission Transit Fund with up to $1 billion",
@@ -354,7 +494,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 19,
+    "views": 18,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -383,7 +523,7 @@
     "ig_reels_avg_watch_time": 1399
    },
    "yt": {
-    "views": 3,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -412,7 +552,7 @@
     "ig_reels_avg_watch_time": 2879
    },
    "yt": {
-    "views": 22,
+    "views": 23,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -433,16 +573,16 @@
    "ask": "Gas or electric for your next car?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 110
    },
    "yt": {
-    "views": 26,
+    "views": 27,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -561,7 +701,7 @@
     "ig_reels_avg_watch_time": 937
    },
    "yt": {
-    "views": 29,
+    "views": 30,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -686,7 +826,7 @@
    "style": "record",
    "bsky": true,
    "yt": {
-    "views": 6,
+    "views": 14,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -862,16 +1002,16 @@
    "style": "reveal",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 13469
    },
    "yt": {
-    "views": 7,
+    "views": 11,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1063,7 +1203,7 @@
    ],
    "style": "question",
    "yt": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1660,12 +1800,12 @@
    "bsky": true,
    "ig": {
     "views": 1,
-    "reach": 0,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 577
    },
    "yt": {
     "views": 0,
@@ -2124,7 +2264,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 2,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2326,7 +2466,7 @@
    ],
    "style": "versus",
    "yt": {
-    "views": 1,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2971,7 +3111,7 @@
     "ig_reels_avg_watch_time": 1892
    },
    "yt": {
-    "views": 1,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3480,7 +3620,7 @@
     "ig_reels_avg_watch_time": 1242
    },
    "yt": {
-    "views": 10,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3658,7 +3798,7 @@
     "ig_reels_avg_watch_time": 801
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
