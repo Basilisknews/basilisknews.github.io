@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:32:26.121Z",
+ "updated": "2026-12-24T23:32:40.104Z",
  "reels": [
   {
    "key": "b0c7f91daf87-q",
@@ -102,16 +102,16 @@
    ],
    "ask": "Diesel or electric for your ride?",
    "ig": {
-    "views": 7,
-    "reach": 5,
+    "views": 10,
+    "reach": 7,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2506
+    "ig_reels_avg_watch_time": 2163
    },
    "yt": {
-    "views": 15,
+    "views": 18,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -230,7 +230,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 3,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -427,7 +427,7 @@
    "style": "versus",
    "bsky": true,
    "yt": {
-    "views": 0,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -570,7 +570,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -591,13 +591,13 @@
    "style": "versus",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1042
    },
    "yt": {
     "views": 1,
@@ -860,7 +860,7 @@
    ],
    "ask": "Would you want one next door?",
    "ig": {
-    "views": 0,
+    "views": 1,
     "reach": 0,
     "likes": 0,
     "comments": 0,
@@ -961,13 +961,13 @@
    "ask": "What should your town build?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 550
    },
    "yt": {
     "views": 0,
@@ -1012,13 +1012,13 @@
    "ask": "Where would you put one?",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 648
+    "ig_reels_avg_watch_time": 685
    },
    "yt": {
     "views": 0,
@@ -1134,13 +1134,13 @@
    "ask": "Would you try it?",
    "bsky": true,
    "ig": {
-    "views": 5,
-    "reach": 5,
+    "views": 6,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 866
+    "ig_reels_avg_watch_time": 986
    },
    "yt": {
     "views": 0,
@@ -1164,13 +1164,13 @@
    "ask": "Rent the battery or buy it?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 6,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 2926
    },
    "yt": {
     "views": 0,
@@ -1233,6 +1233,281 @@
     "Three months left."
    ],
    "style": "versus",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "9c2d654a1ea0",
+   "day": "2026-12-24",
+   "headline": "Shell sells stake in solar developer Silicon Ranch for $1.46B",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Shell just sold its piece of a solar company. Guess the price.",
+   "lines": [
+    "Oil giant out.",
+    "Wall Street in.",
+    "After years."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "a4615aa4ced4",
+   "day": "2026-12-24",
+   "headline": "RadianX camera solar panel claims 61% more energy facing away from sun",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "A solar panel faced away from the sun and won. By how much?",
+   "lines": [
+    "Wrong direction.",
+    "Tiny panel.",
+    "The maker's test."
+   ],
+   "style": "versus",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "c2ae54786607",
+   "day": "2026-12-24",
+   "headline": "Alabama has not paid required ratepayer watchdog funding for 13 years",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Alabama's utility bill watchdog is owed money. For how long?",
+   "lines": [
+    "Your bill.",
+    "Your advocate.",
+    "No funding."
+   ],
+   "style": "stakes",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "bc0ee519dd92",
+   "day": "2026-12-24",
+   "headline": "ZET Scale plans to put 2,500 Tesla electric semis on the road",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "One company wants a fleet of Tesla semis. Guess how many.",
+   "lines": [
+    "Big rigs.",
+    "No diesel.",
+    "All electric."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "0987a11d5e39",
+   "day": "2026-12-24",
+   "headline": "Photosynthesis rose about 25% last century as CO2 climbed",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Trees sped up as pollution soared. By how much?",
+   "lines": [
+    "More pollution.",
+    "Hungrier leaves.",
+    "One century."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "18556c810504",
+   "day": "2026-12-24",
+   "headline": "Cheapest EV leases right now start at $389 a month",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "The cheapest electric car leases, just rounded up. The price?",
+   "lines": [
+    "No gas.",
+    "No fortune.",
+    "Every month."
+   ],
+   "style": "question",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "b03ce471de81",
+   "day": "2026-12-24",
+   "headline": "Solar cargo e-bike crosses the Alps on a 1,300 km test ride",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "A solar bike just crossed the Alps. How far did it go?",
+   "lines": [
+    "Heavy cargo bike.",
+    "French heatwave.",
+    "Over the Alps."
+   ],
+   "style": "question",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "8bb843dc078e",
+   "day": "2026-12-24",
+   "headline": "Nio launches the all-new ET5T electric wagon from $41,575",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "You can buy this new electric car without its battery. Full price?",
+   "lines": [
+    "Just launched.",
+    "Room for cargo.",
+    "Battery included."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "c64ba0c35d12-q",
+   "day": "2026-12-24",
+   "headline": "Texas floating solar project would be the largest in the U.S.",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Solar panels on water or on land? Texas picked water.",
+   "lines": [
+    "Panels afloat.",
+    "Port Arthur, Texas.",
+    "America's biggest."
+   ],
+   "ask": "Water or land?",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "53c1667f7058",
+   "day": "2026-12-24",
+   "headline": "UK and EU agree to hold off tariffs on electric cars until end of 2029",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "EV buyers in Europe just dodged a new tax. How big was it?",
+   "lines": [
+    "Due on New Year's Day.",
+    "Britain and Europe.",
+    "Called off for now."
+   ],
+   "style": "stakes",
+   "bsky": true,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "717a452c052e",
+   "day": "2026-12-24",
+   "headline": "Partnership plans more than 1,250 rental homes across Ontario",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Ontario has a plan for new rental homes. How many are coming?",
+   "lines": [
+    "Toronto.",
+    "Ottawa.",
+    "And Guelph."
+   ],
+   "style": "question",
    "bsky": true,
    "ig": {
     "views": 0,
@@ -2168,7 +2443,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 9,
+    "views": 10,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3508,7 +3783,7 @@
     "ig_reels_avg_watch_time": 3135
    },
    "yt": {
-    "views": 6,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -8219,7 +8494,7 @@
     "ig_reels_avg_watch_time": 4098
    },
    "yt": {
-    "views": 174,
+    "views": 175,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
