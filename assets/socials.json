@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:39:52.398Z",
+ "updated": "2026-12-26T19:49:12.206Z",
  "networks": {
   "youtube": {
    "ok": true,
@@ -9,9 +9,9 @@
    "followersLabel": "subscribers",
    "posts": 337,
    "week": {
-    "posts": 270,
-    "views": 1305,
-    "likes": 2,
+    "posts": 264,
+    "views": 1353,
+    "likes": 1,
     "comments": 0
    }
   },
@@ -23,11 +23,11 @@
    "followersLabel": "followers",
    "posts": 473,
    "week": {
-    "posts": 234,
+    "posts": 228,
     "likes": 1,
     "comments": 1,
-    "reach": 1071,
-    "views": 1245,
+    "reach": 1088,
+    "views": 1267,
     "profileViews": 2
    }
   },
@@ -54,10 +54,10 @@
    "followersLabel": "followers",
    "posts": 523,
    "week": {
-    "posts": 252,
-    "likes": 139,
+    "posts": 248,
+    "likes": 138,
     "reposts": 64,
-    "comments": 83
+    "comments": 84
    }
   },
   "mastodon": {
@@ -70,7 +70,7 @@
    "week": {
     "posts": 114,
     "likes": 22,
-    "reposts": 14,
+    "reposts": 15,
     "comments": 6
    }
   }

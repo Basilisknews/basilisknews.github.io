@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:17:50.735Z",
+ "updated": "2026-12-26T18:33:01.884Z",
  "reels": [
   {
    "key": "753950855ab2-q",
@@ -55,6 +55,65 @@
    },
    "yt": {
     "views": 6,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "a14ec9595e88",
+   "day": "2026-12-26",
+   "headline": "UK could cut its 2030 EV sales target by 30 percent",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Britain may shrink its electric car goal. By how much?",
+   "lines": [
+    "Every new car.",
+    "This decade.",
+    "The bar drops."
+   ],
+   "style": "stakes",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "b0c7f91daf87",
+   "day": "2026-12-26",
+   "headline": "Ottawa reopens Zero Emission Transit Fund with up to $1 billion",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Canada just reopened its clean transit fund. How much is inside?",
+   "lines": [
+    "Coast to coast.",
+    "Cities can apply.",
+    "Buy Canadian."
+   ],
+   "style": "question",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -478,7 +537,7 @@
    "bsky": true,
    "ytDay": "2026-12-26",
    "yt": {
-    "views": 6,
+    "views": 15,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -539,7 +598,7 @@
     "ig_reels_avg_watch_time": 1404
    },
    "yt": {
-    "views": 8,
+    "views": 27,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -561,15 +620,15 @@
    "ytDay": "2026-12-26",
    "ig": {
     "views": 4,
-    "reach": 3,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 674
+    "ig_reels_avg_watch_time": 642
    },
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -590,16 +649,16 @@
    "ask": "Deal or no deal?",
    "ytDay": "2026-12-26",
    "ig": {
-    "views": 4,
-    "reach": 3,
+    "views": 6,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1464
+    "ig_reels_avg_watch_time": 3322
    },
    "yt": {
-    "views": 4,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -629,7 +688,7 @@
     "ig_reels_avg_watch_time": 545
    },
    "yt": {
-    "views": 2,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -659,7 +718,7 @@
     "ig_reels_avg_watch_time": 797
    },
    "yt": {
-    "views": 1,
+    "views": 14,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -689,7 +748,7 @@
     "ig_reels_avg_watch_time": 1831
    },
    "yt": {
-    "views": 0,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -710,13 +769,13 @@
    "ask": "Is your city's bus electric yet?",
    "ytDay": "2026-12-26",
    "ig": {
-    "views": 91,
-    "reach": 73,
+    "views": 119,
+    "reach": 98,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 5555
+    "ig_reels_avg_watch_time": 5216
    },
    "yt": {
     "views": 0,
@@ -800,6 +859,7 @@
     "Double the price."
    ],
    "ask": "Would you pay double?",
+   "ytDay": "2026-12-26",
    "ig": {
     "views": 6,
     "reach": 6,
@@ -808,6 +868,12 @@
     "shares": 0,
     "saved": 0,
     "ig_reels_avg_watch_time": 993
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
    }
   },
   {
@@ -824,14 +890,21 @@
    ],
    "ask": "Who should cut back first?",
    "bsky": true,
+   "ytDay": "2026-12-26",
    "ig": {
-    "views": 6,
+    "views": 8,
     "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
     "ig_reels_avg_watch_time": 4141
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
    }
   },
   {
@@ -848,6 +921,7 @@
    ],
    "style": "question",
    "bsky": true,
+   "ytDay": "2026-12-26",
    "ig": {
     "views": 39,
     "reach": 29,
@@ -856,6 +930,12 @@
     "shares": 0,
     "saved": 0,
     "ig_reels_avg_watch_time": 2890
+   },
+   "yt": {
+    "views": 2,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
    }
   },
   {
@@ -872,6 +952,7 @@
    ],
    "style": "question",
    "bsky": true,
+   "ytDay": "2026-12-26",
    "ig": {
     "views": 12,
     "reach": 12,
@@ -880,6 +961,12 @@
     "shares": 0,
     "saved": 0,
     "ig_reels_avg_watch_time": 1204
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
    }
   },
   {
@@ -895,7 +982,14 @@
     "Home charger too."
    ],
    "style": "reveal",
-   "bsky": true
+   "bsky": true,
+   "ytDay": "2026-12-26",
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
   },
   {
    "key": "33de8a38dbeb",
@@ -911,14 +1005,21 @@
    ],
    "style": "reveal",
    "bsky": true,
+   "ytDay": "2026-12-26",
    "ig": {
-    "views": 25,
-    "reach": 25,
+    "views": 26,
+    "reach": 26,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2140
+    "ig_reels_avg_watch_time": 2098
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
    }
   },
   {
@@ -934,7 +1035,14 @@
     "No diesel."
    ],
    "style": "question",
-   "bsky": true
+   "bsky": true,
+   "ytDay": "2026-12-26",
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
   },
   {
    "key": "50377d8b2619",
@@ -949,14 +1057,21 @@
     "Down to the South."
    ],
    "style": "question",
+   "ytDay": "2026-12-26",
    "ig": {
-    "views": 44,
+    "views": 46,
     "reach": 43,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1899
+    "ig_reels_avg_watch_time": 1870
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
    }
   },
   {
@@ -972,7 +1087,14 @@
     "Within a year."
    ],
    "style": "reveal",
-   "bsky": true
+   "bsky": true,
+   "ytDay": "2026-12-26",
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
   },
   {
    "key": "95ff8a885bfb",
@@ -988,14 +1110,21 @@
    ],
    "style": "question",
    "bsky": true,
+   "ytDay": "2026-12-26",
    "ig": {
-    "views": 4,
-    "reach": 4,
+    "views": 5,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1907
+    "ig_reels_avg_watch_time": 2516
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
    }
   },
   {
@@ -1011,7 +1140,14 @@
     "Declined."
    ],
    "style": "reveal",
-   "bsky": true
+   "bsky": true,
+   "ytDay": "2026-12-26",
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
   },
   {
    "key": "6b1516c37cbe",
@@ -1027,14 +1163,21 @@
    ],
    "style": "versus",
    "bsky": true,
+   "ytDay": "2026-12-26",
    "ig": {
-    "views": 2,
-    "reach": 1,
+    "views": 3,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2817
+    "ig_reels_avg_watch_time": 1572
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
    }
   },
   {
@@ -1051,6 +1194,7 @@
    ],
    "style": "reveal",
    "bsky": true,
+   "ytDay": "2026-12-26",
    "ig": {
     "views": 5,
     "reach": 4,
@@ -1059,6 +1203,12 @@
     "shares": 0,
     "saved": 0,
     "ig_reels_avg_watch_time": 2952
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
    }
   },
   {
@@ -1074,7 +1224,14 @@
     "Panels next."
    ],
    "ask": "Yes or no to one near you?",
-   "bsky": true
+   "bsky": true,
+   "ytDay": "2026-12-26",
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
   },
   {
    "key": "4310ff87acb8-q",
@@ -1089,6 +1246,7 @@
     "Way bigger."
    ],
    "ask": "Should your country build one?",
+   "ytDay": "2026-12-26",
    "ig": {
     "views": 3,
     "reach": 3,
@@ -1097,6 +1255,12 @@
     "shares": 0,
     "saved": 0,
     "ig_reels_avg_watch_time": 745
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
    }
   },
   {
@@ -1112,7 +1276,14 @@
     "One price."
    ],
    "ask": "Which one would you pick?",
-   "bsky": true
+   "bsky": true,
+   "ytDay": "2026-12-26",
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
   },
   {
    "key": "beb31cc880cd-q",
@@ -1128,14 +1299,21 @@
    ],
    "ask": "Would you live next to one?",
    "bsky": true,
+   "ytDay": "2026-12-26",
    "ig": {
-    "views": 1,
+    "views": 2,
     "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 561
+    "ig_reels_avg_watch_time": 635
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
    }
   },
   {
@@ -1151,7 +1329,14 @@
     "First of a deal."
    ],
    "style": "question",
-   "bsky": true
+   "bsky": true,
+   "ytDay": "2026-12-26",
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
   },
   {
    "key": "4310ff87acb8",
@@ -1166,6 +1351,7 @@
     "A record plan."
    ],
    "style": "record",
+   "ytDay": "2026-12-26",
    "ig": {
     "views": 4,
     "reach": 3,
@@ -1174,6 +1360,12 @@
     "shares": 0,
     "saved": 0,
     "ig_reels_avg_watch_time": 1536
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
    }
   },
   {
@@ -1189,14 +1381,21 @@
     "Nissan Leaf."
    ],
    "style": "versus",
+   "ytDay": "2026-12-26",
    "ig": {
-    "views": 14,
-    "reach": 13,
+    "views": 15,
+    "reach": 14,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2204
+    "ig_reels_avg_watch_time": 2084
+   },
+   "yt": {
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
    }
   },
   {
@@ -1211,7 +1410,14 @@
     "Not just China.",
     "One year."
    ],
-   "style": "question"
+   "style": "question",
+   "ytDay": "2026-12-26",
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
   },
   {
    "key": "b0c7f91daf87-q",
@@ -1782,7 +1988,7 @@
     "ig_reels_avg_watch_time": 13469
    },
    "yt": {
-    "views": 14,
+    "views": 15,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1812,7 +2018,7 @@
     "ig_reels_avg_watch_time": 852
    },
    "yt": {
-    "views": 3,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3196,7 +3402,7 @@
     "ig_reels_avg_watch_time": 1508
    },
    "yt": {
-    "views": 4,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -5869,7 +6075,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 12,
+    "views": 13,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -6133,7 +6339,7 @@
     "ig_reels_avg_watch_time": 1278
    },
    "yt": {
-    "views": 56,
+    "views": 58,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
