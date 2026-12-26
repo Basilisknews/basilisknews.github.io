@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:32:40.686Z",
+ "updated": "2026-12-25T22:47:49.629Z",
  "reels": [
   {
    "key": "96b683b629f5-q",
@@ -93,7 +93,7 @@
    ],
    "ask": "Does it matter where it's made?",
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -173,7 +173,7 @@
     "ig_reels_avg_watch_time": 764
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -293,7 +293,7 @@
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 933
+    "ig_reels_avg_watch_time": 1508
    },
    "yt": {
     "views": 0,
@@ -343,7 +343,7 @@
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 681
    },
    "yt": {
     "views": 0,
@@ -388,16 +388,16 @@
    "style": "reveal",
    "bsky": true,
    "ig": {
-    "views": 4,
-    "reach": 1,
+    "views": 13,
+    "reach": 9,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 334
+    "ig_reels_avg_watch_time": 2963
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -456,13 +456,13 @@
    ],
    "ask": "Is that enough for you?",
    "ig": {
-    "views": 1,
-    "reach": 0,
+    "views": 5,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 668
+    "ig_reels_avg_watch_time": 1588
    }
   },
   {
@@ -479,13 +479,13 @@
    ],
    "ask": "Would that get you to switch?",
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 701
+    "ig_reels_avg_watch_time": 674
    }
   },
   {
@@ -503,12 +503,12 @@
    "ask": "Deal or no deal?",
    "ig": {
     "views": 3,
-    "reach": 1,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1038
+    "ig_reels_avg_watch_time": 1279
    }
   },
   {
@@ -525,13 +525,13 @@
    ],
    "ask": "Members only or open to all?",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 3,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 578
    }
   },
   {
@@ -548,13 +548,13 @@
    ],
    "ask": "Should your city go electric too?",
    "ig": {
-    "views": 3,
-    "reach": 1,
+    "views": 12,
+    "reach": 12,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 803
+    "ig_reels_avg_watch_time": 816
    }
   },
   {
@@ -571,13 +571,13 @@
    ],
    "ask": "Gas or electric for a road trip?",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 7,
+    "reach": 7,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1522
    }
   },
   {
@@ -594,13 +594,13 @@
    ],
    "ask": "Is your city's bus electric yet?",
    "ig": {
-    "views": 1,
-    "reach": 0,
-    "likes": 0,
+    "views": 4,
+    "reach": 3,
+    "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 3208
    }
   },
   {
@@ -624,7 +624,7 @@
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 28800
    }
   },
   {
@@ -642,13 +642,13 @@
    "ask": "Hydrogen or battery?",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 4,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 798
    }
   },
   {
@@ -665,13 +665,13 @@
    ],
    "ask": "Would you pay double?",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 6,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1143
    }
   },
   {
@@ -689,13 +689,13 @@
    "ask": "Who should cut back first?",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 0,
+    "views": 3,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 725
    }
   },
   {
@@ -713,13 +713,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 33,
+    "reach": 23,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 3496
    }
   },
   {
@@ -735,6 +735,161 @@
     "A Hyundai first."
    ],
    "style": "question",
+   "bsky": true,
+   "ig": {
+    "views": 2,
+    "reach": 2,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 904
+   }
+  },
+  {
+   "key": "2e15d07dc486",
+   "day": "2026-12-25",
+   "headline": "VinFast adds free e-bike and home charger to its $40K electric SUV",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Buy this electric SUV, get a free e-bike. What's the price?",
+   "lines": [
+    "One SUV.",
+    "One e-bike.",
+    "Home charger too."
+   ],
+   "style": "reveal",
+   "bsky": true
+  },
+  {
+   "key": "33de8a38dbeb",
+   "day": "2026-12-25",
+   "headline": "Hubber plans 30 members-only EV charging hubs in London by 2028",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "London is getting members-only EV chargers. How many hubs?",
+   "lines": [
+    "Not for everyone.",
+    "Work fleets only.",
+    "Ultra fast."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "ig": {
+    "views": 17,
+    "reach": 17,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 2182
+   }
+  },
+  {
+   "key": "3a68db64bebf",
+   "day": "2026-12-25",
+   "headline": "MAN delivers first 12-tonne eTGL electric trucks in Germany",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "A big electric truck just hit Berlin's streets. How heavy?",
+   "lines": [
+    "First customers.",
+    "City deliveries.",
+    "No diesel."
+   ],
+   "style": "question",
+   "bsky": true
+  },
+  {
+   "key": "50377d8b2619",
+   "day": "2026-12-25",
+   "headline": "UK adds £6 million for rapid EV charging on England's highways",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "England is adding fast chargers on big highways. The bill?",
+   "lines": [
+    "Yorkshire.",
+    "The Midlands.",
+    "Down to the South."
+   ],
+   "style": "question",
+   "ig": {
+    "views": 12,
+    "reach": 11,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 2650
+   }
+  },
+  {
+   "key": "527d2921d0df",
+   "day": "2026-12-25",
+   "headline": "Solaris wins order for 20 electric buses in Gdynia, Poland",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "A Polish city just ordered electric buses. Guess how many.",
+   "lines": [
+    "Gdynia.",
+    "No diesel.",
+    "Within a year."
+   ],
+   "style": "reveal",
+   "bsky": true
+  },
+  {
+   "key": "95ff8a885bfb",
+   "day": "2026-12-25",
+   "headline": "India seeks bids for solar with 4,800 MWh of batteries in Ladakh",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "India wants a giant battery in Ladakh. How big?",
+   "lines": [
+    "Pang, Ladakh.",
+    "Solar all around.",
+    "Builders wanted."
+   ],
+   "style": "question",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "key": "71ac39c3513b",
+   "day": "2026-12-25",
+   "headline": "Vireon turned down over €10 million for Norway hydrogen truck stations",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Norway offered hydrogen station money. The company said no.",
+   "lines": [
+    "Oslo to Trondheim.",
+    "Four truck stops.",
+    "Declined."
+   ],
+   "style": "reveal",
+   "bsky": true
+  },
+  {
+   "key": "6b1516c37cbe",
+   "day": "2026-12-25",
+   "headline": "Dutch renewable diesel for barges doubled to about €1.40 a litre",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Cleaner diesel for Dutch barges doubled in price. To what?",
+   "lines": [
+    "River barges.",
+    "Regular fuel: cheap.",
+    "This one: ouch."
+   ],
+   "style": "versus",
    "bsky": true,
    "ig": {
     "views": 0,
@@ -1005,7 +1160,7 @@
     "ig_reels_avg_watch_time": 937
    },
    "yt": {
-    "views": 31,
+    "views": 32,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1130,7 +1285,7 @@
    "style": "record",
    "bsky": true,
    "yt": {
-    "views": 15,
+    "views": 17,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1507,7 +1662,7 @@
    ],
    "style": "question",
    "yt": {
-    "views": 2,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1634,7 +1789,7 @@
    ],
    "ask": "Does made in America matter to you?",
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1980,16 +2135,16 @@
    "style": "versus",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 865
    },
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2103,13 +2258,13 @@
    "style": "reveal",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 577
+    "ig_reels_avg_watch_time": 1763
    },
    "yt": {
     "views": 0,
@@ -2141,7 +2296,7 @@
     "ig_reels_avg_watch_time": 697
    },
    "yt": {
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2184,12 +2339,12 @@
    "bsky": true,
    "ig": {
     "views": 13,
-    "reach": 11,
+    "reach": 12,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2137
+    "ig_reels_avg_watch_time": 2457
    },
    "yt": {
     "views": 1,
@@ -2314,7 +2469,7 @@
     "ig_reels_avg_watch_time": 623
    },
    "yt": {
-    "views": 17,
+    "views": 18,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2539,7 +2694,7 @@
     "ig_reels_avg_watch_time": 1181
    },
    "yt": {
-    "views": 17,
+    "views": 19,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2608,13 +2763,13 @@
    ],
    "style": "stakes",
    "ig": {
-    "views": 4,
-    "reach": 4,
+    "views": 5,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 743
+    "ig_reels_avg_watch_time": 735
    },
    "yt": {
     "views": 0,
@@ -2770,7 +2925,7 @@
    ],
    "style": "versus",
    "yt": {
-    "views": 0,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4895,7 +5050,7 @@
     "ig_reels_avg_watch_time": 4110
    },
    "yt": {
-    "views": 29,
+    "views": 28,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4985,7 +5140,7 @@
     "ig_reels_avg_watch_time": 690
    },
    "yt": {
-    "views": 5,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
