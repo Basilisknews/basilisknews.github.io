@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-26T04:51:58.491Z",
- "sessions": 889,
+ "updated": "2026-12-26T09:07:56.303Z",
+ "sessions": 893,
  "multiPage": 16,
- "newVisitors": 869,
+ "newVisitors": 873,
  "returning": 20,
  "device": {
-  "mobile": 149,
-  "desktop": 741
+  "mobile": 150,
+  "desktop": 743
  },
  "sources": {
   "facebook": 22,
   "instagram": 0,
-  "bluesky": 143,
+  "bluesky": 145,
   "mastodon": 81,
   "google": 9,
   "bing": 0,
@@ -25,19 +25,19 @@
   "ads": 0,
   "email": 0,
   "direct": 99,
-  "other": 145
+  "other": 146
  },
  "hours": [
   22,
   28,
-  21,
+  22,
   24,
   35,
   27,
   30,
   61,
   59,
-  46,
+  47,
   66,
   55,
   71,
@@ -50,7 +50,7 @@
   35,
   40,
   50,
-  24,
+  25,
   27
  ],
  "weekdays": [
@@ -59,18 +59,18 @@
   163,
   151,
   137,
-  154,
-  124
+  155,
+  126
  ],
  "depth": {
-  "25": 110,
-  "50": 107,
-  "75": 83,
-  "100": 59
+  "25": 112,
+  "50": 109,
+  "75": 84,
+  "100": 60
  },
  "dwell": {
   "0-10": 48,
-  "10-30": 45,
+  "10-30": 46,
   "30-60": 11,
   "60-120": 2,
   "120+": 0
@@ -88,7 +88,7 @@
   "Transport": {
    "seen": 20,
    "clicked": 0,
-   "reads": 255,
+   "reads": 258,
    "engaged": 6,
    "rate": 0,
    "engagedShare": 2
@@ -104,7 +104,7 @@
   "Nature": {
    "seen": 12,
    "clicked": 0,
-   "reads": 60,
+   "reads": 61,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
