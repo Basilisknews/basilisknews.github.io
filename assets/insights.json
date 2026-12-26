@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-26T09:07:56.303Z",
- "sessions": 893,
+ "updated": "2026-12-26T13:23:57.913Z",
+ "sessions": 899,
  "multiPage": 16,
- "newVisitors": 873,
+ "newVisitors": 879,
  "returning": 20,
  "device": {
-  "mobile": 150,
-  "desktop": 743
+  "mobile": 151,
+  "desktop": 748
  },
  "sources": {
   "facebook": 22,
@@ -19,13 +19,13 @@
   "x": 0,
   "reddit": 0,
   "linkedin": 0,
-  "youtube": 416,
+  "youtube": 420,
   "groups": 0,
   "shares": 5,
   "ads": 0,
   "email": 0,
-  "direct": 99,
-  "other": 146
+  "direct": 100,
+  "other": 147
  },
  "hours": [
   22,
@@ -40,13 +40,13 @@
   47,
   66,
   55,
-  71,
-  74,
+  73,
+  76,
   57,
   55,
-  60,
+  61,
   64,
-  48,
+  49,
   35,
   40,
   50,
@@ -59,8 +59,8 @@
   163,
   151,
   137,
-  155,
-  126
+  156,
+  131
  ],
  "depth": {
   "25": 112,
@@ -88,7 +88,7 @@
   "Transport": {
    "seen": 20,
    "clicked": 0,
-   "reads": 258,
+   "reads": 261,
    "engaged": 6,
    "rate": 0,
    "engagedShare": 2
@@ -104,7 +104,7 @@
   "Nature": {
    "seen": 12,
    "clicked": 0,
-   "reads": 61,
+   "reads": 62,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -120,7 +120,7 @@
   "Business": {
    "seen": 13,
    "clicked": 0,
-   "reads": 87,
+   "reads": 89,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
