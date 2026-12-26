@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:23:51.899Z",
+ "updated": "2026-12-26T15:33:06.069Z",
  "networks": {
   "youtube": {
    "ok": true,
@@ -7,10 +7,10 @@
    "url": "https://www.youtube.com/channel/UCwdwvx7GdrHvz0-kiviQ6mw",
    "followers": 1,
    "followersLabel": "subscribers",
-   "posts": 305,
+   "posts": 311,
    "week": {
-    "posts": 244,
-    "views": 1367,
+    "posts": 248,
+    "views": 1338,
     "likes": 2,
     "comments": 0
    }
@@ -23,12 +23,12 @@
    "followersLabel": "followers",
    "posts": 469,
    "week": {
-    "posts": 242,
+    "posts": 237,
     "likes": 1,
     "comments": 1,
-    "reach": 1034,
-    "views": 1191,
-    "profileViews": 1
+    "reach": 1051,
+    "views": 1213,
+    "profileViews": 2
    }
   },
   "facebook": {
@@ -38,7 +38,7 @@
    "followers": 1,
    "followersLabel": "followers",
    "week": {
-    "posts": 5,
+    "posts": 0,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -54,9 +54,9 @@
    "followersLabel": "followers",
    "posts": 517,
    "week": {
-    "posts": 254,
-    "likes": 141,
-    "reposts": 66,
+    "posts": 249,
+    "likes": 138,
+    "reposts": 64,
     "comments": 82
    }
   },
@@ -68,7 +68,7 @@
    "followersLabel": "followers",
    "posts": 239,
    "week": {
-    "posts": 118,
+    "posts": 113,
     "likes": 21,
     "reposts": 12,
     "comments": 6
