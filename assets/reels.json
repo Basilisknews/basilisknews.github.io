@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:33:01.884Z",
+ "updated": "2026-12-26T20:32:40.634Z",
  "reels": [
   {
    "key": "753950855ab2-q",
@@ -74,13 +74,13 @@
    ],
    "style": "stakes",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1418
    },
    "yt": {
     "views": 0,
@@ -104,13 +104,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 735
    },
    "yt": {
     "views": 0,
@@ -485,7 +485,7 @@
    "style": "reveal",
    "bsky": true,
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -598,7 +598,7 @@
     "ig_reels_avg_watch_time": 1404
    },
    "yt": {
-    "views": 27,
+    "views": 32,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -628,7 +628,7 @@
     "ig_reels_avg_watch_time": 642
    },
    "yt": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -658,7 +658,7 @@
     "ig_reels_avg_watch_time": 3322
    },
    "yt": {
-    "views": 1,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -709,16 +709,16 @@
    "ask": "Should your city go electric too?",
    "ytDay": "2026-12-26",
    "ig": {
-    "views": 15,
-    "reach": 14,
+    "views": 16,
+    "reach": 15,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 797
+    "ig_reels_avg_watch_time": 805
    },
    "yt": {
-    "views": 14,
+    "views": 18,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -748,7 +748,7 @@
     "ig_reels_avg_watch_time": 1831
    },
    "yt": {
-    "views": 5,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -770,12 +770,12 @@
    "ytDay": "2026-12-26",
    "ig": {
     "views": 119,
-    "reach": 98,
+    "reach": 99,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 5216
+    "ig_reels_avg_watch_time": 5132
    },
    "yt": {
     "views": 0,
@@ -800,13 +800,13 @@
    "bsky": true,
    "ytDay": "2026-12-26",
    "ig": {
-    "views": 8,
-    "reach": 4,
+    "views": 10,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 9215
+    "ig_reels_avg_watch_time": 7076
    },
    "yt": {
     "views": 0,
@@ -861,13 +861,13 @@
    "ask": "Would you pay double?",
    "ytDay": "2026-12-26",
    "ig": {
-    "views": 6,
-    "reach": 6,
+    "views": 7,
+    "reach": 7,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 993
+    "ig_reels_avg_watch_time": 956
    },
    "yt": {
     "views": 0,
@@ -893,12 +893,12 @@
    "ytDay": "2026-12-26",
    "ig": {
     "views": 8,
-    "reach": 5,
+    "reach": 7,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 4141
+    "ig_reels_avg_watch_time": 3179
    },
    "yt": {
     "views": 0,
@@ -932,7 +932,7 @@
     "ig_reels_avg_watch_time": 2890
    },
    "yt": {
-    "views": 2,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1038,7 +1038,7 @@
    "bsky": true,
    "ytDay": "2026-12-26",
    "yt": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1059,13 +1059,13 @@
    "style": "question",
    "ytDay": "2026-12-26",
    "ig": {
-    "views": 46,
-    "reach": 43,
+    "views": 48,
+    "reach": 45,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1870
+    "ig_reels_avg_watch_time": 2028
    },
    "yt": {
     "views": 0,
@@ -1165,13 +1165,13 @@
    "bsky": true,
    "ytDay": "2026-12-26",
    "ig": {
-    "views": 3,
-    "reach": 2,
+    "views": 4,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1572
+    "ig_reels_avg_watch_time": 2068
    },
    "yt": {
     "views": 0,
@@ -1279,7 +1279,7 @@
    "bsky": true,
    "ytDay": "2026-12-26",
    "yt": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1332,7 +1332,7 @@
    "bsky": true,
    "ytDay": "2026-12-26",
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1988,7 +1988,7 @@
     "ig_reels_avg_watch_time": 13469
    },
    "yt": {
-    "views": 15,
+    "views": 16,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2987,7 +2987,7 @@
     "ig_reels_avg_watch_time": 743
    },
    "yt": {
-    "views": 20,
+    "views": 21,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3085,7 +3085,7 @@
    ],
    "ask": "Is your region off coal yet?",
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3105,7 +3105,7 @@
    ],
    "ask": "Which delivery truck should go next?",
    "yt": {
-    "views": 19,
+    "views": 20,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4028,7 +4028,7 @@
    "ask": "Would you have spotted it?",
    "bsky": true,
    "yt": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4109,7 +4109,7 @@
    "ask": "Which would you drive?",
    "bsky": true,
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -5658,7 +5658,7 @@
     "ig_reels_avg_watch_time": 690
    },
    "yt": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
