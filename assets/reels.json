@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:47:49.629Z",
+ "updated": "2026-12-26T01:01:26.714Z",
  "reels": [
   {
    "key": "96b683b629f5-q",
@@ -164,13 +164,13 @@
    ],
    "ask": "Security issue or not?",
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 764
+    "ig_reels_avg_watch_time": 718
    },
    "yt": {
     "views": 1,
@@ -388,16 +388,16 @@
    "style": "reveal",
    "bsky": true,
    "ig": {
-    "views": 13,
-    "reach": 9,
+    "views": 15,
+    "reach": 12,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2963
+    "ig_reels_avg_watch_time": 2486
    },
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -526,12 +526,12 @@
    "ask": "Members only or open to all?",
    "ig": {
     "views": 3,
-    "reach": 2,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 578
+    "ig_reels_avg_watch_time": 550
    }
   },
   {
@@ -571,13 +571,13 @@
    ],
    "ask": "Gas or electric for a road trip?",
    "ig": {
-    "views": 7,
-    "reach": 7,
+    "views": 10,
+    "reach": 10,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1522
+    "ig_reels_avg_watch_time": 2073
    }
   },
   {
@@ -594,13 +594,13 @@
    ],
    "ask": "Is your city's bus electric yet?",
    "ig": {
-    "views": 4,
-    "reach": 3,
+    "views": 14,
+    "reach": 12,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 3208
+    "ig_reels_avg_watch_time": 4377
    }
   },
   {
@@ -666,12 +666,12 @@
    "ask": "Would you pay double?",
    "ig": {
     "views": 6,
-    "reach": 4,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1143
+    "ig_reels_avg_watch_time": 993
    }
   },
   {
@@ -690,12 +690,12 @@
    "bsky": true,
    "ig": {
     "views": 3,
-    "reach": 2,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 725
+    "ig_reels_avg_watch_time": 790
    }
   },
   {
@@ -713,13 +713,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 33,
-    "reach": 23,
+    "views": 36,
+    "reach": 27,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 3496
+    "ig_reels_avg_watch_time": 3157
    }
   },
   {
@@ -737,13 +737,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 6,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 904
+    "ig_reels_avg_watch_time": 758
    }
   },
   {
@@ -776,13 +776,13 @@
    "style": "reveal",
    "bsky": true,
    "ig": {
-    "views": 17,
-    "reach": 17,
+    "views": 23,
+    "reach": 22,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2182
+    "ig_reels_avg_watch_time": 2108
    }
   },
   {
@@ -814,13 +814,13 @@
    ],
    "style": "question",
    "ig": {
-    "views": 12,
-    "reach": 11,
+    "views": 35,
+    "reach": 27,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2650
+    "ig_reels_avg_watch_time": 1861
    }
   },
   {
@@ -853,13 +853,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1436
    }
   },
   {
@@ -900,6 +900,182 @@
     "saved": 0,
     "ig_reels_avg_watch_time": 0
    }
+  },
+  {
+   "key": "7dcd419b2e4e",
+   "day": "2026-12-25",
+   "headline": "Google signs 1 GW of flexible data center power deals in the U.S.",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Google just agreed to let some computers wait. How much power?",
+   "lines": [
+    "Grid under strain.",
+    "Five power companies.",
+    "Work paused."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "ig": {
+    "views": 4,
+    "reach": 2,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 4969
+   }
+  },
+  {
+   "key": "43664e11ef21-q",
+   "day": "2026-12-25",
+   "headline": "VinEnergo breaks ground on 126 MW solar plant in the Philippines",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you want a solar plant by your town? Sagay City gets one.",
+   "lines": [
+    "The Philippines.",
+    "Ground broken.",
+    "Panels next."
+   ],
+   "ask": "Yes or no to one near you?",
+   "bsky": true
+  },
+  {
+   "key": "4310ff87acb8-q",
+   "day": "2026-12-25",
+   "headline": "Western Australia picks preferred developer for 500 MWh flow battery",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Heard of a flow battery? Australia just picked a front-runner.",
+   "lines": [
+    "Not your phone's.",
+    "Way bigger.",
+    "Way bigger."
+   ],
+   "ask": "Should your country build one?",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "key": "e011c6d3e66c-q",
+   "day": "2026-12-25",
+   "headline": "Kia EV3, Chevy Bolt and Nissan Leaf compete at around $30,000",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Kia, Chevy or Nissan? Their electric cars start about the same.",
+   "lines": [
+    "Pick a badge.",
+    "All electric.",
+    "One price."
+   ],
+   "ask": "Which one would you pick?",
+   "bsky": true
+  },
+  {
+   "key": "beb31cc880cd-q",
+   "day": "2026-12-25",
+   "headline": "Global battery storage deployments to rise 34% in 2026, Benchmark says",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you live beside a giant battery? They are spreading fast.",
+   "lines": [
+    "Ten countries.",
+    "Huge projects.",
+    "Beating last year."
+   ],
+   "ask": "Would you live next to one?",
+   "bsky": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "key": "43664e11ef21",
+   "day": "2026-12-25",
+   "headline": "VinEnergo breaks ground on 126 MW solar plant in the Philippines",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "A big solar plant is coming to the Philippines. How big?",
+   "lines": [
+    "Sagay City.",
+    "Shovels in.",
+    "First of a deal."
+   ],
+   "style": "question",
+   "bsky": true
+  },
+  {
+   "key": "4310ff87acb8",
+   "day": "2026-12-25",
+   "headline": "Western Australia picks preferred developer for 500 MWh flow battery",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Australia is planning its biggest flow battery. How big?",
+   "lines": [
+    "Western Australia.",
+    "Front-runner picked.",
+    "A record plan."
+   ],
+   "style": "record",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   }
+  },
+  {
+   "key": "e011c6d3e66c",
+   "day": "2026-12-25",
+   "headline": "Kia EV3, Chevy Bolt and Nissan Leaf compete at around $30,000",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Three electric cars are fighting over one low price. Guess it.",
+   "lines": [
+    "Kia EV3.",
+    "Chevy Bolt.",
+    "Nissan Leaf."
+   ],
+   "style": "versus",
+   "ig": {
+    "views": 4,
+    "reach": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 874
+   }
+  },
+  {
+   "key": "beb31cc880cd",
+   "day": "2026-12-25",
+   "headline": "Global battery storage deployments to rise 34% in 2026, Benchmark says",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Giant batteries just spread around the world. How fast?",
+   "lines": [
+    "Ten countries.",
+    "Not just China.",
+    "One year."
+   ],
+   "style": "question"
   },
   {
    "key": "b0c7f91daf87-q",
@@ -1613,7 +1789,7 @@
    "ask": "Do tariffs help or hurt buyers?",
    "bsky": true,
    "yt": {
-    "views": 1,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1891,7 +2067,7 @@
    "ask": "Should oil companies own solar?",
    "bsky": true,
    "yt": {
-    "views": 6,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2296,7 +2472,7 @@
     "ig_reels_avg_watch_time": 697
    },
    "yt": {
-    "views": 6,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2440,7 +2616,7 @@
    "style": "reveal",
    "bsky": true,
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2460,16 +2636,16 @@
    ],
    "style": "reveal",
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 623
+    "ig_reels_avg_watch_time": 743
    },
    "yt": {
-    "views": 18,
+    "views": 19,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2518,7 +2694,7 @@
    ],
    "ask": "Would you drive one for work?",
    "yt": {
-    "views": 15,
+    "views": 16,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2538,7 +2714,7 @@
    ],
    "ask": "Is burning wood clean energy?",
    "ig": {
-    "views": 10,
+    "views": 11,
     "reach": 10,
     "likes": 0,
     "comments": 0,
@@ -2607,13 +2783,13 @@
    ],
    "ask": "Should cars do this too?",
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 4,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 727
+    "ig_reels_avg_watch_time": 1429
    },
    "yt": {
     "views": 8,
@@ -2665,7 +2841,7 @@
    ],
    "ask": "Space or batteries?",
    "yt": {
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2714,13 +2890,13 @@
    ],
    "ask": "Worth the public money?",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 871
    },
    "yt": {
     "views": 0,
@@ -5468,7 +5644,7 @@
     "ig_reels_avg_watch_time": 3392
    },
    "yt": {
-    "views": 6,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -5616,7 +5792,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"

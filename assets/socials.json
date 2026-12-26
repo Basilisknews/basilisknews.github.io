@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:35:52.571Z",
+ "updated": "2026-12-26T02:45:08.949Z",
  "networks": {
   "youtube": {
    "ok": true,
@@ -10,7 +10,7 @@
    "posts": 300,
    "week": {
     "posts": 244,
-    "views": 1607,
+    "views": 1625,
     "likes": 3,
     "comments": 2
    }
@@ -26,8 +26,8 @@
     "posts": 253,
     "likes": 1,
     "comments": 0,
-    "reach": 1023,
-    "views": 1182,
+    "reach": 1071,
+    "views": 1243,
     "profileViews": 0
    }
   },
@@ -52,19 +52,19 @@
    "url": "https://bsky.app/profile/serpentinenews.bsky.social",
    "followers": 20,
    "followersLabel": "followers",
-   "posts": 501,
+   "posts": 512,
    "week": {
-    "posts": 253,
-    "likes": 95,
-    "reposts": 26,
-    "comments": 78
+    "posts": 259,
+    "likes": 96,
+    "reposts": 27,
+    "comments": 83
    }
   },
   "mastodon": {
    "ok": true,
    "name": "@Basilisknews",
    "url": "https://mastodon.social/@Basilisknews",
-   "followers": 7,
+   "followers": 6,
    "followersLabel": "followers",
    "posts": 234,
    "week": {
@@ -186,7 +186,7 @@
    "instagram": 2,
    "facebook": 1,
    "bluesky": 20,
-   "mastodon": 7
+   "mastodon": 6
   }
  ]
 }
