@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:03:03.741Z",
+ "updated": "2026-12-26T16:17:50.735Z",
  "reels": [
   {
    "key": "753950855ab2-q",
@@ -15,16 +15,16 @@
    ],
    "ask": "Who hauls the trash on your street?",
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 1,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 513
+    "ig_reels_avg_watch_time": 1070
    },
    "yt": {
-    "views": 1,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -54,7 +54,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -152,7 +152,7 @@
    ],
    "ask": "Does it matter where it's made?",
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -426,7 +426,7 @@
    "style": "reveal",
    "bsky": true,
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -509,7 +509,7 @@
     "ig_reels_avg_watch_time": 3623
    },
    "yt": {
-    "views": 1,
+    "views": 14,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -539,7 +539,7 @@
     "ig_reels_avg_watch_time": 1404
    },
    "yt": {
-    "views": 0,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -560,7 +560,7 @@
    "ask": "Would that get you to switch?",
    "ytDay": "2026-12-26",
    "ig": {
-    "views": 3,
+    "views": 4,
     "reach": 3,
     "likes": 0,
     "comments": 0,
@@ -569,7 +569,7 @@
     "ig_reels_avg_watch_time": 674
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -599,7 +599,7 @@
     "ig_reels_avg_watch_time": 1464
    },
    "yt": {
-    "views": 0,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -618,6 +618,7 @@
     "No plug."
    ],
    "ask": "Members only or open to all?",
+   "ytDay": "2026-12-26",
    "ig": {
     "views": 5,
     "reach": 5,
@@ -626,6 +627,12 @@
     "shares": 0,
     "saved": 0,
     "ig_reels_avg_watch_time": 545
+   },
+   "yt": {
+    "views": 2,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
    }
   },
   {
@@ -641,14 +648,21 @@
     "Not a van."
    ],
    "ask": "Should your city go electric too?",
+   "ytDay": "2026-12-26",
    "ig": {
-    "views": 14,
-    "reach": 13,
+    "views": 15,
+    "reach": 14,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 810
+    "ig_reels_avg_watch_time": 797
+   },
+   "yt": {
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
    }
   },
   {
@@ -664,6 +678,7 @@
     "Next plug?"
    ],
    "ask": "Gas or electric for a road trip?",
+   "ytDay": "2026-12-26",
    "ig": {
     "views": 12,
     "reach": 12,
@@ -672,6 +687,12 @@
     "shares": 0,
     "saved": 0,
     "ig_reels_avg_watch_time": 1831
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
    }
   },
   {
@@ -687,14 +708,21 @@
     "A whole order."
    ],
    "ask": "Is your city's bus electric yet?",
+   "ytDay": "2026-12-26",
    "ig": {
-    "views": 72,
-    "reach": 56,
+    "views": 91,
+    "reach": 73,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 6384
+    "ig_reels_avg_watch_time": 5555
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
    }
   },
   {
@@ -711,6 +739,7 @@
    ],
    "ask": "Where would you build one?",
    "bsky": true,
+   "ytDay": "2026-12-26",
    "ig": {
     "views": 8,
     "reach": 4,
@@ -719,6 +748,12 @@
     "shares": 0,
     "saved": 0,
     "ig_reels_avg_watch_time": 9215
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
    }
   },
   {
@@ -735,6 +770,7 @@
    ],
    "ask": "Hydrogen or battery?",
    "bsky": true,
+   "ytDay": "2026-12-26",
    "ig": {
     "views": 7,
     "reach": 6,
@@ -743,6 +779,12 @@
     "shares": 0,
     "saved": 0,
     "ig_reels_avg_watch_time": 803
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
    }
   },
   {
@@ -831,13 +873,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 10,
-    "reach": 10,
+    "views": 12,
+    "reach": 12,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 753
+    "ig_reels_avg_watch_time": 1204
    }
   },
   {
@@ -986,7 +1028,7 @@
    "style": "versus",
    "bsky": true,
    "ig": {
-    "views": 1,
+    "views": 2,
     "reach": 1,
     "likes": 0,
     "comments": 0,
@@ -1148,13 +1190,13 @@
    ],
    "style": "versus",
    "ig": {
-    "views": 13,
-    "reach": 12,
+    "views": 14,
+    "reach": 13,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2315
+    "ig_reels_avg_watch_time": 2204
    }
   },
   {
@@ -1281,7 +1323,7 @@
     "ig_reels_avg_watch_time": 2879
    },
    "yt": {
-    "views": 29,
+    "views": 30,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1430,7 +1472,7 @@
     "ig_reels_avg_watch_time": 937
    },
    "yt": {
-    "views": 34,
+    "views": 36,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2507,7 +2549,7 @@
    "style": "reveal",
    "bsky": true,
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2788,7 +2830,7 @@
    ],
    "ask": "Would you drive one for work?",
    "yt": {
-    "views": 16,
+    "views": 17,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2837,7 +2879,7 @@
    ],
    "ask": "Is your region off coal yet?",
    "yt": {
-    "views": 2,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2964,7 +3006,7 @@
     "ig_reels_avg_watch_time": 1181
    },
    "yt": {
-    "views": 32,
+    "views": 33,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4079,7 +4121,7 @@
    ],
    "style": "question",
    "yt": {
-    "views": 6,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -6033,7 +6075,7 @@
     "ig_reels_avg_watch_time": 1174
    },
    "yt": {
-    "views": 29,
+    "views": 31,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -6091,7 +6133,7 @@
     "ig_reels_avg_watch_time": 1278
    },
    "yt": {
-    "views": 53,
+    "views": 56,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -7289,7 +7331,7 @@
     "ig_reels_avg_watch_time": 1480
    },
    "yt": {
-    "views": 13,
+    "views": 14,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
