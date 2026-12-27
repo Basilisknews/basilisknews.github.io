@@ -1,6 +1,127 @@
 {
- "updated": "2026-12-27T15:57:44.723Z",
+ "updated": "2026-12-27T18:08:25.503Z",
  "reels": [
+  {
+   "key": "be275d306afa-q",
+   "day": "2026-12-27",
+   "headline": "FPL inaugurates 800 MWh battery storage project in Florida",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Want a giant battery near your town? Florida just opened one.",
+   "lines": [
+    "A power company.",
+    "One huge battery.",
+    "How much fits inside?"
+   ],
+   "ask": "Should your city build one?",
+   "igTags": 5,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "1a2d2743079c-q",
+   "day": "2026-12-27",
+   "headline": "China plant expands output of the most potent greenhouse gas",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Who should police this smokestack? Its gas could outlive us all.",
+   "lines": [
+    "A chemical plant.",
+    "It just started up.",
+    "Your great-grandkids. Then more."
+   ],
+   "ask": "Who should set the limit?",
+   "bsky": true,
+   "igTags": 5,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 5,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "be275d306afa",
+   "day": "2026-12-27",
+   "headline": "FPL inaugurates 800 MWh battery storage project in Florida",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Florida just opened a giant battery. Guess how big.",
+   "lines": [
+    "The Sunshine State.",
+    "Not for a phone.",
+    "For the whole grid."
+   ],
+   "style": "record",
+   "igTags": 3,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "1a2d2743079c",
+   "day": "2026-12-27",
+   "headline": "China plant expands output of the most potent greenhouse gas",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "One new factory could change the air. For how long?",
+   "lines": [
+    "Inner Mongolia.",
+    "By the Yellow River.",
+    "The most potent gas."
+   ],
+   "style": "stakes",
+   "igTags": 3,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
   {
    "key": "753950855ab2-q",
    "day": "2026-12-26",
@@ -54,7 +175,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 7,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -515,7 +636,7 @@
     "ig_reels_avg_watch_time": 3102
    },
    "yt": {
-    "views": 10,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -628,7 +749,7 @@
     "ig_reels_avg_watch_time": 642
    },
    "yt": {
-    "views": 3,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -718,7 +839,7 @@
     "ig_reels_avg_watch_time": 805
    },
    "yt": {
-    "views": 22,
+    "views": 20,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1038,7 +1159,7 @@
    "bsky": true,
    "ytDay": "2026-12-26",
    "yt": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1332,7 +1453,7 @@
    "bsky": true,
    "ytDay": "2026-12-26",
    "yt": {
-    "views": 8,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1413,7 +1534,7 @@
    "style": "question",
    "ytDay": "2026-12-26",
    "yt": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1988,7 +2109,7 @@
     "ig_reels_avg_watch_time": 13469
    },
    "yt": {
-    "views": 19,
+    "views": 21,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3212,7 +3333,7 @@
     "ig_reels_avg_watch_time": 1181
    },
    "yt": {
-    "views": 37,
+    "views": 38,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
