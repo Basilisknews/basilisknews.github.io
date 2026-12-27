@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:32:40.634Z",
+ "updated": "2026-12-26T22:48:12.315Z",
  "reels": [
   {
    "key": "753950855ab2-q",
@@ -74,13 +74,13 @@
    ],
    "style": "stakes",
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1418
+    "ig_reels_avg_watch_time": 2635
    },
    "yt": {
     "views": 0,
@@ -485,7 +485,7 @@
    "style": "reveal",
    "bsky": true,
    "yt": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -515,7 +515,7 @@
     "ig_reels_avg_watch_time": 3102
    },
    "yt": {
-    "views": 2,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -568,7 +568,7 @@
     "ig_reels_avg_watch_time": 3623
    },
    "yt": {
-    "views": 14,
+    "views": 15,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -598,7 +598,7 @@
     "ig_reels_avg_watch_time": 1404
    },
    "yt": {
-    "views": 32,
+    "views": 36,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -718,7 +718,7 @@
     "ig_reels_avg_watch_time": 805
    },
    "yt": {
-    "views": 18,
+    "views": 21,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -748,7 +748,7 @@
     "ig_reels_avg_watch_time": 1831
    },
    "yt": {
-    "views": 4,
+    "views": 10,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -769,13 +769,13 @@
    "ask": "Is your city's bus electric yet?",
    "ytDay": "2026-12-26",
    "ig": {
-    "views": 119,
-    "reach": 99,
+    "views": 121,
+    "reach": 100,
     "likes": 1,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 5132
+    "ig_reels_avg_watch_time": 5223
    },
    "yt": {
     "views": 0,
@@ -870,7 +870,7 @@
     "ig_reels_avg_watch_time": 956
    },
    "yt": {
-    "views": 0,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -932,7 +932,7 @@
     "ig_reels_avg_watch_time": 2890
    },
    "yt": {
-    "views": 1,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -954,16 +954,16 @@
    "bsky": true,
    "ytDay": "2026-12-26",
    "ig": {
-    "views": 12,
-    "reach": 12,
+    "views": 13,
+    "reach": 13,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1204
+    "ig_reels_avg_watch_time": 1159
    },
    "yt": {
-    "views": 0,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1007,13 +1007,13 @@
    "bsky": true,
    "ytDay": "2026-12-26",
    "ig": {
-    "views": 26,
-    "reach": 26,
+    "views": 28,
+    "reach": 28,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2098
+    "ig_reels_avg_watch_time": 2062
    },
    "yt": {
     "views": 0,
@@ -1248,13 +1248,13 @@
    "ask": "Should your country build one?",
    "ytDay": "2026-12-26",
    "ig": {
-    "views": 3,
-    "reach": 3,
+    "views": 5,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 745
+    "ig_reels_avg_watch_time": 4632
    },
    "yt": {
     "views": 0,
@@ -1353,13 +1353,13 @@
    "style": "record",
    "ytDay": "2026-12-26",
    "ig": {
-    "views": 4,
-    "reach": 3,
+    "views": 5,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1536
+    "ig_reels_avg_watch_time": 1750
    },
    "yt": {
     "views": 0,
@@ -1383,13 +1383,13 @@
    "style": "versus",
    "ytDay": "2026-12-26",
    "ig": {
-    "views": 15,
-    "reach": 14,
+    "views": 16,
+    "reach": 15,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2084
+    "ig_reels_avg_watch_time": 2621
    },
    "yt": {
     "views": 1,
@@ -1762,7 +1762,7 @@
    "style": "reveal",
    "bsky": true,
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1896,7 +1896,7 @@
    "style": "reveal",
    "bsky": true,
    "yt": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3105,7 +3105,7 @@
    ],
    "ask": "Which delivery truck should go next?",
    "yt": {
-    "views": 20,
+    "views": 21,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3703,7 +3703,7 @@
    "style": "stakes",
    "bsky": true,
    "yt": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -5095,7 +5095,7 @@
     "ig_reels_avg_watch_time": 467
    },
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -5628,7 +5628,7 @@
     "ig_reels_avg_watch_time": 1493
    },
    "yt": {
-    "views": 6,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -6428,7 +6428,7 @@
     "ig_reels_avg_watch_time": 1897
    },
    "yt": {
-    "views": 19,
+    "views": 20,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
