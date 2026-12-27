@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T04:21:10.271Z",
+ "updated": "2026-12-27T06:28:42.265Z",
  "networks": {
   "youtube": {
    "ok": true,
@@ -10,7 +10,7 @@
    "posts": 337,
    "week": {
     "posts": 254,
-    "views": 1357,
+    "views": 1372,
     "likes": 1,
     "comments": 0
    }
@@ -190,6 +190,14 @@
   },
   {
    "day": "2026-12-26",
+   "youtube": 1,
+   "instagram": 2,
+   "facebook": 1,
+   "bluesky": 22,
+   "mastodon": 6
+  },
+  {
+   "day": "2026-12-27",
    "youtube": 1,
    "instagram": 2,
    "facebook": 1,
