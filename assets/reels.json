@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:48:12.315Z",
+ "updated": "2026-12-27T01:02:41.147Z",
  "reels": [
   {
    "key": "753950855ab2-q",
@@ -74,13 +74,13 @@
    ],
    "style": "stakes",
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 4,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2635
+    "ig_reels_avg_watch_time": 2618
    },
    "yt": {
     "views": 0,
@@ -104,13 +104,13 @@
    "style": "question",
    "bsky": true,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 735
+    "ig_reels_avg_watch_time": 1280
    },
    "yt": {
     "views": 0,
@@ -312,7 +312,7 @@
    "style": "reveal",
    "bsky": true,
    "yt": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -515,7 +515,7 @@
     "ig_reels_avg_watch_time": 3102
    },
    "yt": {
-    "views": 6,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -658,7 +658,7 @@
     "ig_reels_avg_watch_time": 3322
    },
    "yt": {
-    "views": 12,
+    "views": 13,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -840,7 +840,7 @@
     "ig_reels_avg_watch_time": 803
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1090,7 +1090,7 @@
    "bsky": true,
    "ytDay": "2026-12-26",
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1196,13 +1196,13 @@
    "bsky": true,
    "ytDay": "2026-12-26",
    "ig": {
-    "views": 5,
-    "reach": 4,
+    "views": 6,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2952
+    "ig_reels_avg_watch_time": 2467
    },
    "yt": {
     "views": 0,
@@ -1383,13 +1383,13 @@
    "style": "versus",
    "ytDay": "2026-12-26",
    "ig": {
-    "views": 16,
-    "reach": 15,
+    "views": 17,
+    "reach": 16,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2621
+    "ig_reels_avg_watch_time": 2487
    },
    "yt": {
     "views": 1,
@@ -3703,7 +3703,7 @@
    "style": "stakes",
    "bsky": true,
    "yt": {
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -7359,7 +7359,7 @@
     "ig_reels_avg_watch_time": 2099
    },
    "yt": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"

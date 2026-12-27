@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-26T21:56:10.964Z",
- "sessions": 947,
- "multiPage": 17,
- "newVisitors": 926,
- "returning": 22,
+ "updated": "2026-12-27T02:12:02.741Z",
+ "sessions": 960,
+ "multiPage": 18,
+ "newVisitors": 936,
+ "returning": 25,
  "device": {
-  "mobile": 160,
-  "desktop": 789
+  "mobile": 162,
+  "desktop": 801
  },
  "sources": {
   "facebook": 22,
   "instagram": 0,
-  "bluesky": 152,
-  "mastodon": 85,
+  "bluesky": 153,
+  "mastodon": 89,
   "google": 9,
   "bing": 0,
   "duckduckgo": 0,
@@ -24,19 +24,19 @@
   "shares": 5,
   "ads": 0,
   "email": 0,
-  "direct": 105,
-  "other": 149
+  "direct": 112,
+  "other": 150
  },
  "hours": [
   22,
-  29,
-  23,
+  30,
+  26,
   24,
   36,
   27,
-  33,
-  64,
-  61,
+  35,
+  66,
+  63,
   50,
   69,
   55,
@@ -45,8 +45,8 @@
   63,
   61,
   78,
-  64,
-  50,
+  66,
+  51,
   37,
   41,
   50,
@@ -54,24 +54,24 @@
   27
  ],
  "weekdays": [
-  88,
+  98,
   131,
   163,
   151,
   137,
   156,
-  179
+  183
  ],
  "depth": {
-  "25": 118,
-  "50": 114,
-  "75": 87,
-  "100": 63
+  "25": 124,
+  "50": 120,
+  "75": 91,
+  "100": 65
  },
  "dwell": {
   "0-10": 51,
-  "10-30": 46,
-  "30-60": 12,
+  "10-30": 47,
+  "30-60": 13,
   "60-120": 3,
   "120+": 0
  },
@@ -80,15 +80,15 @@
   "Energy": {
    "seen": 42,
    "clicked": 0,
-   "reads": 337,
-   "engaged": 6,
+   "reads": 344,
+   "engaged": 7,
    "rate": 0,
    "engagedShare": 2
   },
   "Transport": {
    "seen": 22,
    "clicked": 0,
-   "reads": 288,
+   "reads": 292,
    "engaged": 7,
    "rate": 0,
    "engagedShare": 2
@@ -104,7 +104,7 @@
   "Nature": {
    "seen": 14,
    "clicked": 0,
-   "reads": 63,
+   "reads": 64,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -112,7 +112,7 @@
   "Policy": {
    "seen": 9,
    "clicked": 0,
-   "reads": 99,
+   "reads": 100,
    "engaged": 1,
    "rate": 0,
    "engagedShare": 1
@@ -128,7 +128,7 @@
   "Science": {
    "seen": 12,
    "clicked": 0,
-   "reads": 63,
+   "reads": 64,
    "engaged": 1,
    "rate": 0,
    "engagedShare": 2

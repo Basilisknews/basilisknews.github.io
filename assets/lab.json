@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T00:00:28.012Z",
+ "updated": "2026-12-27T01:45:00.528Z",
  "platforms": {
   "bluesky": {
-   "posts": 154,
-   "scored": 109,
+   "posts": 157,
+   "scored": 115,
    "avg": 3.1,
    "dims": {
     "hook": [
@@ -24,13 +24,13 @@
      },
      {
       "arm": "stakes",
-      "n": 9,
+      "n": 10,
       "avg": 2.2
      },
      {
       "arm": "headline",
-      "n": 75,
-      "avg": 3.7
+      "n": 80,
+      "avg": 3.8
      },
      {
       "arm": "question",
@@ -41,7 +41,7 @@
     "tags": [
      {
       "arm": "max",
-      "n": 91,
+      "n": 97,
       "avg": 3.6
      }
     ],
@@ -53,33 +53,33 @@
      },
      {
       "arm": "arrow",
-      "n": 88,
+      "n": 94,
       "avg": 3.3
      }
     ],
     "look": [
      {
       "arm": "dark",
-      "n": 37,
+      "n": 42,
       "avg": 4
      },
      {
       "arm": "bright",
-      "n": 54,
+      "n": 55,
       "avg": 3.3
      }
     ],
     "format": [
      {
       "arm": "link",
-      "n": 36,
+      "n": 41,
       "avg": 3.1
      }
     ],
     "slot": [
      {
       "arm": "morning",
-      "n": 19,
+      "n": 20,
       "avg": 2.5
      },
      {
@@ -89,7 +89,7 @@
      },
      {
       "arm": "evening",
-      "n": 40,
+      "n": 45,
       "avg": 3.6
      },
      {
@@ -136,7 +136,7 @@
    ]
   },
   "mastodon": {
-   "posts": 125,
+   "posts": 128,
    "scored": 104,
    "avg": 2,
    "dims": {
