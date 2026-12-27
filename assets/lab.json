@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T15:55:04.553Z",
+ "updated": "2026-12-27T17:25:00.627Z",
  "platforms": {
   "bluesky": {
-   "posts": 157,
-   "scored": 115,
+   "posts": 163,
+   "scored": 127,
    "avg": 3.1,
    "dims": {
     "hook": [
@@ -14,7 +14,7 @@
      },
      {
       "arm": "curiosity",
-      "n": 10,
+      "n": 11,
       "avg": 1.9
      },
      {
@@ -24,12 +24,12 @@
      },
      {
       "arm": "stakes",
-      "n": 10,
-      "avg": 2.2
+      "n": 13,
+      "avg": 2.1
      },
      {
       "arm": "headline",
-      "n": 80,
+      "n": 88,
       "avg": 3.8
      },
      {
@@ -41,45 +41,45 @@
     "tags": [
      {
       "arm": "max",
-      "n": 97,
-      "avg": 3.6
+      "n": 109,
+      "avg": 3.5
      }
     ],
     "cta": [
      {
       "arm": "none",
-      "n": 21,
-      "avg": 2.1
+      "n": 23,
+      "avg": 2.4
      },
      {
       "arm": "arrow",
-      "n": 94,
+      "n": 104,
       "avg": 3.3
      }
     ],
     "look": [
      {
       "arm": "dark",
-      "n": 42,
+      "n": 48,
       "avg": 4
      },
      {
       "arm": "bright",
-      "n": 55,
-      "avg": 3.3
+      "n": 61,
+      "avg": 3.1
      }
     ],
     "format": [
      {
       "arm": "link",
-      "n": 41,
-      "avg": 3.1
+      "n": 50,
+      "avg": 3.2
      }
     ],
     "slot": [
      {
       "arm": "morning",
-      "n": 20,
+      "n": 22,
       "avg": 2.5
      },
      {
@@ -89,13 +89,13 @@
      },
      {
       "arm": "evening",
-      "n": 45,
-      "avg": 3.6
+      "n": 50,
+      "avg": 3.8
      },
      {
       "arm": "late",
-      "n": 34,
-      "avg": 3.1
+      "n": 39,
+      "avg": 2.8
      }
     ]
    },
@@ -136,9 +136,9 @@
    ]
   },
   "mastodon": {
-   "posts": 128,
-   "scored": 104,
-   "avg": 2,
+   "posts": 133,
+   "scored": 110,
+   "avg": 2.2,
    "dims": {
     "lead": [
      {
@@ -148,8 +148,8 @@
      },
      {
       "arm": "hook",
-      "n": 65,
-      "avg": 2
+      "n": 71,
+      "avg": 2.2
      },
      {
       "arm": "number",
@@ -165,8 +165,8 @@
     "body": [
      {
       "arm": "short",
-      "n": 77,
-      "avg": 2.3
+      "n": 83,
+      "avg": 2.5
      },
      {
       "arm": "full",
@@ -177,8 +177,8 @@
     "tags": [
      {
       "arm": "max",
-      "n": 86,
-      "avg": 2.2
+      "n": 92,
+      "avg": 2.3
      }
     ],
     "slot": [
@@ -194,8 +194,8 @@
      },
      {
       "arm": "evening",
-      "n": 44,
-      "avg": 2.8
+      "n": 50,
+      "avg": 2.9
      },
      {
       "arm": "late",
@@ -226,12 +226,12 @@
      }
     },
     {
-     "headline": "New England offshore wind stalls, and states look to Canada for help",
-     "score": 13,
+     "headline": "B.C. First Nations conservation deals in limbo as staking pause ends",
+     "score": 14,
      "arms": {
-      "lead": "headline",
+      "lead": "hook",
       "body": "short",
-      "tags": 7,
+      "tags": "max",
       "slot": "evening"
      }
     }
