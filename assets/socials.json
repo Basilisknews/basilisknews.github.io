@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:21:54.845Z",
+ "updated": "2026-12-28T08:28:47.331Z",
  "networks": {
   "youtube": {
    "ok": true,
@@ -10,7 +10,7 @@
    "posts": 365,
    "week": {
     "posts": 265,
-    "views": 1267,
+    "views": 1273,
     "likes": 0,
     "comments": 0
    }
@@ -26,8 +26,8 @@
     "posts": 211,
     "likes": 2,
     "comments": 1,
-    "reach": 1107,
-    "views": 1283,
+    "reach": 1088,
+    "views": 1258,
     "profileViews": 3
    }
   },
