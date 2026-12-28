@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:01:23.408Z",
+ "updated": "2026-12-28T03:01:24.589Z",
  "reels": [
   {
    "key": "be275d306afa-q",
@@ -86,7 +86,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 5,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -116,7 +116,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -146,7 +146,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 7,
+    "views": 16,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -176,7 +176,7 @@
     "ig_reels_avg_watch_time": 1336
    },
    "yt": {
-    "views": 11,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -237,7 +237,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 6,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -259,16 +259,16 @@
    "bsky": true,
    "igTags": 5,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 3,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1274
    },
    "yt": {
-    "views": 3,
+    "views": 14,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -321,13 +321,13 @@
    "bsky": true,
    "igTags": 5,
    "ig": {
-    "views": 3,
-    "reach": 3,
+    "views": 4,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2410
+    "ig_reels_avg_watch_time": 1930
    },
    "yt": {
     "views": 0,
@@ -538,13 +538,13 @@
    "bsky": true,
    "igTags": 5,
    "ig": {
-    "views": 12,
-    "reach": 12,
+    "views": 13,
+    "reach": 13,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2029
+    "ig_reels_avg_watch_time": 2109
    },
    "yt": {
     "views": 0,
@@ -725,13 +725,13 @@
    "igTags": 3,
    "tracker": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 940
    },
    "yt": {
     "views": 0,
@@ -764,6 +764,38 @@
     "shares": 0,
     "saved": 0,
     "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "t-battery-built-3-q",
+   "day": "2026-12-27",
+   "headline": "Battery storage projects: 3 switched on marked built on our battery tracker",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Big battery promises are everywhere. Who is delivering?",
+   "lines": [
+    "Lots planned.",
+    "Lots approved.",
+    "Actually built?"
+   ],
+   "ask": "More or fewer than you guessed?",
+   "bsky": true,
+   "igTags": 3,
+   "tracker": true,
+   "ig": {
+    "views": 2,
+    "reach": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 627
    },
    "yt": {
     "views": 0,
@@ -4214,7 +4246,7 @@
    ],
    "style": "versus",
    "yt": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -5368,7 +5400,7 @@
     "ig_reels_avg_watch_time": 1242
    },
    "yt": {
-    "views": 14,
+    "views": 15,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -7804,7 +7836,7 @@
     "ig_reels_avg_watch_time": 1904
    },
    "yt": {
-    "views": 39,
+    "views": 40,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
