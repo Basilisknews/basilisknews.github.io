@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:31:54.599Z",
+ "updated": "2026-12-28T22:46:40.279Z",
  "reels": [
   {
    "key": "22385c5d3e15-q",
@@ -55,7 +55,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 9,
+    "views": 10,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -97,7 +97,7 @@
    "ask": "Would you drive one?",
    "igTags": 3,
    "yt": {
-    "views": 20,
+    "views": 24,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -201,7 +201,7 @@
    "bsky": true,
    "igTags": 5,
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -222,7 +222,7 @@
    "style": "question",
    "igTags": 5,
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -244,13 +244,13 @@
    "bsky": true,
    "igTags": 5,
    "ig": {
-    "views": 3,
-    "reach": 3,
+    "views": 5,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 572
+    "ig_reels_avg_watch_time": 704
    },
    "yt": {
     "views": 1,
@@ -283,7 +283,7 @@
     "ig_reels_avg_watch_time": 1117
    },
    "yt": {
-    "views": 36,
+    "views": 54,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -421,7 +421,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -506,6 +506,111 @@
    "ask": "Should your state allow it?",
    "bsky": true,
    "igTags": 5
+  },
+  {
+   "key": "1495a2d18360-q",
+   "day": "2026-12-28",
+   "headline": "Canadian researchers turn old solar cells, plastic into battery parts",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you trust a battery made from garbage? Canadians made parts for one.",
+   "lines": [
+    "Dead solar cells.",
+    "Waste plastic.",
+    "Print it."
+   ],
+   "ask": "Would you use a battery made from waste?",
+   "bsky": true,
+   "igTags": 5
+  },
+  {
+   "key": "20e5d05a4a4a-q",
+   "day": "2026-12-28",
+   "headline": "Cheaper home solar could cut power bills by $6B a year in 7 states",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Is paperwork keeping solar off your roof? A study did the math.",
+   "lines": [
+    "Simpler permits.",
+    "More rooftops.",
+    "Lower bills."
+   ],
+   "ask": "Would you go solar if it cost less?",
+   "bsky": true,
+   "igTags": 3
+  },
+  {
+   "key": "90c7ec278948-f",
+   "day": "2026-12-28",
+   "headline": "Kyrgyzstan village builds ice towers as its glaciers melt",
+   "kind": "film",
+   "opening": "sentence",
+   "hook": "This village builds giant towers of ice. The reason is melting above them.",
+   "lines": [
+    "A village in Kyrgyzstan is building giant towers of ice.",
+    "The idea is water.",
+    "The country's glaciers are melting.",
+    "So in winter, they freeze the runoff into towers, to have more water when they need it most."
+   ],
+   "ask": "Genius, or not enough?",
+   "bsky": true,
+   "igTags": 5,
+   "arms": {
+    "open": "title",
+    "voice": "af_heart",
+    "pace": "1.12",
+    "ending": "ask",
+    "tags": "story",
+    "ytTags": "15"
+   },
+   "topic": "nature",
+   "ig": {
+    "views": 9,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "80f8cc8377ba-q",
+   "day": "2026-12-28",
+   "headline": "Utah rancher leases 1,100 acres for solar, says nothing pays better",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you trade cattle land for solar panels? This rancher did.",
+   "lines": [
+    "Utah.",
+    "A family ranch.",
+    "How much land?"
+   ],
+   "ask": "Would you lease your land for solar?",
+   "bsky": true,
+   "igTags": 3
+  },
+  {
+   "key": "dd9e7c54df77",
+   "day": "2026-12-28",
+   "headline": "Plug-in solar: 10 U.S. states now have rules, 36 saw bills in 2026",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Solar you can plug in just went mainstream. How many states?",
+   "lines": [
+    "Small panels.",
+    "New state rules.",
+    "And more coming."
+   ],
+   "style": "question",
+   "bsky": true,
+   "igTags": 3
   },
   {
    "key": "be275d306afa-q",
@@ -652,7 +757,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 15,
+    "views": 16,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -704,12 +809,12 @@
    "igTags": 3,
    "ig": {
     "views": 9,
-    "reach": 8,
+    "reach": 10,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 769
+    "ig_reels_avg_watch_time": 740
    },
    "yt": {
     "views": 4,
@@ -858,13 +963,13 @@
    "bsky": true,
    "igTags": 3,
    "ig": {
-    "views": 4,
-    "reach": 2,
+    "views": 5,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 691
+    "ig_reels_avg_watch_time": 666
    },
    "yt": {
     "views": 0,
@@ -983,7 +1088,7 @@
    "igTags": 3,
    "ig": {
     "views": 4,
-    "reach": 3,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -1208,7 +1313,7 @@
     "ig_reels_avg_watch_time": 728
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1856,7 +1961,7 @@
     "ig_reels_avg_watch_time": 3102
    },
    "yt": {
-    "views": 9,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4553,7 +4658,7 @@
     "ig_reels_avg_watch_time": 1181
    },
    "yt": {
-    "views": 38,
+    "views": 39,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -5175,7 +5280,7 @@
     "ig_reels_avg_watch_time": 868
    },
    "yt": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -5938,7 +6043,7 @@
     "ig_reels_avg_watch_time": 1242
    },
    "yt": {
-    "views": 15,
+    "views": 16,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -6643,7 +6748,7 @@
     "ig_reels_avg_watch_time": 2512
    },
    "yt": {
-    "views": 4,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"

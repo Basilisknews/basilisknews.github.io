@@ -1,76 +1,76 @@
 {
- "updated": "2026-12-28T18:43:10.398Z",
- "sessions": 1132,
+ "updated": "2026-12-28T23:22:52.493Z",
+ "sessions": 1165,
  "multiPage": 22,
- "newVisitors": 1103,
+ "newVisitors": 1134,
  "returning": 30,
  "device": {
-  "mobile": 208,
-  "desktop": 926
+  "mobile": 220,
+  "desktop": 947
  },
  "sources": {
   "facebook": 22,
   "instagram": 0,
-  "bluesky": 188,
-  "mastodon": 108,
+  "bluesky": 189,
+  "mastodon": 109,
   "google": 9,
   "bing": 1,
   "duckduckgo": 0,
   "x": 0,
   "reddit": 0,
   "linkedin": 0,
-  "youtube": 502,
+  "youtube": 505,
   "groups": 0,
   "shares": 5,
   "ads": 0,
   "email": 0,
-  "direct": 172,
-  "other": 166
+  "direct": 198,
+  "other": 168
  },
  "hours": [
   30,
   37,
-  34,
-  26,
-  45,
-  29,
-  48,
-  83,
+  35,
+  31,
+  50,
+  36,
+  53,
+  85,
   76,
   59,
   76,
-  64,
-  94,
+  66,
+  95,
   84,
-  72,
+  73,
   64,
-  85,
-  72,
+  86,
+  74,
   60,
-  41,
+  42,
   45,
   54,
   29,
-  33
+  34
  ],
  "weekdays": [
   165,
-  226,
-  178,
+  234,
+  203,
   151,
   137,
   156,
   187
  ],
  "depth": {
-  "25": 156,
-  "50": 144,
-  "75": 107,
-  "100": 76
+  "25": 159,
+  "50": 147,
+  "75": 109,
+  "100": 77
  },
  "dwell": {
   "0-10": 61,
-  "10-30": 64,
+  "10-30": 65,
   "30-60": 14,
   "60-120": 5,
   "120+": 1
@@ -80,7 +80,7 @@
   "Energy": {
    "seen": 42,
    "clicked": 0,
-   "reads": 406,
+   "reads": 415,
    "engaged": 8,
    "rate": 0,
    "engagedShare": 2
@@ -104,7 +104,7 @@
   "Nature": {
    "seen": 14,
    "clicked": 0,
-   "reads": 74,
+   "reads": 78,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -112,7 +112,7 @@
   "Policy": {
    "seen": 9,
    "clicked": 0,
-   "reads": 119,
+   "reads": 120,
    "engaged": 1,
    "rate": 0,
    "engagedShare": 1
@@ -128,7 +128,7 @@
   "Science": {
    "seen": 12,
    "clicked": 0,
-   "reads": 75,
+   "reads": 80,
    "engaged": 1,
    "rate": 0,
    "engagedShare": 1
@@ -181,7 +181,7 @@
  "bestHours": [
   12,
   16,
-  13
+  7
  ],
  "topStories": [],
  "bottomStories": []
