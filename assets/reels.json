@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:04:12.376Z",
+ "updated": "2026-12-28T18:06:12.306Z",
  "reels": [
   {
    "key": "22385c5d3e15-q",
@@ -25,7 +25,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 8,
+    "views": 19,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -76,7 +76,7 @@
    "ask": "Would you go electric for the family car?",
    "igTags": 3,
    "yt": {
-    "views": 5,
+    "views": 10,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -127,7 +127,7 @@
     "ig_reels_avg_watch_time": 1141
    },
    "yt": {
-    "views": 16,
+    "views": 25,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -157,7 +157,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -245,12 +245,12 @@
    "igTags": 5,
    "ig": {
     "views": 2,
-    "reach": 1,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 546
+    "ig_reels_avg_watch_time": 630
    },
    "yt": {
     "views": 1,
@@ -274,13 +274,13 @@
    "style": "question",
    "igTags": 5,
    "ig": {
-    "views": 3,
-    "reach": 3,
+    "views": 4,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1327
+    "ig_reels_avg_watch_time": 1117
    },
    "yt": {
     "views": 11,
@@ -327,16 +327,16 @@
    "bsky": true,
    "igTags": 3,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 461
    },
    "yt": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -380,13 +380,13 @@
    "igTags": 3,
    "tracker": true,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 528
    },
    "yt": {
     "views": 0,
@@ -428,6 +428,70 @@
    }
   },
   {
+   "key": "t-us-built-10-q",
+   "day": "2026-12-28",
+   "headline": "10 projects on our U.S. clean energy tracker are built or switched on",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Is America still building clean energy? We kept a list.",
+   "lines": [
+    "Solar.",
+    "Batteries.",
+    "Charging."
+   ],
+   "ask": "More than you expected?",
+   "igTags": 3,
+   "tracker": true
+  },
+  {
+   "key": "22385c5d3e15-f",
+   "day": "2026-12-28",
+   "headline": "Mammoth Solar in Indiana adds 2 million panels, reaching 1.3 GW",
+   "kind": "film",
+   "opening": "sentence",
+   "hook": "One Indiana solar farm just added 2 million panels. Its name fits.",
+   "lines": [
+    "One solar farm in Indiana just added 2 million panels.",
+    "Yes, million.",
+    "The site is called Mammoth.",
+    "It's now one of the largest solar farms in America."
+   ],
+   "ask": "Would you live beside it?",
+   "bsky": true,
+   "igTags": 5,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "t-canada-all-13-q",
+   "day": "2026-12-28",
+   "headline": "13 entries on our Canada clean energy tracker",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "People say Canada can't build. So we started counting.",
+   "lines": [
+    "Rail lines.",
+    "Power grids.",
+    "Clean energy."
+   ],
+   "ask": "What should Canada build next?",
+   "igTags": 3,
+   "tracker": true
+  },
+  {
    "key": "be275d306afa-q",
    "day": "2026-12-27",
    "headline": "FPL inaugurates 800 MWh battery storage project in Florida",
@@ -442,13 +506,13 @@
    "ask": "Should your city build one?",
    "igTags": 5,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1146
+    "ig_reels_avg_watch_time": 864
    },
    "yt": {
     "views": 11,
@@ -542,7 +606,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 5,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -880,7 +944,7 @@
     "ig_reels_avg_watch_time": 611
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1035,7 +1099,7 @@
     "ig_reels_avg_watch_time": 553
    },
    "yt": {
-    "views": 1,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1859,7 +1923,7 @@
     "ig_reels_avg_watch_time": 1404
    },
    "yt": {
-    "views": 41,
+    "views": 40,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2435,7 +2499,7 @@
     "ig_reels_avg_watch_time": 2068
    },
    "yt": {
-    "views": 2,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3064,7 +3128,7 @@
    "style": "record",
    "bsky": true,
    "yt": {
-    "views": 22,
+    "views": 23,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -7336,7 +7400,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 14,
+    "views": 15,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
