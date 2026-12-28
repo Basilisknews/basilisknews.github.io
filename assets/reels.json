@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:19:16.940Z",
+ "updated": "2026-12-27T22:47:33.432Z",
  "reels": [
   {
    "key": "be275d306afa-q",
@@ -25,7 +25,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 8,
+    "views": 11,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -48,15 +48,15 @@
    "igTags": 5,
    "ig": {
     "views": 2,
-    "reach": 1,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 757
+    "ig_reels_avg_watch_time": 680
    },
    "yt": {
-    "views": 1,
+    "views": 15,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -86,7 +86,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -116,7 +116,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -136,6 +136,562 @@
    ],
    "ask": "Should every solar farm do this?",
    "igTags": 3,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "df51dbd4e93c",
+   "day": "2026-12-27",
+   "headline": "CATL publishes seven solid-state battery patent applications",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "A battery giant just showed its hand. The race is on.",
+   "lines": [
+    "Solid-state cells.",
+    "New patent filings.",
+    "Count them."
+   ],
+   "style": "reveal",
+   "igTags": 3,
+   "ig": {
+    "views": 1,
+    "reach": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 1336
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "953b11e2c176",
+   "day": "2026-12-27",
+   "headline": "U.S. aims for 5 GW of extra nuclear power from existing plants",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "More nuclear power. Zero new plants. How?",
+   "lines": [
+    "Same reactors.",
+    "Better parts.",
+    "More power."
+   ],
+   "style": "reveal",
+   "igTags": 3,
+   "ig": {
+    "views": 2,
+    "reach": 2,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 736
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "bb77a8a23ffd",
+   "day": "2026-12-27",
+   "headline": "PJM grid falls 16 GW short of its reliability target",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "America's biggest power grid just came up short. By how much?",
+   "lines": [
+    "Prices hit the cap.",
+    "Again.",
+    "The gap?"
+   ],
+   "style": "stakes",
+   "bsky": true,
+   "igTags": 3,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "8c1686b161e9",
+   "day": "2026-12-27",
+   "headline": "Canada funds five energy modelling projects with $3M",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Canada is paying to see the future. Of its power grid.",
+   "lines": [
+    "Five projects.",
+    "Computer models.",
+    "One question."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "igTags": 5,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 3,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "01033f7f9da2",
+   "day": "2026-12-27",
+   "headline": "U.S. energy storage sets another quarterly record in Q3 2026",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "U.S. batteries just had their best quarter ever. What's next?",
+   "lines": [
+    "Another record.",
+    "Then more.",
+    "Every year."
+   ],
+   "style": "record",
+   "bsky": true,
+   "igTags": 5,
+   "ig": {
+    "views": 8,
+    "reach": 5,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 1409
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "0054080de628",
+   "day": "2026-12-27",
+   "headline": "New York sues Trump administration over $1.22B offshore wind buyback",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "New York is suing Washington. Over a wind farm that won't exist.",
+   "lines": [
+    "Offshore wind.",
+    "A deal to cancel it.",
+    "The price?"
+   ],
+   "style": "stakes",
+   "bsky": true,
+   "igTags": 5,
+   "ig": {
+    "views": 1,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "ff2de3dbf674",
+   "day": "2026-12-27",
+   "headline": "B.C. plans $400 million for wildfire planes as fire seasons worsen",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "B.C. is buying firefighting planes. The price? Big.",
+   "lines": [
+    "430 homes lost.",
+    "Longer fire seasons.",
+    "A new plan."
+   ],
+   "style": "stakes",
+   "bsky": true,
+   "igTags": 3,
+   "ig": {
+    "views": 2,
+    "reach": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 751
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "808376d1b790-q",
+   "day": "2026-12-27",
+   "headline": "Report: Texas clean energy projects worth $75 billion to the state",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you lease your land for solar? In Texas it pays big.",
+   "lines": [
+    "Private land.",
+    "Wind turbines.",
+    "Lifetime checks."
+   ],
+   "ask": "Would you lease yours?",
+   "bsky": true,
+   "igTags": 3,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "929b3fca3fc3",
+   "day": "2026-12-27",
+   "headline": "Everett, Massachusetts deal clears 700 MW battery on old oil terminal",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "An old oil terminal is becoming a battery. Guess the deal.",
+   "lines": [
+    "Everett, Massachusetts.",
+    "100 years of oil.",
+    "Now power storage."
+   ],
+   "style": "versus",
+   "bsky": true,
+   "igTags": 3,
+   "ig": {
+    "views": 1,
+    "reach": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 4565
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "e63ed98f311a-q",
+   "day": "2026-12-27",
+   "headline": "Neoline wind-powered cargo ship reports 70% fuel savings",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you buy goods shipped by sail? This ship is real.",
+   "lines": [
+    "Wind-powered.",
+    "Full of cargo.",
+    "A real trade ship."
+   ],
+   "ask": "Worth a slower trip?",
+   "bsky": true,
+   "igTags": 3,
+   "ig": {
+    "views": 1,
+    "reach": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 476
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "6d0177e5cbc8-q",
+   "day": "2026-12-27",
+   "headline": "Poland's PGE and Ocean Winds plan 1.3 GW Baltica 9+ offshore wind",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Could Canada's coasts do this? Poland is planning it.",
+   "lines": [
+    "Cold Baltic waters.",
+    "Two companies.",
+    "One huge site."
+   ],
+   "ask": "Should Canada build offshore wind?",
+   "bsky": true,
+   "igTags": 3,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "df51dbd4e93c-q",
+   "day": "2026-12-27",
+   "headline": "CATL publishes seven solid-state battery patent applications",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you wait for a better EV battery? CATL is working on it.",
+   "lines": [
+    "No liquid inside.",
+    "New designs.",
+    "Fresh filings."
+   ],
+   "ask": "Buy now or wait?",
+   "bsky": true,
+   "igTags": 5,
+   "ig": {
+    "views": 5,
+    "reach": 4,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 2895
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "953b11e2c176-q",
+   "day": "2026-12-27",
+   "headline": "U.S. aims for 5 GW of extra nuclear power from existing plants",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Squeeze old reactors for more power? The U.S. has a target.",
+   "lines": [
+    "No new plants.",
+    "Just upgrades.",
+    "The goal?"
+   ],
+   "ask": "Good idea or risky?",
+   "bsky": true,
+   "igTags": 5,
+   "ig": {
+    "views": 2,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 898
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "bb77a8a23ffd-q",
+   "day": "2026-12-27",
+   "headline": "PJM grid falls 16 GW short of its reliability target",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Will the lights stay on? America's biggest grid just missed its target.",
+   "lines": [
+    "Prices hit a cap.",
+    "Supply is down.",
+    "The shortfall?"
+   ],
+   "ask": "Who should fix this?",
+   "bsky": true,
+   "igTags": 5,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "e00d7729733a-q",
+   "day": "2026-12-27",
+   "headline": "Rehlko's UK battery storage push nears 1 GWh",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Is your grid ready for a shock? The UK is stacking batteries.",
+   "lines": [
+    "Britain.",
+    "Rows of batteries.",
+    "Ready for turmoil."
+   ],
+   "ask": "More batteries where you live?",
+   "bsky": true,
+   "igTags": 3,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "fe734e38220b-q",
+   "day": "2026-12-27",
+   "headline": "Two Ontario bills could make small solar systems more affordable",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you put solar on your balcony? Ontario might let you.",
+   "lines": [
+    "Ontario.",
+    "Smaller panels.",
+    "Smaller bills."
+   ],
+   "ask": "Would you plug one in?",
+   "bsky": true,
+   "igTags": 5,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "ff2de3dbf674-q",
+   "day": "2026-12-27",
+   "headline": "B.C. plans $400 million for wildfire planes as fire seasons worsen",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Planes or prevention? B.C. just picked planes.",
+   "lines": [
+    "Burned homes.",
+    "Worse summers.",
+    "A huge order."
+   ],
+   "ask": "Planes or prevention?",
+   "bsky": true,
+   "igTags": 5,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "929b3fca3fc3-q",
+   "day": "2026-12-27",
+   "headline": "Everett, Massachusetts deal clears 700 MW battery on old oil terminal",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Oil tanks or batteries? This Massachusetts city just chose.",
+   "lines": [
+    "A century of oil.",
+    "Right by Boston.",
+    "Batteries next."
+   ],
+   "ask": "Would you want this swap in your town?",
+   "bsky": true,
+   "igTags": 5,
    "ig": {
     "views": 0,
     "reach": 0,
@@ -433,13 +989,13 @@
    ],
    "ask": "Security issue or not?",
    "ig": {
-    "views": 4,
+    "views": 5,
     "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1118
+    "ig_reels_avg_watch_time": 1358
    },
    "yt": {
     "views": 1,
@@ -749,7 +1305,7 @@
     "ig_reels_avg_watch_time": 1404
    },
    "yt": {
-    "views": 40,
+    "views": 41,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1543,7 +2099,7 @@
     "ig_reels_avg_watch_time": 2487
    },
    "yt": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -5394,7 +5950,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 6,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -5898,7 +6454,7 @@
     "ig_reels_avg_watch_time": 3135
    },
    "yt": {
-    "views": 7,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public"

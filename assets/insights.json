@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-27T19:39:55.700Z",
- "sessions": 1004,
+ "updated": "2026-12-27T23:55:50.742Z",
+ "sessions": 1047,
  "multiPage": 19,
- "newVisitors": 980,
- "returning": 25,
+ "newVisitors": 1023,
+ "returning": 26,
  "device": {
-  "mobile": 164,
-  "desktop": 843
+  "mobile": 175,
+  "desktop": 874
  },
  "sources": {
   "facebook": 22,
   "instagram": 0,
-  "bluesky": 158,
+  "bluesky": 173,
   "mastodon": 92,
   "google": 9,
   "bing": 0,
@@ -19,43 +19,43 @@
   "x": 0,
   "reddit": 0,
   "linkedin": 0,
-  "youtube": 463,
+  "youtube": 485,
   "groups": 0,
   "shares": 5,
   "ads": 0,
   "email": 0,
-  "direct": 129,
+  "direct": 136,
   "other": 164
  },
  "hours": [
   24,
   31,
   30,
-  25,
-  40,
+  26,
+  42,
   27,
-  36,
-  66,
-  65,
-  51,
-  70,
-  57,
-  86,
-  80,
-  64,
-  61,
-  80,
+  41,
+  75,
   68,
-  52,
+  57,
+  71,
+  57,
+  92,
+  82,
+  68,
+  63,
+  82,
+  69,
+  53,
   39,
   41,
-  52,
-  25,
+  54,
+  27,
   30
  ],
  "weekdays": [
-  132,
-  139,
+  150,
+  166,
   163,
   151,
   137,
@@ -63,24 +63,24 @@
   187
  ],
  "depth": {
-  "25": 125,
-  "50": 120,
-  "75": 91,
-  "100": 65
+  "25": 139,
+  "50": 130,
+  "75": 99,
+  "100": 70
  },
  "dwell": {
-  "0-10": 52,
-  "10-30": 49,
-  "30-60": 13,
+  "0-10": 53,
+  "10-30": 54,
+  "30-60": 14,
   "60-120": 3,
-  "120+": 0
+  "120+": 1
  },
  "nextStory": 0,
  "topics": {
   "Energy": {
    "seen": 42,
    "clicked": 0,
-   "reads": 359,
+   "reads": 373,
    "engaged": 7,
    "rate": 0,
    "engagedShare": 2
@@ -88,10 +88,10 @@
   "Transport": {
    "seen": 22,
    "clicked": 0,
-   "reads": 300,
-   "engaged": 7,
+   "reads": 317,
+   "engaged": 9,
    "rate": 0,
-   "engagedShare": 2
+   "engagedShare": 3
   },
   "Cities": {
    "seen": 14,
@@ -104,7 +104,7 @@
   "Nature": {
    "seen": 14,
    "clicked": 0,
-   "reads": 65,
+   "reads": 70,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -112,7 +112,7 @@
   "Policy": {
    "seen": 9,
    "clicked": 0,
-   "reads": 104,
+   "reads": 109,
    "engaged": 1,
    "rate": 0,
    "engagedShare": 1
@@ -120,7 +120,7 @@
   "Business": {
    "seen": 13,
    "clicked": 0,
-   "reads": 95,
+   "reads": 96,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
