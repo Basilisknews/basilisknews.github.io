@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:47:33.432Z",
+ "updated": "2026-12-28T01:01:23.408Z",
  "reels": [
   {
    "key": "be275d306afa-q",
@@ -16,13 +16,13 @@
    "ask": "Should your city build one?",
    "igTags": 5,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1146
    },
    "yt": {
     "views": 11,
@@ -146,7 +146,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -176,7 +176,7 @@
     "ig_reels_avg_watch_time": 1336
    },
    "yt": {
-    "views": 0,
+    "views": 11,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -197,16 +197,16 @@
    "style": "reveal",
    "igTags": 3,
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 4,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 736
+    "ig_reels_avg_watch_time": 791
    },
    "yt": {
-    "views": 0,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -237,7 +237,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -290,16 +290,16 @@
    "bsky": true,
    "igTags": 5,
    "ig": {
-    "views": 8,
-    "reach": 5,
+    "views": 14,
+    "reach": 9,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1409
+    "ig_reels_avg_watch_time": 1765
    },
    "yt": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -321,13 +321,13 @@
    "bsky": true,
    "igTags": 5,
    "ig": {
-    "views": 1,
-    "reach": 0,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 2410
    },
    "yt": {
     "views": 0,
@@ -414,13 +414,13 @@
    "bsky": true,
    "igTags": 3,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 4565
+    "ig_reels_avg_watch_time": 4344
    },
    "yt": {
     "views": 0,
@@ -507,13 +507,13 @@
    "bsky": true,
    "igTags": 5,
    "ig": {
-    "views": 5,
-    "reach": 4,
+    "views": 9,
+    "reach": 9,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2895
+    "ig_reels_avg_watch_time": 2317
    },
    "yt": {
     "views": 0,
@@ -538,13 +538,13 @@
    "bsky": true,
    "igTags": 5,
    "ig": {
-    "views": 2,
-    "reach": 0,
+    "views": 12,
+    "reach": 12,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 898
+    "ig_reels_avg_watch_time": 2029
    },
    "yt": {
     "views": 0,
@@ -569,13 +569,13 @@
    "bsky": true,
    "igTags": 5,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 430
    },
    "yt": {
     "views": 0,
@@ -600,13 +600,13 @@
    "bsky": true,
    "igTags": 3,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 553
    },
    "yt": {
     "views": 0,
@@ -692,6 +692,70 @@
    "ask": "Would you want this swap in your town?",
    "bsky": true,
    "igTags": 5,
+   "ig": {
+    "views": 4,
+    "reach": 4,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 728
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "t-battery-top-5-q",
+   "day": "2026-12-27",
+   "headline": "Battery storage projects: 5 projects California batteries on our tracker",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Where are the giant batteries going? One place leads.",
+   "lines": [
+    "Not Texas.",
+    "Not New York.",
+    "California."
+   ],
+   "ask": "Would you want one near you?",
+   "bsky": true,
+   "igTags": 3,
+   "tracker": true,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "t-us-top-9-q",
+   "day": "2026-12-27",
+   "headline": "U.S. by state: 9 entries from California on our U.S. tracker",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Which state is building the most clean energy? Our list has a leader.",
+   "lines": [
+    "Solar farms.",
+    "Battery sites.",
+    "One clear leader."
+   ],
+   "ask": "Is your state doing enough?",
+   "bsky": true,
+   "igTags": 3,
+   "tracker": true,
    "ig": {
     "views": 0,
     "reach": 0,
@@ -1639,7 +1703,7 @@
     "ig_reels_avg_watch_time": 2890
    },
    "yt": {
-    "views": 7,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1723,7 +1787,7 @@
     "ig_reels_avg_watch_time": 2062
    },
    "yt": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1767,7 +1831,7 @@
    "ytDay": "2026-12-26",
    "ig": {
     "views": 48,
-    "reach": 45,
+    "reach": 46,
     "likes": 0,
     "comments": 0,
     "shares": 0,
@@ -1797,7 +1861,7 @@
    "bsky": true,
    "ytDay": "2026-12-26",
    "yt": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2120,7 +2184,7 @@
    "style": "question",
    "ytDay": "2026-12-26",
    "yt": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2296,7 +2360,7 @@
     "ig_reels_avg_watch_time": 2249
    },
    "yt": {
-    "views": 8,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2385,7 +2449,7 @@
     "ig_reels_avg_watch_time": 937
    },
    "yt": {
-    "views": 36,
+    "views": 35,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2965,7 +3029,7 @@
    ],
    "ask": "What boat should go electric next?",
    "yt": {
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3841,7 +3905,7 @@
     "ig_reels_avg_watch_time": 1429
    },
    "yt": {
-    "views": 9,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4592,7 +4656,7 @@
     "ig_reels_avg_watch_time": 1989
    },
    "yt": {
-    "views": 1,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -5114,7 +5178,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 11,
+    "views": 10,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -12005,7 +12069,7 @@
     "ig_reels_avg_watch_time": 917
    },
    "yt": {
-    "views": 72,
+    "views": 73,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
