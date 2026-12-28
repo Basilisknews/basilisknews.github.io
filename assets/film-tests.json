@@ -1,0 +1,123 @@
+{
+ "updated": "2026-12-28T19:18:24.656Z",
+ "posted": 2,
+ "judged": 0,
+ "perSide": 8,
+ "tests": {
+  "open": {
+   "ask": "What is on screen first",
+   "sides": [
+    {
+     "arm": "title",
+     "label": "a statement",
+     "films": 0,
+     "typical": null
+    },
+    {
+     "arm": "question",
+     "label": "a question",
+     "films": 0,
+     "typical": null
+    }
+   ],
+   "winner": null,
+   "status": "collecting"
+  },
+  "voice": {
+   "ask": "Which voice",
+   "sides": [
+    {
+     "arm": "af_heart",
+     "label": "Heart",
+     "films": 0,
+     "typical": null
+    },
+    {
+     "arm": "af_bella",
+     "label": "Bella",
+     "films": 0,
+     "typical": null
+    }
+   ],
+   "winner": null,
+   "status": "collecting"
+  },
+  "pace": {
+   "ask": "How fast it talks",
+   "sides": [
+    {
+     "arm": "1.12",
+     "label": "normal",
+     "films": 0,
+     "typical": null
+    },
+    {
+     "arm": "1.25",
+     "label": "faster",
+     "films": 0,
+     "typical": null
+    }
+   ],
+   "winner": null,
+   "status": "collecting"
+  },
+  "ending": {
+   "ask": "How it ends",
+   "sides": [
+    {
+     "arm": "ask",
+     "label": "question and follow line",
+     "films": 0,
+     "typical": null
+    },
+    {
+     "arm": "loop",
+     "label": "straight back to the start",
+     "films": 0,
+     "typical": null
+    }
+   ],
+   "winner": null,
+   "status": "collecting"
+  },
+  "tags": {
+   "ask": "Which hashtags come first",
+   "sides": [
+    {
+     "arm": "story",
+     "label": "the story's own",
+     "films": 0,
+     "typical": null
+    },
+    {
+     "arm": "popular",
+     "label": "the most popular",
+     "films": 0,
+     "typical": null
+    }
+   ],
+   "winner": null,
+   "status": "collecting"
+  },
+  "ytTags": {
+   "ask": "YouTube hashtags",
+   "sides": [
+    {
+     "arm": "15",
+     "label": "15",
+     "films": 0,
+     "typical": null
+    },
+    {
+     "arm": "30",
+     "label": "30",
+     "films": 0,
+     "typical": null
+    }
+   ],
+   "winner": null,
+   "status": "collecting"
+  }
+ },
+ "subjects": []
+}
