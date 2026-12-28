@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:06:12.306Z",
+ "updated": "2026-12-28T20:31:54.599Z",
  "reels": [
   {
    "key": "22385c5d3e15-q",
@@ -97,7 +97,7 @@
    "ask": "Would you drive one?",
    "igTags": 3,
    "yt": {
-    "views": 12,
+    "views": 20,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -179,7 +179,7 @@
    "bsky": true,
    "igTags": 3,
    "yt": {
-    "views": 5,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -201,7 +201,7 @@
    "bsky": true,
    "igTags": 5,
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -244,13 +244,13 @@
    "bsky": true,
    "igTags": 5,
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 630
+    "ig_reels_avg_watch_time": 572
    },
    "yt": {
     "views": 1,
@@ -283,7 +283,7 @@
     "ig_reels_avg_watch_time": 1117
    },
    "yt": {
-    "views": 11,
+    "views": 36,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -305,7 +305,7 @@
    "bsky": true,
    "igTags": 5,
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -492,6 +492,22 @@
    "tracker": true
   },
   {
+   "key": "dd9e7c54df77-q",
+   "day": "2026-12-28",
+   "headline": "Plug-in solar: 10 U.S. states now have rules, 36 saw bills in 2026",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Should you be allowed to plug in a solar panel? Lawmakers are deciding.",
+   "lines": [
+    "State by state.",
+    "Even Congress.",
+    "All in one year."
+   ],
+   "ask": "Should your state allow it?",
+   "bsky": true,
+   "igTags": 5
+  },
+  {
    "key": "be275d306afa-q",
    "day": "2026-12-27",
    "headline": "FPL inaugurates 800 MWh battery storage project in Florida",
@@ -546,7 +562,7 @@
     "ig_reels_avg_watch_time": 680
    },
    "yt": {
-    "views": 15,
+    "views": 14,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -636,7 +652,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 16,
+    "views": 15,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -666,7 +682,7 @@
     "ig_reels_avg_watch_time": 1336
    },
    "yt": {
-    "views": 12,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -687,13 +703,13 @@
    "style": "reveal",
    "igTags": 3,
    "ig": {
-    "views": 4,
-    "reach": 4,
+    "views": 9,
+    "reach": 8,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 791
+    "ig_reels_avg_watch_time": 769
    },
    "yt": {
     "views": 4,
@@ -820,7 +836,7 @@
     "ig_reels_avg_watch_time": 1930
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -842,7 +858,7 @@
    "bsky": true,
    "igTags": 3,
    "ig": {
-    "views": 3,
+    "views": 4,
     "reach": 2,
     "likes": 0,
     "comments": 0,
@@ -913,7 +929,7 @@
     "ig_reels_avg_watch_time": 4344
    },
    "yt": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1006,7 +1022,7 @@
     "ig_reels_avg_watch_time": 2134
    },
    "yt": {
-    "views": 2,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1099,7 +1115,7 @@
     "ig_reels_avg_watch_time": 553
    },
    "yt": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1288,7 +1304,7 @@
     "ig_reels_avg_watch_time": 681
    },
    "yt": {
-    "views": 1,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1320,7 +1336,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 2,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1893,7 +1909,7 @@
     "ig_reels_avg_watch_time": 3623
    },
    "yt": {
-    "views": 14,
+    "views": 15,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2415,7 +2431,7 @@
    "bsky": true,
    "ytDay": "2026-12-26",
    "yt": {
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4768,7 +4784,7 @@
    ],
    "style": "versus",
    "yt": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -5505,7 +5521,7 @@
    ],
    "ask": "Could your country do it?",
    "yt": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -5681,7 +5697,7 @@
     "ig_reels_avg_watch_time": 1491
    },
    "yt": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -7371,7 +7387,7 @@
     "ig_reels_avg_watch_time": 1200
    },
    "yt": {
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -7400,7 +7416,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 15,
+    "views": 16,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
