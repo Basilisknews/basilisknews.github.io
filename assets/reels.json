@@ -1,6 +1,294 @@
 {
- "updated": "2026-12-28T11:41:42.002Z",
+ "updated": "2026-12-28T14:02:58.257Z",
  "reels": [
+  {
+   "key": "22385c5d3e15-q",
+   "day": "2026-12-28",
+   "headline": "Mammoth Solar in Indiana adds 2 million panels, reaching 1.3 GW",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you want a mammoth solar farm next door? This one just grew.",
+   "lines": [
+    "Its name: Mammoth.",
+    "Row after row.",
+    "Now add more."
+   ],
+   "ask": "Would you live beside it?",
+   "igTags": 3,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "6b99d24bd1d1-q",
+   "day": "2026-12-28",
+   "headline": "Balcony solar in the U.S.: from one legal state to a 2026 boom",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you hang a solar panel on your balcony? America is warming up.",
+   "lines": [
+    "Small. Portable.",
+    "Germany loves it.",
+    "Now the U.S. looks."
+   ],
+   "ask": "Would you put one on your balcony?",
+   "igTags": 3,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "6398ad62285e-q",
+   "day": "2026-12-28",
+   "headline": "Lexus TZ: first three-row electric SUV from Lexus rolls out",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you trade the family SUV for an electric Lexus? A new one is here.",
+   "lines": [
+    "Meet the TZ.",
+    "Fully electric.",
+    "Pack the kids."
+   ],
+   "ask": "Would you go electric for the family car?",
+   "igTags": 3,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "69d8e0ac90b2-q",
+   "day": "2026-12-28",
+   "headline": "Nio to switch to CATL 46 mm cylindrical battery cells from 2028",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Round batteries in your next car? Nio just signed up for them.",
+   "lines": [
+    "Not a flashlight.",
+    "An electric car.",
+    "Bigger than you think?"
+   ],
+   "ask": "Would you drive one?",
+   "igTags": 3,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "6119857fd407-q",
+   "day": "2026-12-28",
+   "headline": "SpaceX AI data centers spread from Memphis to Texas and Arizona",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you live beside an AI data center? SpaceX builds the most in the U.S.",
+   "lines": [
+    "Not rockets.",
+    "Giant computer halls.",
+    "Memphis was first."
+   ],
+   "ask": "Would you want one next door?",
+   "igTags": 3,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 4,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "d3803d37b19b-q",
+   "day": "2026-12-28",
+   "headline": "Texas oyster revival in Lavaca Bay: $20 million plan hits trouble",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Who should pay to fix a polluted bay? In Texas, the polluter did.",
+   "lines": [
+    "Lavaca Bay.",
+    "A giant plant.",
+    "Bring back the oysters."
+   ],
+   "ask": "What would you fix first?",
+   "igTags": 5,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "cf4dc46c691d-q",
+   "day": "2026-12-28",
+   "headline": "GM and Hyundai reportedly end their electric car partnership",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Whose electric car would you pick: GM or Hyundai? They reportedly just split.",
+   "lines": [
+    "They teamed up.",
+    "They made plans.",
+    "Then it ended."
+   ],
+   "ask": "GM or Hyundai?",
+   "bsky": true,
+   "igTags": 3,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "22385c5d3e15",
+   "day": "2026-12-28",
+   "headline": "Mammoth Solar in Indiana adds 2 million panels, reaching 1.3 GW",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "An Indiana solar farm just got huge. Guess the new panels.",
+   "lines": [
+    "Not Texas.",
+    "Not California.",
+    "Indiana. Really."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "igTags": 5,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "6b99d24bd1d1",
+   "day": "2026-12-28",
+   "headline": "Balcony solar in the U.S.: from one legal state to a 2026 boom",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Balcony solar just had a banner year. How many states?",
+   "lines": [
+    "January: one state.",
+    "Not California. Utah.",
+    "Then it spread."
+   ],
+   "style": "question",
+   "igTags": 5,
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "6398ad62285e",
+   "day": "2026-12-28",
+   "headline": "Lexus TZ: first three-row electric SUV from Lexus rolls out",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Lexus just rolled out a first. Count the rows.",
+   "lines": [
+    "Toyota's luxury brand.",
+    "No gas tank.",
+    "Room for everyone."
+   ],
+   "style": "record",
+   "bsky": true,
+   "igTags": 5,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "69d8e0ac90b2",
+   "day": "2026-12-28",
+   "headline": "Nio to switch to CATL 46 mm cylindrical battery cells from 2028",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Nio just picked its next EV battery. How wide is each cell?",
+   "lines": [
+    "A Chinese carmaker.",
+    "A battery giant.",
+    "One round cell."
+   ],
+   "style": "question",
+   "igTags": 5,
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
   {
    "key": "be275d306afa-q",
    "day": "2026-12-27",
@@ -538,13 +826,13 @@
    "bsky": true,
    "igTags": 5,
    "ig": {
-    "views": 17,
-    "reach": 17,
+    "views": 18,
+    "reach": 18,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2617
+    "ig_reels_avg_watch_time": 2651
    },
    "yt": {
     "views": 0,
@@ -1076,7 +1364,7 @@
     "ig_reels_avg_watch_time": 3790
    },
    "yt": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1767,7 +2055,7 @@
     "ig_reels_avg_watch_time": 2890
    },
    "yt": {
-    "views": 10,
+    "views": 11,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -5263,7 +5551,7 @@
    "ask": "Would you put solar on a snowy roof?",
    "bsky": true,
    "yt": {
-    "views": 6,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
