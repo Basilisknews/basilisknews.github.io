@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-29T07:57:32.106Z",
- "sessions": 1188,
- "multiPage": 23,
- "newVisitors": 1157,
+ "updated": "2026-12-29T11:36:39.100Z",
+ "sessions": 1196,
+ "multiPage": 24,
+ "newVisitors": 1165,
  "returning": 30,
  "device": {
-  "mobile": 224,
-  "desktop": 966
+  "mobile": 225,
+  "desktop": 973
  },
  "sources": {
   "facebook": 22,
   "instagram": 0,
-  "bluesky": 191,
-  "mastodon": 112,
+  "bluesky": 193,
+  "mastodon": 113,
   "google": 9,
   "bing": 1,
   "duckduckgo": 0,
@@ -24,16 +24,16 @@
   "shares": 5,
   "ads": 0,
   "email": 0,
-  "direct": 209,
-  "other": 173
+  "direct": 212,
+  "other": 175
  },
  "hours": [
   30,
-  37,
+  38,
   35,
   31,
-  50,
-  36,
+  51,
+  37,
   53,
   88,
   80,
@@ -44,35 +44,35 @@
   86,
   74,
   64,
-  86,
-  75,
-  61,
-  43,
+  87,
+  76,
+  62,
+  44,
   47,
   55,
-  30,
+  31,
   34
  ],
  "weekdays": [
   165,
   240,
-  220,
+  228,
   151,
   137,
   156,
   187
  ],
  "depth": {
-  "25": 163,
-  "50": 150,
-  "75": 111,
-  "100": 77
+  "25": 165,
+  "50": 152,
+  "75": 113,
+  "100": 78
  },
  "dwell": {
-  "0-10": 63,
+  "0-10": 64,
   "10-30": 66,
-  "30-60": 14,
-  "60-120": 5,
+  "30-60": 15,
+  "60-120": 6,
   "120+": 1
  },
  "nextStory": 0,
@@ -80,7 +80,7 @@
   "Energy": {
    "seen": 42,
    "clicked": 0,
-   "reads": 418,
+   "reads": 419,
    "engaged": 8,
    "rate": 0,
    "engagedShare": 2
@@ -88,8 +88,8 @@
   "Transport": {
    "seen": 22,
    "clicked": 0,
-   "reads": 353,
-   "engaged": 10,
+   "reads": 358,
+   "engaged": 12,
    "rate": 0,
    "engagedShare": 3
   },
@@ -112,7 +112,7 @@
   "Policy": {
    "seen": 9,
    "clicked": 0,
-   "reads": 123,
+   "reads": 124,
    "engaged": 1,
    "rate": 0,
    "engagedShare": 1
@@ -120,7 +120,7 @@
   "Business": {
    "seen": 13,
    "clicked": 0,
-   "reads": 104,
+   "reads": 106,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -181,7 +181,7 @@
  "bestHours": [
   12,
   7,
-  13
+  16
  ],
  "topStories": [],
  "bottomStories": []
