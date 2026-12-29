@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:20:32.912Z",
+ "updated": "2026-12-29T16:27:22.861Z",
  "networks": {
   "youtube": {
    "ok": true,
@@ -9,8 +9,8 @@
    "followersLabel": "subscribers",
    "posts": 385,
    "week": {
-    "posts": 272,
-    "views": 1511,
+    "posts": 266,
+    "views": 1517,
     "likes": 1,
     "comments": 0
    }
@@ -23,11 +23,11 @@
    "followersLabel": "followers",
    "posts": 514,
    "week": {
-    "posts": 196,
+    "posts": 187,
     "likes": 2,
     "comments": 1,
-    "reach": 803,
-    "views": 933,
+    "reach": 804,
+    "views": 934,
     "profileViews": 3
    }
   },
@@ -54,22 +54,22 @@
    "followersLabel": "followers",
    "posts": 635,
    "week": {
-    "posts": 310,
-    "likes": 177,
-    "reposts": 80,
-    "comments": 87
+    "posts": 304,
+    "likes": 176,
+    "reposts": 79,
+    "comments": 84
    }
   },
   "mastodon": {
    "ok": true,
    "name": "@Basilisknews",
    "url": "https://mastodon.social/@Basilisknews",
-   "followers": 7,
+   "followers": 6,
    "followersLabel": "followers",
    "posts": 343,
    "week": {
-    "posts": 180,
-    "likes": 35,
+    "posts": 172,
+    "likes": 34,
     "reposts": 22,
     "comments": 8
    }
@@ -218,7 +218,7 @@
    "instagram": 2,
    "facebook": 1,
    "bluesky": 20,
-   "mastodon": 7
+   "mastodon": 6
   }
  ]
 }

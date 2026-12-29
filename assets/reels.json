@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:02:27.367Z",
+ "updated": "2026-12-29T16:16:07.838Z",
  "reels": [
   {
    "key": "aa81b7d7d9bc-q",
@@ -430,7 +430,7 @@
     "ig_reels_avg_watch_time": 2282
    },
    "yt": {
-    "views": 86,
+    "views": 91,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -568,7 +568,7 @@
     "ig_reels_avg_watch_time": 1221
    },
    "yt": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -712,13 +712,13 @@
    },
    "topic": "nature",
    "ig": {
-    "views": 35,
-    "reach": 29,
+    "views": 36,
+    "reach": 30,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 5192
+    "ig_reels_avg_watch_time": 5047
    },
    "yt": {
     "views": 5,
@@ -826,7 +826,7 @@
     "ig_reels_avg_watch_time": 1391
    },
    "yt": {
-    "views": 37,
+    "views": 33,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1287,7 +1287,7 @@
     "ig_reels_avg_watch_time": 4344
    },
    "yt": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1411,7 +1411,7 @@
     "ig_reels_avg_watch_time": 2651
    },
    "yt": {
-    "views": 1,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3091,7 +3091,7 @@
     "ig_reels_avg_watch_time": 2487
    },
    "yt": {
-    "views": 5,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3112,7 +3112,7 @@
    "style": "question",
    "ytDay": "2026-12-26",
    "yt": {
-    "views": 4,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3595,7 +3595,7 @@
    "style": "reveal",
    "bsky": true,
    "yt": {
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -5009,7 +5009,7 @@
    ],
    "style": "reveal",
    "yt": {
-    "views": 7,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -5879,7 +5879,7 @@
    ],
    "ask": "Could your country do it?",
    "yt": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -7148,7 +7148,7 @@
     "ig_reels_avg_watch_time": 741
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
