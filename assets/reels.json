@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:46:40.279Z",
+ "updated": "2026-12-29T01:03:59.624Z",
  "reels": [
   {
    "key": "22385c5d3e15-q",
@@ -179,7 +179,7 @@
    "bsky": true,
    "igTags": 3,
    "yt": {
-    "views": 8,
+    "views": 10,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -253,7 +253,7 @@
     "ig_reels_avg_watch_time": 704
    },
    "yt": {
-    "views": 1,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -565,13 +565,13 @@
    },
    "topic": "nature",
    "ig": {
-    "views": 9,
-    "reach": 0,
+    "views": 22,
+    "reach": 18,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 4642
    },
    "yt": {
     "views": 0,
@@ -611,6 +611,79 @@
    "style": "question",
    "bsky": true,
    "igTags": 3
+  },
+  {
+   "key": "1495a2d18360",
+   "day": "2026-12-28",
+   "headline": "Canadian researchers turn old solar cells, plastic into battery parts",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Canadians just made battery parts from trash. Do they last?",
+   "lines": [
+    "Old solar cells.",
+    "Household plastic.",
+    "A 3D printer."
+   ],
+   "style": "question",
+   "bsky": true,
+   "igTags": 3
+  },
+  {
+   "key": "20e5d05a4a4a",
+   "day": "2026-12-28",
+   "headline": "Cheaper home solar could cut power bills by $6B a year in 7 states",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Your neighbor's solar panels could cut your bill. By how much?",
+   "lines": [
+    "Easier permits.",
+    "Cheaper panels.",
+    "Seven states."
+   ],
+   "style": "stakes",
+   "bsky": true,
+   "igTags": 5
+  },
+  {
+   "key": "262ae5ec8bc4-f",
+   "day": "2026-12-28",
+   "headline": "Volvo to offer cash back for charging your EV at home",
+   "kind": "film",
+   "opening": "sentence",
+   "hook": "Volvo wants to give drivers cash back for charging at home.",
+   "lines": [
+    "Volvo wants to give you cash back for charging at home.",
+    "Plug in your car, get money back.",
+    "It covers fully electric cars, and plug-in hybrids too.",
+    "The goal is simple: make home charging cheaper."
+   ],
+   "ask": "Would that win you over?",
+   "bsky": true,
+   "igTags": 5,
+   "arms": {
+    "open": "question",
+    "voice": "af_heart",
+    "pace": "1.12",
+    "ending": "loop",
+    "tags": "popular",
+    "ytTags": "15"
+   },
+   "topic": "car",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
   },
   {
    "key": "be275d306afa-q",
@@ -1336,13 +1409,13 @@
    "igTags": 3,
    "tracker": true,
    "ig": {
-    "views": 3,
-    "reach": 3,
+    "views": 6,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 844
+    "ig_reels_avg_watch_time": 977
    },
    "yt": {
     "views": 0,
@@ -2975,7 +3048,7 @@
     "ig_reels_avg_watch_time": 2879
    },
    "yt": {
-    "views": 30,
+    "views": 34,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -6454,7 +6527,7 @@
     "ig_reels_avg_watch_time": 500
    },
    "yt": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -8835,7 +8908,7 @@
     "ig_reels_avg_watch_time": 670
    },
    "yt": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"

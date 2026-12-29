@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T23:05:01.371Z",
+ "updated": "2026-12-29T01:30:09.985Z",
  "platforms": {
   "bluesky": {
-   "posts": 193,
-   "scored": 148,
-   "avg": 3.2,
+   "posts": 199,
+   "scored": 154,
+   "avg": 3.3,
    "dims": {
     "hook": [
      {
@@ -24,12 +24,12 @@
      },
      {
       "arm": "stakes",
-      "n": 13,
-      "avg": 2.1
+      "n": 15,
+      "avg": 2.3
      },
      {
       "arm": "headline",
-      "n": 107,
+      "n": 111,
       "avg": 3.8
      },
      {
@@ -41,27 +41,27 @@
     "tags": [
      {
       "arm": "max",
-      "n": 130,
+      "n": 136,
       "avg": 3.6
      }
     ],
     "cta": [
      {
       "arm": "none",
-      "n": 23,
-      "avg": 2.4
+      "n": 24,
+      "avg": 2.6
      },
      {
       "arm": "arrow",
-      "n": 125,
+      "n": 130,
       "avg": 3.4
      }
     ],
     "look": [
      {
       "arm": "dark",
-      "n": 62,
-      "avg": 4
+      "n": 68,
+      "avg": 3.9
      },
      {
       "arm": "bright",
@@ -72,7 +72,7 @@
     "format": [
      {
       "arm": "link",
-      "n": 69,
+      "n": 75,
       "avg": 3.4
      }
     ],
@@ -84,13 +84,13 @@
      },
      {
       "arm": "noon",
-      "n": 19,
-      "avg": 2.5
+      "n": 21,
+      "avg": 2.8
      },
      {
       "arm": "evening",
-      "n": 61,
-      "avg": 4
+      "n": 65,
+      "avg": 3.9
      },
      {
       "arm": "late",
@@ -136,9 +136,9 @@
    ]
   },
   "mastodon": {
-   "posts": 161,
-   "scored": 119,
-   "avg": 2.1,
+   "posts": 167,
+   "scored": 125,
+   "avg": 2.3,
    "dims": {
     "lead": [
      {
@@ -153,20 +153,20 @@
      },
      {
       "arm": "number",
-      "n": 4,
-      "avg": 0.8
+      "n": 5,
+      "avg": 0.6
      },
      {
       "arm": "stakes",
-      "n": 13,
-      "avg": 1.8
+      "n": 18,
+      "avg": 3.2
      }
     ],
     "body": [
      {
       "arm": "short",
-      "n": 91,
-      "avg": 2.4
+      "n": 97,
+      "avg": 2.6
      },
      {
       "arm": "full",
@@ -177,24 +177,24 @@
     "tags": [
      {
       "arm": "max",
-      "n": 101,
-      "avg": 2.2
+      "n": 107,
+      "avg": 2.4
      }
     ],
     "slot": [
      {
       "arm": "morning",
-      "n": 27,
-      "avg": 1.2
+      "n": 28,
+      "avg": 2
      },
      {
       "arm": "noon",
-      "n": 30,
+      "n": 32,
       "avg": 1.2
      },
      {
       "arm": "evening",
-      "n": 54,
+      "n": 57,
       "avg": 2.9
      },
      {
@@ -216,6 +216,16 @@
      }
     },
     {
+     "headline": "Data center boom brings deadly air pollution, Grist charts show",
+     "score": 22,
+     "arms": {
+      "lead": "stakes",
+      "body": "short",
+      "tags": "max",
+      "slot": "morning"
+     }
+    },
+    {
      "headline": "Dow released likely carcinogen into Mississippi River, report says",
      "score": 20,
      "arms": {
@@ -223,16 +233,6 @@
       "body": "short",
       "tags": "max",
       "slot": "late"
-     }
-    },
-    {
-     "headline": "B.C. First Nations conservation deals in limbo as staking pause ends",
-     "score": 14,
-     "arms": {
-      "lead": "hook",
-      "body": "short",
-      "tags": "max",
-      "slot": "evening"
      }
     }
    ]
