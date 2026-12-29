@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:16:07.838Z",
+ "updated": "2026-12-29T18:30:55.749Z",
  "reels": [
   {
    "key": "aa81b7d7d9bc-q",
@@ -149,6 +149,47 @@
    "igTags": 5
   },
   {
+   "key": "2a140da71cfe-f",
+   "day": "2026-12-29",
+   "headline": "Toyota's egg-shaped minivan could return as an electric vehicle",
+   "kind": "film",
+   "opening": "sentence",
+   "hook": "Toyota's egg-shaped minivan could be coming back. This time, electric?",
+   "lines": [
+    "Toyota's egg-shaped minivan could be coming back.",
+    "Yes, the quirky one that looks like this.",
+    "And this time, it might not need any gas.",
+    "It could return as an electric van."
+   ],
+   "ask": "Would you drive one?",
+   "bsky": true,
+   "igTags": 5,
+   "arms": {
+    "open": "question",
+    "voice": "af_bella",
+    "pace": "1.12",
+    "ending": "ask",
+    "tags": "popular",
+    "ytTags": "30"
+   },
+   "topic": "car",
+   "ig": {
+    "views": 7,
+    "reach": 4,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 1976
+   },
+   "yt": {
+    "views": 3,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
    "key": "22385c5d3e15-q",
    "day": "2026-12-28",
    "headline": "Mammoth Solar in Indiana adds 2 million panels, reaching 1.3 GW",
@@ -244,7 +285,7 @@
    "ask": "Would you drive one?",
    "igTags": 3,
    "yt": {
-    "views": 38,
+    "views": 40,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -369,7 +410,7 @@
    "style": "question",
    "igTags": 5,
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -430,7 +471,7 @@
     "ig_reels_avg_watch_time": 2282
    },
    "yt": {
-    "views": 91,
+    "views": 96,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -568,7 +609,7 @@
     "ig_reels_avg_watch_time": 1221
    },
    "yt": {
-    "views": 4,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -712,16 +753,16 @@
    },
    "topic": "nature",
    "ig": {
-    "views": 36,
-    "reach": 30,
+    "views": 37,
+    "reach": 31,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 5047
+    "ig_reels_avg_watch_time": 4921
    },
    "yt": {
-    "views": 5,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -826,7 +867,7 @@
     "ig_reels_avg_watch_time": 1391
    },
    "yt": {
-    "views": 33,
+    "views": 34,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3574,7 +3615,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3809,7 +3850,7 @@
    ],
    "style": "record",
    "yt": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4006,7 +4047,7 @@
    ],
    "ask": "Does made in America matter to you?",
    "yt": {
-    "views": 6,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -6562,7 +6603,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 1,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
