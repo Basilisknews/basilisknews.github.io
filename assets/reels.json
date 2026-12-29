@@ -1,6 +1,153 @@
 {
- "updated": "2026-12-29T11:43:25.178Z",
+ "updated": "2026-12-29T14:02:27.367Z",
  "reels": [
+  {
+   "key": "aa81b7d7d9bc-q",
+   "day": "2026-12-29",
+   "headline": "Ireland breaks its wind power record, 10 months after the last one",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you live beside a wind farm? Ireland's just hit an all-time high.",
+   "lines": [
+    "Windy island.",
+    "One big day.",
+    "Last record fell fast."
+   ],
+   "ask": "Wind farm near you: yes or no?",
+   "igTags": 3
+  },
+  {
+   "key": "39a61c3a380e-q",
+   "day": "2026-12-29",
+   "headline": "What Con Edison got for $162M in grid flexibility in New York",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Batteries or bigger power lines on your street? New York tried a mix.",
+   "lines": [
+    "Brooklyn and Queens.",
+    "Demand climbing.",
+    "Now the bill."
+   ],
+   "ask": "Batteries or bigger lines?",
+   "igTags": 5
+  },
+  {
+   "key": "abeb5745acf6-q",
+   "day": "2026-12-29",
+   "headline": "Electric tugboat Svitzer Balder packs 7,100 hp and a 6 MWh battery",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Could a battery do a tugboat's job? This one just showed up for work.",
+   "lines": [
+    "Monday morning.",
+    "First shift.",
+    "Check the battery."
+   ],
+   "ask": "Should every port get one?",
+   "igTags": 3
+  },
+  {
+   "key": "6722aec633e1-f",
+   "day": "2026-12-29",
+   "headline": "Shipping container becomes an off-grid solar-powered shed",
+   "kind": "film",
+   "opening": "sentence",
+   "hook": "Someone turned a shipping container into an off-grid solar shed.",
+   "lines": [
+    "Someone turned a shipping container into a solar-powered shed.",
+    "It's completely off the grid.",
+    "These boxes were made to haul cargo around the world.",
+    "But they're tough, watertight and cheap, so they make great workshops too."
+   ],
+   "ask": "What would you use it for?",
+   "bsky": true,
+   "igTags": 5,
+   "arms": {
+    "open": "title",
+    "voice": "af_bella",
+    "pace": "1.12",
+    "ending": "loop",
+    "tags": "story",
+    "ytTags": "30"
+   },
+   "topic": "home",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 4,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "7c65f3f972c4",
+   "day": "2026-12-29",
+   "headline": "Flywheel energy storage could pay back in three years at factories",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "A spinning wheel can store a factory's power. When does it pay off?",
+   "lines": [
+    "No battery.",
+    "Just a wheel.",
+    "Three ways to save."
+   ],
+   "style": "question",
+   "igTags": 3
+  },
+  {
+   "key": "aa81b7d7d9bc",
+   "day": "2026-12-29",
+   "headline": "Ireland breaks its wind power record, 10 months after the last one",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Ireland's wind farms just broke a record. How old was it?",
+   "lines": [
+    "December wind.",
+    "Blades spinning.",
+    "The old record? Gone."
+   ],
+   "style": "record",
+   "igTags": 5
+  },
+  {
+   "key": "39a61c3a380e",
+   "day": "2026-12-29",
+   "headline": "What Con Edison got for $162M in grid flexibility in New York",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Brooklyn needed more power. The fix wasn't just wires. The price?",
+   "lines": [
+    "Busy streets.",
+    "Strained cables.",
+    "Then, batteries."
+   ],
+   "style": "reveal",
+   "igTags": 3
+  },
+  {
+   "key": "abeb5745acf6",
+   "day": "2026-12-29",
+   "headline": "Electric tugboat Svitzer Balder packs 7,100 hp and a 6 MWh battery",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "A battery tugboat just started work. How strong is it?",
+   "lines": [
+    "A busy port.",
+    "Heavy ships.",
+    "One huge battery."
+   ],
+   "style": "record",
+   "bsky": true,
+   "igTags": 5
+  },
   {
    "key": "22385c5d3e15-q",
    "day": "2026-12-28",
@@ -97,7 +244,7 @@
    "ask": "Would you drive one?",
    "igTags": 3,
    "yt": {
-    "views": 36,
+    "views": 38,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -244,13 +391,13 @@
    "bsky": true,
    "igTags": 5,
    "ig": {
-    "views": 10,
-    "reach": 9,
+    "views": 11,
+    "reach": 10,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2855
+    "ig_reels_avg_watch_time": 2686
    },
    "yt": {
     "views": 4,
@@ -283,7 +430,7 @@
     "ig_reels_avg_watch_time": 2282
    },
    "yt": {
-    "views": 83,
+    "views": 86,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -357,7 +504,7 @@
    "style": "question",
    "igTags": 5,
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -412,13 +559,13 @@
    "bsky": true,
    "igTags": 5,
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1221
    },
    "yt": {
     "views": 3,
@@ -574,7 +721,7 @@
     "ig_reels_avg_watch_time": 5192
    },
    "yt": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -679,7 +826,7 @@
     "ig_reels_avg_watch_time": 1391
    },
    "yt": {
-    "views": 36,
+    "views": 37,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -954,7 +1101,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 8,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1576,7 +1723,7 @@
     "ig_reels_avg_watch_time": 1603
    },
    "yt": {
-    "views": 6,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3081,7 +3228,7 @@
     "ig_reels_avg_watch_time": 2879
    },
    "yt": {
-    "views": 34,
+    "views": 36,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3810,7 +3957,7 @@
    ],
    "ask": "What boat should go electric next?",
    "yt": {
-    "views": 6,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3839,7 +3986,7 @@
     "ig_reels_avg_watch_time": 607
    },
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -6297,7 +6444,7 @@
     "ig_reels_avg_watch_time": 770
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -6560,7 +6707,7 @@
     "ig_reels_avg_watch_time": 500
    },
    "yt": {
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
