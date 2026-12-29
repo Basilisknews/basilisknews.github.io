@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:30:55.749Z",
+ "updated": "2026-12-29T20:30:53.831Z",
  "reels": [
   {
    "key": "aa81b7d7d9bc-q",
@@ -81,7 +81,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 4,
+    "views": 47,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -174,20 +174,84 @@
    },
    "topic": "car",
    "ig": {
-    "views": 7,
-    "reach": 4,
+    "views": 18,
+    "reach": 17,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1976
+    "ig_reels_avg_watch_time": 2328
    },
    "yt": {
-    "views": 3,
+    "views": 49,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
    }
+  },
+  {
+   "key": "7dac180a27df-q",
+   "day": "2026-12-29",
+   "headline": "Canada opens $1B funding round for zero-emission buses",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Should your city swap its buses? Canada just offered to help pay.",
+   "lines": [
+    "The bus stop.",
+    "No tailpipe.",
+    "Who pays?"
+   ],
+   "ask": "Should your city apply?",
+   "bsky": true,
+   "igTags": 5
+  },
+  {
+   "key": "f05ec9b3b584-q",
+   "day": "2026-12-29",
+   "headline": "What homeowners complain about most with rooftop solar",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "What goes wrong with solar panels at home? Owners spelled it out.",
+   "lines": [
+    "On your roof.",
+    "On your bill.",
+    "Again and again."
+   ],
+   "ask": "Would you still go solar?",
+   "bsky": true,
+   "igTags": 5
+  },
+  {
+   "key": "ab53fc9ef6a9-q",
+   "day": "2026-12-29",
+   "headline": "Grid battery failure rates have dropped 98% since 2018, EPRI finds",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you live beside a giant battery? Experts studied what goes wrong.",
+   "lines": [
+    "All over the world.",
+    "Every incident.",
+    "How many cases?"
+   ],
+   "ask": "Would you live next to one?",
+   "bsky": true,
+   "igTags": 3
+  },
+  {
+   "key": "7dac180a27df",
+   "day": "2026-12-29",
+   "headline": "Canada opens $1B funding round for zero-emission buses",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Canada just opened a fund for electric buses. How big is it?",
+   "lines": [
+    "New buses.",
+    "New chargers.",
+    "Cities can apply."
+   ],
+   "style": "stakes",
+   "bsky": true,
+   "igTags": 3
   },
   {
    "key": "22385c5d3e15-q",
@@ -213,7 +277,7 @@
     "ig_reels_avg_watch_time": 4181
    },
    "yt": {
-    "views": 19,
+    "views": 21,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -264,7 +328,7 @@
    "ask": "Would you go electric for the family car?",
    "igTags": 3,
    "yt": {
-    "views": 10,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -315,7 +379,7 @@
     "ig_reels_avg_watch_time": 1141
    },
    "yt": {
-    "views": 29,
+    "views": 30,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -441,7 +505,7 @@
     "ig_reels_avg_watch_time": 2686
    },
    "yt": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -471,7 +535,7 @@
     "ig_reels_avg_watch_time": 2282
    },
    "yt": {
-    "views": 96,
+    "views": 97,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2368,7 +2432,7 @@
     "ig_reels_avg_watch_time": 642
    },
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2861,7 +2925,7 @@
     "ig_reels_avg_watch_time": 2516
    },
    "yt": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4874,7 +4938,7 @@
     "ig_reels_avg_watch_time": 1429
    },
    "yt": {
-    "views": 12,
+    "views": 14,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4923,7 +4987,7 @@
    ],
    "ask": "Space or batteries?",
    "yt": {
-    "views": 8,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -5574,7 +5638,7 @@
     "ig_reels_avg_watch_time": 868
    },
    "yt": {
-    "views": 2,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -6574,7 +6638,7 @@
     "ig_reels_avg_watch_time": 1379
    },
    "yt": {
-    "views": 6,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -6748,7 +6812,7 @@
     "ig_reels_avg_watch_time": 500
    },
    "yt": {
-    "views": 6,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"

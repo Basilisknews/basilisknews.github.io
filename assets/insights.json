@@ -1,54 +1,54 @@
 {
- "updated": "2026-12-29T16:27:28.744Z",
- "sessions": 1223,
+ "updated": "2026-12-29T20:29:52.148Z",
+ "sessions": 1248,
  "multiPage": 25,
- "newVisitors": 1192,
+ "newVisitors": 1217,
  "returning": 31,
  "device": {
-  "mobile": 230,
-  "desktop": 995
+  "mobile": 241,
+  "desktop": 1010
  },
  "sources": {
-  "facebook": 22,
+  "facebook": 23,
   "instagram": 0,
-  "bluesky": 200,
-  "mastodon": 116,
+  "bluesky": 204,
+  "mastodon": 118,
   "google": 9,
   "bing": 1,
   "duckduckgo": 0,
   "x": 0,
   "reddit": 0,
   "linkedin": 0,
-  "youtube": 510,
+  "youtube": 515,
   "groups": 0,
   "shares": 5,
   "ads": 0,
   "email": 0,
-  "direct": 221,
+  "direct": 235,
   "other": 180
  },
  "hours": [
   31,
+  41,
+  37,
   38,
-  35,
-  31,
-  51,
+  53,
   37,
   53,
   88,
   83,
-  59,
-  81,
-  70,
-  96,
+  61,
+  82,
+  74,
+  98,
   87,
   74,
   67,
   89,
   77,
-  62,
+  64,
   46,
-  49,
+  50,
   59,
   33,
   38
@@ -56,21 +56,21 @@
  "weekdays": [
   165,
   241,
-  253,
-  152,
+  265,
+  166,
   137,
   156,
   187
  ],
  "depth": {
-  "25": 169,
-  "50": 156,
-  "75": 116,
-  "100": 81
+  "25": 174,
+  "50": 161,
+  "75": 118,
+  "100": 83
  },
  "dwell": {
-  "0-10": 68,
-  "10-30": 69,
+  "0-10": 70,
+  "10-30": 71,
   "30-60": 16,
   "60-120": 6,
   "120+": 1
@@ -78,9 +78,9 @@
  "nextStory": 0,
  "topics": {
   "Energy": {
-   "seen": 42,
+   "seen": 43,
    "clicked": 0,
-   "reads": 434,
+   "reads": 435,
    "engaged": 9,
    "rate": 0,
    "engagedShare": 2
@@ -88,7 +88,7 @@
   "Transport": {
    "seen": 22,
    "clicked": 0,
-   "reads": 367,
+   "reads": 372,
    "engaged": 12,
    "rate": 0,
    "engagedShare": 3
@@ -96,7 +96,7 @@
   "Cities": {
    "seen": 14,
    "clicked": 0,
-   "reads": 49,
+   "reads": 50,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -104,7 +104,7 @@
   "Nature": {
    "seen": 14,
    "clicked": 0,
-   "reads": 79,
+   "reads": 83,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -120,7 +120,7 @@
   "Business": {
    "seen": 13,
    "clicked": 0,
-   "reads": 107,
+   "reads": 119,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -128,7 +128,7 @@
   "Science": {
    "seen": 12,
    "clicked": 0,
-   "reads": 83,
+   "reads": 84,
    "engaged": 1,
    "rate": 0,
    "engagedShare": 1
@@ -136,7 +136,7 @@
  },
  "positions": {
   "1": {
-   "seen": 16,
+   "seen": 17,
    "clicked": 0,
    "rate": 0
   },
@@ -173,9 +173,9 @@
    "rate": 0
   },
   "latest": {
-   "seen": 0,
+   "seen": 1,
    "clicked": 0,
-   "rate": null
+   "rate": 0
   }
  },
  "bestHours": [

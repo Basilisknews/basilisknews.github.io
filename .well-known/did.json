@@ -1,0 +1,1 @@
+{"@context":["https://www.w3.org/ns/did/v1"],"id":"did:web:news.serpentine.ca","service":[{"id":"#bsky_fg","type":"BskyFeedGenerator","serviceEndpoint":"https://news.serpentine.ca"}]}
