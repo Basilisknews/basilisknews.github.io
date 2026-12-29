@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:01:06.159Z",
+ "updated": "2026-12-29T11:43:25.178Z",
  "reels": [
   {
    "key": "22385c5d3e15-q",
@@ -55,7 +55,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 11,
+    "views": 14,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -97,7 +97,7 @@
    "ask": "Would you drive one?",
    "igTags": 3,
    "yt": {
-    "views": 26,
+    "views": 36,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -127,7 +127,7 @@
     "ig_reels_avg_watch_time": 1141
    },
    "yt": {
-    "views": 28,
+    "views": 29,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -244,13 +244,13 @@
    "bsky": true,
    "igTags": 5,
    "ig": {
-    "views": 6,
-    "reach": 6,
+    "views": 10,
+    "reach": 9,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1106
+    "ig_reels_avg_watch_time": 2855
    },
    "yt": {
     "views": 4,
@@ -274,16 +274,16 @@
    "style": "question",
    "igTags": 5,
    "ig": {
-    "views": 4,
-    "reach": 4,
+    "views": 5,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1117
+    "ig_reels_avg_watch_time": 2282
    },
    "yt": {
-    "views": 74,
+    "views": 83,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -357,7 +357,7 @@
    "style": "question",
    "igTags": 5,
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -380,13 +380,13 @@
    "igTags": 3,
    "tracker": true,
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 6,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 528
+    "ig_reels_avg_watch_time": 3438
    },
    "yt": {
     "views": 0,
@@ -421,7 +421,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 1,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -565,16 +565,16 @@
    },
    "topic": "nature",
    "ig": {
-    "views": 29,
-    "reach": 23,
+    "views": 35,
+    "reach": 29,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 5183
+    "ig_reels_avg_watch_time": 5192
    },
    "yt": {
-    "views": 2,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -670,16 +670,16 @@
    },
    "topic": "car",
    "ig": {
-    "views": 3,
-    "reach": 3,
+    "views": 4,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 914
+    "ig_reels_avg_watch_time": 1391
    },
    "yt": {
-    "views": 12,
+    "views": 36,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -863,7 +863,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 16,
+    "views": 17,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -985,7 +985,7 @@
     "ig_reels_avg_watch_time": 1133
    },
    "yt": {
-    "views": 13,
+    "views": 15,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1814,7 +1814,7 @@
    "style": "question",
    "bsky": true,
    "yt": {
-    "views": 2,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2884,7 +2884,7 @@
    "bsky": true,
    "ytDay": "2026-12-26",
    "yt": {
-    "views": 9,
+    "views": 10,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2914,7 +2914,7 @@
     "ig_reels_avg_watch_time": 1750
    },
    "yt": {
-    "views": 4,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4510,7 +4510,7 @@
    "style": "reveal",
    "bsky": true,
    "yt": {
-    "views": 1,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -5133,7 +5133,7 @@
    ],
    "ask": "Would you live next to one?",
    "yt": {
-    "views": 2,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -6647,7 +6647,7 @@
     "ig_reels_avg_watch_time": 467
    },
    "yt": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -7598,7 +7598,7 @@
     "ig_reels_avg_watch_time": 1200
    },
    "yt": {
-    "views": 6,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
