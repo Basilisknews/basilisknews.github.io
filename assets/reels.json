@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:30:53.831Z",
+ "updated": "2026-12-29T22:45:57.513Z",
  "reels": [
   {
    "key": "aa81b7d7d9bc-q",
@@ -72,7 +72,7 @@
    },
    "topic": "home",
    "ig": {
-    "views": 0,
+    "views": 1,
     "reach": 0,
     "likes": 0,
     "comments": 0,
@@ -81,7 +81,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 47,
+    "views": 48,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -254,6 +254,47 @@
    "igTags": 3
   },
   {
+   "key": "abeb5745acf6-f",
+   "day": "2026-12-29",
+   "headline": "Electric tugboat Svitzer Balder packs 7,100 hp and a 6 MWh battery",
+   "kind": "film",
+   "opening": "sentence",
+   "hook": "Tugboats are going electric. One now packs 7,100 horsepower.",
+   "lines": [
+    "Tugboats are going electric. One now packs 7,100 horsepower.",
+    "It runs on a giant battery.",
+    "It just reported for duty at a port.",
+    "And harbor work is heavy work."
+   ],
+   "ask": "Should every port get one?",
+   "bsky": true,
+   "igTags": 5,
+   "arms": {
+    "open": "title",
+    "voice": "af_heart",
+    "pace": "1.25",
+    "ending": "ask",
+    "tags": "popular",
+    "ytTags": "30"
+   },
+   "topic": "giant",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 2,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
    "key": "22385c5d3e15-q",
    "day": "2026-12-28",
    "headline": "Mammoth Solar in Indiana adds 2 million panels, reaching 1.3 GW",
@@ -349,7 +390,7 @@
    "ask": "Would you drive one?",
    "igTags": 3,
    "yt": {
-    "views": 40,
+    "views": 41,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -535,7 +576,7 @@
     "ig_reels_avg_watch_time": 2282
    },
    "yt": {
-    "views": 97,
+    "views": 99,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2167,7 +2208,7 @@
     "ig_reels_avg_watch_time": 676
    },
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2522,7 +2563,7 @@
     "ig_reels_avg_watch_time": 805
    },
    "yt": {
-    "views": 20,
+    "views": 21,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4365,7 +4406,7 @@
     "ig_reels_avg_watch_time": 969
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4938,7 +4979,7 @@
     "ig_reels_avg_watch_time": 1429
    },
    "yt": {
-    "views": 14,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
