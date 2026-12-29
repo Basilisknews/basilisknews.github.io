@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-29T20:30:00.725Z",
+ "updated": "2026-12-29T20:36:13.755Z",
  "platforms": {
   "bluesky": {
    "posts": 211,
-   "scored": 160,
-   "avg": 3.2,
+   "scored": 163,
+   "avg": 3.1,
    "dims": {
     "hook": [
      {
       "arm": "hook",
-      "n": 4,
-      "avg": 2
+      "n": 5,
+      "avg": 1.6
      },
      {
       "arm": "curiosity",
@@ -29,8 +29,8 @@
      },
      {
       "arm": "headline",
-      "n": 116,
-      "avg": 3.7
+      "n": 118,
+      "avg": 3.6
      },
      {
       "arm": "question",
@@ -41,8 +41,8 @@
     "tags": [
      {
       "arm": "max",
-      "n": 142,
-      "avg": 3.5
+      "n": 145,
+      "avg": 3.4
      }
     ],
     "cta": [
@@ -53,15 +53,15 @@
      },
      {
       "arm": "arrow",
-      "n": 135,
-      "avg": 3.3
+      "n": 138,
+      "avg": 3.2
      }
     ],
     "look": [
      {
       "arm": "dark",
-      "n": 73,
-      "avg": 3.8
+      "n": 76,
+      "avg": 3.6
      },
      {
       "arm": "bright",
@@ -72,8 +72,8 @@
     "format": [
      {
       "arm": "link",
-      "n": 81,
-      "avg": 3.3
+      "n": 84,
+      "avg": 3.1
      }
     ],
     "slot": [
@@ -89,8 +89,8 @@
      },
      {
       "arm": "evening",
-      "n": 70,
-      "avg": 3.7
+      "n": 73,
+      "avg": 3.6
      },
      {
       "arm": "late",
@@ -136,9 +136,9 @@
    ]
   },
   "mastodon": {
-   "posts": 179,
-   "scored": 131,
-   "avg": 2.2,
+   "posts": 191,
+   "scored": 133,
+   "avg": 2.1,
    "dims": {
     "lead": [
      {
@@ -158,8 +158,8 @@
      },
      {
       "arm": "stakes",
-      "n": 21,
-      "avg": 2.8
+      "n": 23,
+      "avg": 2.5
      }
     ],
     "body": [
@@ -170,14 +170,14 @@
      },
      {
       "arm": "full",
-      "n": 28,
+      "n": 30,
       "avg": 1.1
      }
     ],
     "tags": [
      {
       "arm": "max",
-      "n": 113,
+      "n": 115,
       "avg": 2.3
      }
     ],
@@ -194,8 +194,8 @@
      },
      {
       "arm": "evening",
-      "n": 62,
-      "avg": 2.7
+      "n": 64,
+      "avg": 2.6
      },
      {
       "arm": "late",
