@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:30:57.076Z",
+ "updated": "2026-12-30T20:30:49.150Z",
  "reels": [
   {
    "key": "9ef7a5e29102-q",
@@ -72,13 +72,13 @@
    },
    "topic": "money",
    "ig": {
-    "views": 3,
-    "reach": 3,
+    "views": 4,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2468
+    "ig_reels_avg_watch_time": 2123
    },
    "yt": {
     "views": 54,
@@ -234,17 +234,17 @@
    },
    "topic": "car",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 5,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1207
    },
    "yt": {
-    "views": 1,
-    "likes": 0,
+    "views": 127,
+    "likes": 1,
     "comments": 0,
     "privacy": "public"
    }
@@ -345,7 +345,7 @@
     "ig_reels_avg_watch_time": 3808
    },
    "yt": {
-    "views": 54,
+    "views": 55,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -543,16 +543,16 @@
    },
    "topic": "giant",
    "ig": {
-    "views": 6,
-    "reach": 5,
+    "views": 7,
+    "reach": 6,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 4379
+    "ig_reels_avg_watch_time": 4082
    },
    "yt": {
-    "views": 24,
+    "views": 22,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -609,7 +609,7 @@
     "ig_reels_avg_watch_time": 2209
    },
    "yt": {
-    "views": 43,
+    "views": 37,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -847,7 +847,7 @@
    "bsky": true,
    "igTags": 5,
    "yt": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1003,7 +1003,7 @@
    "style": "question",
    "igTags": 5,
    "yt": {
-    "views": 3,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -6134,7 +6134,7 @@
     "ig_reels_avg_watch_time": 703
    },
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
