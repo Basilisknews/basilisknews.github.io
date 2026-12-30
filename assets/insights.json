@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-30T05:14:20.786Z",
- "sessions": 1289,
+ "updated": "2026-12-30T09:30:22.999Z",
+ "sessions": 1298,
  "multiPage": 25,
- "newVisitors": 1252,
+ "newVisitors": 1261,
  "returning": 37,
  "device": {
   "mobile": 256,
-  "desktop": 1036
+  "desktop": 1045
  },
  "sources": {
   "facebook": 23,
   "instagram": 0,
-  "bluesky": 210,
-  "mastodon": 127,
+  "bluesky": 211,
+  "mastodon": 129,
   "google": 9,
   "bing": 1,
   "duckduckgo": 0,
@@ -24,13 +24,13 @@
   "shares": 5,
   "ads": 0,
   "email": 0,
-  "direct": 254,
-  "other": 182
+  "direct": 259,
+  "other": 184
  },
  "hours": [
   32,
-  41,
-  37,
+  42,
+  38,
   38,
   54,
   40,
@@ -41,11 +41,11 @@
   82,
   75,
   99,
-  87,
+  89,
   76,
-  70,
-  92,
-  80,
+  71,
+  95,
+  81,
   65,
   46,
   52,
@@ -57,7 +57,7 @@
   165,
   241,
   285,
-  188,
+  197,
   137,
   156,
   187
@@ -80,7 +80,7 @@
   "Energy": {
    "seen": 43,
    "clicked": 0,
-   "reads": 444,
+   "reads": 446,
    "engaged": 9,
    "rate": 0,
    "engagedShare": 2
@@ -88,7 +88,7 @@
   "Transport": {
    "seen": 22,
    "clicked": 0,
-   "reads": 385,
+   "reads": 386,
    "engaged": 13,
    "rate": 0,
    "engagedShare": 3
@@ -96,7 +96,7 @@
   "Cities": {
    "seen": 14,
    "clicked": 0,
-   "reads": 57,
+   "reads": 58,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -112,7 +112,7 @@
   "Policy": {
    "seen": 9,
    "clicked": 0,
-   "reads": 127,
+   "reads": 131,
    "engaged": 1,
    "rate": 0,
    "engagedShare": 1
@@ -120,7 +120,7 @@
   "Business": {
    "seen": 13,
    "clicked": 0,
-   "reads": 120,
+   "reads": 121,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
