@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:00:49.284Z",
+ "updated": "2026-12-30T11:53:38.191Z",
  "reels": [
   {
    "key": "aa81b7d7d9bc-q",
@@ -72,16 +72,16 @@
    },
    "topic": "home",
    "ig": {
-    "views": 1,
-    "reach": 1,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 776
+    "ig_reels_avg_watch_time": 3808
    },
    "yt": {
-    "views": 49,
+    "views": 51,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -174,16 +174,16 @@
    },
    "topic": "car",
    "ig": {
-    "views": 20,
-    "reach": 19,
+    "views": 25,
+    "reach": 23,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2196
+    "ig_reels_avg_watch_time": 2920
    },
    "yt": {
-    "views": 49,
+    "views": 53,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -279,13 +279,13 @@
    },
    "topic": "giant",
    "ig": {
-    "views": 2,
-    "reach": 1,
+    "views": 5,
+    "reach": 4,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 11481
+    "ig_reels_avg_watch_time": 4115
    },
    "yt": {
     "views": 24,
@@ -336,16 +336,16 @@
    },
    "topic": "giant",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 7,
+    "reach": 7,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 1463
    },
    "yt": {
-    "views": 0,
+    "views": 39,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -479,7 +479,7 @@
    "ask": "Would you drive one?",
    "igTags": 3,
    "yt": {
-    "views": 45,
+    "views": 46,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -509,7 +509,7 @@
     "ig_reels_avg_watch_time": 1141
    },
    "yt": {
-    "views": 32,
+    "views": 33,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -561,7 +561,7 @@
    "bsky": true,
    "igTags": 3,
    "yt": {
-    "views": 15,
+    "views": 16,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -583,7 +583,7 @@
    "bsky": true,
    "igTags": 5,
    "yt": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -635,7 +635,7 @@
     "ig_reels_avg_watch_time": 2686
    },
    "yt": {
-    "views": 6,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -665,7 +665,7 @@
     "ig_reels_avg_watch_time": 2282
    },
    "yt": {
-    "views": 109,
+    "views": 117,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -739,7 +739,7 @@
    "style": "question",
    "igTags": 5,
    "yt": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -956,7 +956,7 @@
     "ig_reels_avg_watch_time": 4921
    },
    "yt": {
-    "views": 9,
+    "views": 11,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1770,7 +1770,7 @@
     "ig_reels_avg_watch_time": 13861
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2449,7 +2449,7 @@
     "ig_reels_avg_watch_time": 3102
    },
    "yt": {
-    "views": 12,
+    "views": 13,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3737,7 +3737,7 @@
    "style": "record",
    "bsky": true,
    "yt": {
-    "views": 23,
+    "views": 24,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4495,7 +4495,7 @@
     "ig_reels_avg_watch_time": 969
    },
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -8009,7 +8009,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 16,
+    "views": 17,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -12392,7 +12392,7 @@
     "ig_reels_avg_watch_time": 4098
    },
    "yt": {
-    "views": 176,
+    "views": 178,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -13605,37 +13605,6 @@
     "likes": 1,
     "comments": 0,
     "privacy": "public"
-   }
-  },
-  {
-   "key": "21a12b16f5fe",
-   "day": "2026-12-08",
-   "headline": "Hydrogen truck completes 1,046 km Vancouver to Calgary test",
-   "kind": "fact",
-   "opening": "sentence",
-   "hook": "A truck just crossed the Rockies. The fuel? Hydrogen.",
-   "lines": [
-    "Vancouver.",
-    "Over the mountains.",
-    "Into Calgary."
-   ],
-   "length": 14,
-   "fb": {
-    "post_video_avg_time_watched": 25265,
-    "post_video_view_time": 25265,
-    "blue_reels_play_count": 1,
-    "fb_reels_total_plays": 3,
-    "fb_reels_replay_count": 2,
-    "post_video_followers": 0
-   },
-   "ig": {
-    "views": 5,
-    "reach": 4,
-    "likes": 1,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "ig_reels_avg_watch_time": 2352
    }
   }
  ]

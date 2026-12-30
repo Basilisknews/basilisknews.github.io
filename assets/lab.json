@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T04:00:00.735Z",
+ "updated": "2026-12-30T13:30:00.614Z",
  "platforms": {
   "bluesky": {
-   "posts": 211,
-   "scored": 169,
-   "avg": 3.1,
+   "posts": 217,
+   "scored": 181,
+   "avg": 3,
    "dims": {
     "hook": [
      {
@@ -14,8 +14,8 @@
      },
      {
       "arm": "curiosity",
-      "n": 12,
-      "avg": 1.8
+      "n": 13,
+      "avg": 2
      },
      {
       "arm": "number",
@@ -24,63 +24,63 @@
      },
      {
       "arm": "stakes",
-      "n": 16,
-      "avg": 2.4
+      "n": 17,
+      "avg": 2.2
      },
      {
       "arm": "headline",
-      "n": 121,
-      "avg": 3.6
+      "n": 130,
+      "avg": 3.5
      },
      {
       "arm": "question",
-      "n": 3,
+      "n": 4,
       "avg": 3
      }
     ],
     "tags": [
      {
       "arm": "max",
-      "n": 151,
-      "avg": 3.4
+      "n": 163,
+      "avg": 3.3
      }
     ],
     "cta": [
      {
       "arm": "none",
-      "n": 26,
-      "avg": 2.7
+      "n": 28,
+      "avg": 2.5
      },
      {
       "arm": "arrow",
-      "n": 143,
-      "avg": 3.2
+      "n": 153,
+      "avg": 3.1
      }
     ],
     "look": [
      {
       "arm": "dark",
-      "n": 80,
-      "avg": 3.6
+      "n": 91,
+      "avg": 3.4
      },
      {
       "arm": "bright",
-      "n": 71,
+      "n": 72,
       "avg": 3.2
      }
     ],
     "format": [
      {
       "arm": "link",
-      "n": 90,
-      "avg": 3.1
+      "n": 102,
+      "avg": 3
      }
     ],
     "slot": [
      {
       "arm": "morning",
-      "n": 24,
-      "avg": 2.4
+      "n": 25,
+      "avg": 2.3
      },
      {
       "arm": "noon",
@@ -89,12 +89,12 @@
      },
      {
       "arm": "evening",
-      "n": 79,
-      "avg": 3.5
+      "n": 88,
+      "avg": 3.3
      },
      {
       "arm": "late",
-      "n": 44,
+      "n": 46,
       "avg": 3
      }
     ]
@@ -136,20 +136,20 @@
    ]
   },
   "mastodon": {
-   "posts": 191,
-   "scored": 138,
-   "avg": 2.1,
+   "posts": 197,
+   "scored": 149,
+   "avg": 2.4,
    "dims": {
     "lead": [
      {
       "arm": "headline",
-      "n": 29,
+      "n": 32,
       "avg": 2.2
      },
      {
       "arm": "hook",
-      "n": 79,
-      "avg": 2.1
+      "n": 87,
+      "avg": 2.5
      },
      {
       "arm": "number",
@@ -165,27 +165,27 @@
     "body": [
      {
       "arm": "short",
-      "n": 108,
-      "avg": 2.4
+      "n": 118,
+      "avg": 2.7
      },
      {
       "arm": "full",
-      "n": 30,
-      "avg": 1.1
+      "n": 31,
+      "avg": 1
      }
     ],
     "tags": [
      {
       "arm": "max",
-      "n": 120,
-      "avg": 2.3
+      "n": 131,
+      "avg": 2.5
      }
     ],
     "slot": [
      {
       "arm": "morning",
-      "n": 29,
-      "avg": 1.9
+      "n": 32,
+      "avg": 1.8
      },
      {
       "arm": "noon",
@@ -194,20 +194,20 @@
      },
      {
       "arm": "evening",
-      "n": 68,
-      "avg": 2.6
+      "n": 75,
+      "avg": 3.1
      },
      {
       "arm": "late",
-      "n": 9,
+      "n": 10,
       "avg": 2.7
      }
     ]
    },
    "best": [
     {
-     "headline": "U.S. solar passes 300 GW as solar and storage lead 2026 additions",
-     "score": 22,
+     "headline": "DOE renames its nuclear cleanup office",
+     "score": 28,
      "arms": {
       "lead": "hook",
       "body": "short",
@@ -216,23 +216,23 @@
      }
     },
     {
-     "headline": "Data center boom brings deadly air pollution, Grist charts show",
-     "score": 22,
+     "headline": "Volvo to offer cash back for charging your EV at home",
+     "score": 23,
      "arms": {
-      "lead": "stakes",
+      "lead": "hook",
       "body": "short",
       "tags": "max",
-      "slot": "morning"
+      "slot": "evening"
      }
     },
     {
-     "headline": "Dow released likely carcinogen into Mississippi River, report says",
-     "score": 20,
+     "headline": "U.S. solar passes 300 GW as solar and storage lead 2026 additions",
+     "score": 22,
      "arms": {
-      "lead": "stakes",
+      "lead": "hook",
       "body": "short",
       "tags": "max",
-      "slot": "late"
+      "slot": "evening"
      }
     }
    ]
