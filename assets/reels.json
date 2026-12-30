@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:15:52.649Z",
+ "updated": "2026-12-30T18:30:57.076Z",
  "reels": [
   {
    "key": "9ef7a5e29102-q",
@@ -72,13 +72,13 @@
    },
    "topic": "money",
    "ig": {
-    "views": 2,
-    "reach": 2,
+    "views": 3,
+    "reach": 3,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 3163
+    "ig_reels_avg_watch_time": 2468
    },
    "yt": {
     "views": 54,
@@ -202,6 +202,63 @@
    "lines": [
     "Giant batteries.",
     "Across two countries.",
+    "California."
+   ],
+   "bsky": true,
+   "igTags": 5,
+   "tracker": true
+  },
+  {
+   "key": "f8a9b8a030c8-f",
+   "day": "2026-12-30",
+   "headline": "Volkswagen ID. Up: VW's affordable new EV gets Rivian-built software",
+   "kind": "film",
+   "opening": "sentence",
+   "hook": "Volkswagen is bringing back its little Up, as an affordable electric car.",
+   "lines": [
+    "Volkswagen is bringing back the Up.",
+    "This is the old one, and it was tiny.",
+    "The new one is electric, and it's called the ID. Up.",
+    "It'll be VW's entry-level EV, with software developed with Rivian."
+   ],
+   "ask": "Would you drive one?",
+   "bsky": true,
+   "igTags": 5,
+   "arms": {
+    "open": "question",
+    "voice": "af_bella",
+    "pace": "1.25",
+    "ending": "ask",
+    "tags": "story",
+    "ytTags": "15"
+   },
+   "topic": "car",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 1,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "t-us-top-9",
+   "day": "2026-12-30",
+   "headline": "California leads our U.S. clean energy tracker with 9 entries",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "One state keeps showing up on our clean energy list. Which?",
+   "lines": [
+    "Solar.",
+    "Batteries.",
     "California."
    ],
    "bsky": true,
@@ -390,7 +447,7 @@
     "ig_reels_avg_watch_time": 2920
    },
    "yt": {
-    "views": 58,
+    "views": 64,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -486,13 +543,13 @@
    },
    "topic": "giant",
    "ig": {
-    "views": 5,
-    "reach": 4,
+    "views": 6,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 4115
+    "ig_reels_avg_watch_time": 4379
    },
    "yt": {
     "views": 24,
@@ -543,13 +600,13 @@
    },
    "topic": "giant",
    "ig": {
-    "views": 10,
-    "reach": 9,
+    "views": 11,
+    "reach": 10,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2271
+    "ig_reels_avg_watch_time": 2209
    },
    "yt": {
     "views": 43,
@@ -2981,7 +3038,7 @@
     "ig_reels_avg_watch_time": 803
    },
    "yt": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -5895,7 +5952,7 @@
    "style": "question",
    "bsky": true,
    "yt": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -5946,7 +6003,7 @@
    "style": "stakes",
    "bsky": true,
    "yt": {
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -7888,7 +7945,7 @@
     "ig_reels_avg_watch_time": 3135
    },
    "yt": {
-    "views": 9,
+    "views": 10,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
