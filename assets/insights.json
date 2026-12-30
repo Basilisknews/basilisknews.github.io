@@ -1,75 +1,75 @@
 {
- "updated": "2026-12-30T13:49:13.694Z",
- "sessions": 1309,
+ "updated": "2026-12-30T18:05:22.880Z",
+ "sessions": 1320,
  "multiPage": 25,
- "newVisitors": 1272,
- "returning": 37,
+ "newVisitors": 1282,
+ "returning": 38,
  "device": {
-  "mobile": 259,
-  "desktop": 1053
+  "mobile": 263,
+  "desktop": 1060
  },
  "sources": {
   "facebook": 23,
   "instagram": 0,
-  "bluesky": 213,
-  "mastodon": 132,
+  "bluesky": 215,
+  "mastodon": 135,
   "google": 9,
   "bing": 1,
   "duckduckgo": 0,
   "x": 0,
   "reddit": 0,
   "linkedin": 0,
-  "youtube": 523,
+  "youtube": 525,
   "groups": 0,
   "shares": 5,
   "ads": 0,
   "email": 0,
-  "direct": 263,
+  "direct": 267,
   "other": 184
  },
  "hours": [
   32,
-  42,
+  43,
   38,
   39,
   55,
   41,
   56,
   94,
-  87,
-  66,
-  82,
-  75,
-  99,
+  88,
+  67,
+  83,
+  78,
+  100,
   91,
   76,
   71,
   95,
-  81,
+  82,
   66,
   46,
   53,
   64,
-  35,
-  39
+  37,
+  40
  ],
  "weekdays": [
   165,
   241,
   285,
-  208,
-  137,
+  218,
+  138,
   156,
   187
  ],
  "depth": {
-  "25": 184,
-  "50": 170,
-  "75": 123,
-  "100": 87
+  "25": 186,
+  "50": 171,
+  "75": 124,
+  "100": 88
  },
  "dwell": {
-  "0-10": 73,
+  "0-10": 76,
   "10-30": 75,
   "30-60": 17,
   "60-120": 6,
@@ -80,7 +80,7 @@
   "Energy": {
    "seen": 43,
    "clicked": 0,
-   "reads": 450,
+   "reads": 452,
    "engaged": 9,
    "rate": 0,
    "engagedShare": 2
@@ -88,7 +88,7 @@
   "Transport": {
    "seen": 22,
    "clicked": 0,
-   "reads": 390,
+   "reads": 393,
    "engaged": 13,
    "rate": 0,
    "engagedShare": 3
@@ -104,7 +104,7 @@
   "Nature": {
    "seen": 14,
    "clicked": 0,
-   "reads": 91,
+   "reads": 92,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -112,7 +112,7 @@
   "Policy": {
    "seen": 9,
    "clicked": 0,
-   "reads": 131,
+   "reads": 133,
    "engaged": 1,
    "rate": 0,
    "engagedShare": 1
@@ -120,7 +120,7 @@
   "Business": {
    "seen": 13,
    "clicked": 0,
-   "reads": 121,
+   "reads": 122,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -128,7 +128,7 @@
   "Science": {
    "seen": 12,
    "clicked": 0,
-   "reads": 85,
+   "reads": 87,
    "engaged": 1,
    "rate": 0,
    "engagedShare": 1

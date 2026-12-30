@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:02:19.086Z",
+ "updated": "2026-12-30T16:15:52.649Z",
  "reels": [
   {
    "key": "9ef7a5e29102-q",
@@ -72,16 +72,16 @@
    },
    "topic": "money",
    "ig": {
-    "views": 1,
-    "reach": 0,
+    "views": 2,
+    "reach": 2,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 3163
    },
    "yt": {
-    "views": 0,
+    "views": 54,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -146,6 +146,67 @@
    ],
    "style": "stakes",
    "igTags": 5
+  },
+  {
+   "key": "43bdb46d4867",
+   "day": "2026-12-30",
+   "headline": "China coal plant uses 7,300 tons of molten salt to make room for wind",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "A coal plant just filled up on melted salt. How much?",
+   "lines": [
+    "A cold night.",
+    "Homes stay warm.",
+    "The wind takes over."
+   ],
+   "style": "question",
+   "igTags": 5
+  },
+  {
+   "key": "43e71168b00e",
+   "day": "2026-12-30",
+   "headline": "U.S. solar plants fall 8.6% short of energy forecasts on average",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Solar farms keep missing their targets. By how much?",
+   "lines": [
+    "Cloudy days.",
+    "A full grid.",
+    "Broken parts."
+   ],
+   "style": "question",
+   "igTags": 5
+  },
+  {
+   "key": "2b041933a04c",
+   "day": "2026-12-30",
+   "headline": "Two-sided solar panels may lose more power than models show",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Solar panels with two faces fooled the math. How was it caught?",
+   "lines": [
+    "Sun on the front.",
+    "Glow on the back.",
+    "Tested outdoors."
+   ],
+   "style": "reveal",
+   "igTags": 5
+  },
+  {
+   "key": "t-battery-top-5",
+   "day": "2026-12-30",
+   "headline": "California leads our battery tracker with 5 projects",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "One place leads our battery list. Guess which.",
+   "lines": [
+    "Giant batteries.",
+    "Across two countries.",
+    "California."
+   ],
+   "bsky": true,
+   "igTags": 5,
+   "tracker": true
   },
   {
    "key": "aa81b7d7d9bc-q",
@@ -227,7 +288,7 @@
     "ig_reels_avg_watch_time": 3808
    },
    "yt": {
-    "views": 52,
+    "views": 54,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -491,7 +552,7 @@
     "ig_reels_avg_watch_time": 2271
    },
    "yt": {
-    "views": 39,
+    "views": 43,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -707,7 +768,7 @@
    "bsky": true,
    "igTags": 3,
    "yt": {
-    "views": 15,
+    "views": 16,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -811,7 +872,7 @@
     "ig_reels_avg_watch_time": 2282
    },
    "yt": {
-    "views": 117,
+    "views": 119,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1207,7 +1268,7 @@
     "ig_reels_avg_watch_time": 1391
    },
    "yt": {
-    "views": 34,
+    "views": 35,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1575,7 +1636,7 @@
     "ig_reels_avg_watch_time": 1930
    },
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4417,7 +4478,7 @@
     "ig_reels_avg_watch_time": 2220
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"

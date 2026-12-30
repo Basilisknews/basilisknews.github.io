@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T14:02:19.085Z",
+ "updated": "2026-12-30T16:15:52.648Z",
  "posted": 9,
- "judged": 0,
+ "judged": 1,
  "perSide": 8,
  "tests": {
   "open": {
@@ -10,8 +10,8 @@
     {
      "arm": "title",
      "label": "a statement",
-     "films": 0,
-     "typical": null
+     "films": 1,
+     "typical": 8
     },
     {
      "arm": "question",
@@ -29,8 +29,8 @@
     {
      "arm": "af_heart",
      "label": "Heart",
-     "films": 0,
-     "typical": null
+     "films": 1,
+     "typical": 8
     },
     {
      "arm": "af_bella",
@@ -48,8 +48,8 @@
     {
      "arm": "1.12",
      "label": "normal",
-     "films": 0,
-     "typical": null
+     "films": 1,
+     "typical": 8
     },
     {
      "arm": "1.25",
@@ -67,8 +67,8 @@
     {
      "arm": "ask",
      "label": "question and follow line",
-     "films": 0,
-     "typical": null
+     "films": 1,
+     "typical": 8
     },
     {
      "arm": "loop",
@@ -86,8 +86,8 @@
     {
      "arm": "story",
      "label": "the story's own",
-     "films": 0,
-     "typical": null
+     "films": 1,
+     "typical": 8
     },
     {
      "arm": "popular",
@@ -105,8 +105,8 @@
     {
      "arm": "15",
      "label": "15",
-     "films": 0,
-     "typical": null
+     "films": 1,
+     "typical": 8
     },
     {
      "arm": "30",
@@ -119,5 +119,11 @@
    "status": "collecting"
   }
  },
- "subjects": []
+ "subjects": [
+  {
+   "topic": "other",
+   "films": 1,
+   "typical": 8
+  }
+ ]
 }
