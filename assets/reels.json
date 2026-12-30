@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:45:57.513Z",
+ "updated": "2026-12-30T03:00:49.284Z",
  "reels": [
   {
    "key": "aa81b7d7d9bc-q",
@@ -73,15 +73,15 @@
    "topic": "home",
    "ig": {
     "views": 1,
-    "reach": 0,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 776
    },
    "yt": {
-    "views": 48,
+    "views": 49,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -174,13 +174,13 @@
    },
    "topic": "car",
    "ig": {
-    "views": 18,
-    "reach": 17,
+    "views": 20,
+    "reach": 19,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2328
+    "ig_reels_avg_watch_time": 2196
    },
    "yt": {
     "views": 49,
@@ -279,6 +279,63 @@
    },
    "topic": "giant",
    "ig": {
+    "views": 2,
+    "reach": 1,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 11481
+   },
+   "yt": {
+    "views": 24,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "f05ec9b3b584",
+   "day": "2026-12-29",
+   "headline": "What homeowners complain about most with rooftop solar",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Researchers sorted years of solar complaints. How many were there?",
+   "lines": [
+    "Bad installs.",
+    "Tax credit changes.",
+    "Utility rules."
+   ],
+   "style": "question",
+   "bsky": true,
+   "igTags": 3
+  },
+  {
+   "key": "81f426497411-f",
+   "day": "2026-12-29",
+   "headline": "Cargo ships turn to wind power and sails to cut carbon emissions",
+   "kind": "film",
+   "opening": "sentence",
+   "hook": "Cargo ships are going back to wind power. Wait until you see the sails.",
+   "lines": [
+    "Cargo ships are going back to wind power.",
+    "But the new sails can look like this.",
+    "They let the wind do some of the work, and that cuts carbon.",
+    "And this is only the start."
+   ],
+   "ask": "Genius, or too strange?",
+   "bsky": true,
+   "igTags": 5,
+   "arms": {
+    "open": "question",
+    "voice": "af_heart",
+    "pace": "1.25",
+    "ending": "loop",
+    "tags": "story",
+    "ytTags": "30"
+   },
+   "topic": "giant",
+   "ig": {
     "views": 0,
     "reach": 0,
     "likes": 0,
@@ -288,11 +345,43 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 2,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
    }
+  },
+  {
+   "key": "7c65f3f972c4-q",
+   "day": "2026-12-29",
+   "headline": "Flywheel energy storage could pay back in three years at factories",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you bet on a giant wheel over a battery? Researchers ran the test.",
+   "lines": [
+    "Real factories.",
+    "One wheel each.",
+    "How many won?"
+   ],
+   "ask": "Wheel or battery?",
+   "bsky": true,
+   "igTags": 5
+  },
+  {
+   "key": "ab53fc9ef6a9",
+   "day": "2026-12-29",
+   "headline": "Grid battery failure rates have dropped 98% since 2018, EPRI finds",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Giant batteries now fail far less often. How big is the drop?",
+   "lines": [
+    "Better designs.",
+    "Outdoor containers.",
+    "Fewer fires?"
+   ],
+   "style": "question",
+   "bsky": true,
+   "igTags": 5
   },
   {
    "key": "22385c5d3e15-q",
@@ -348,7 +437,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 14,
+    "views": 15,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -390,7 +479,7 @@
    "ask": "Would you drive one?",
    "igTags": 3,
    "yt": {
-    "views": 41,
+    "views": 45,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -420,7 +509,7 @@
     "ig_reels_avg_watch_time": 1141
    },
    "yt": {
-    "views": 30,
+    "views": 32,
     "likes": 1,
     "comments": 0,
     "privacy": "public"
@@ -546,7 +635,7 @@
     "ig_reels_avg_watch_time": 2686
    },
    "yt": {
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -576,7 +665,7 @@
     "ig_reels_avg_watch_time": 2282
    },
    "yt": {
-    "views": 99,
+    "views": 109,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -714,7 +803,7 @@
     "ig_reels_avg_watch_time": 1221
    },
    "yt": {
-    "views": 6,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1371,7 +1460,7 @@
     "ig_reels_avg_watch_time": 666
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1650,7 +1739,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4103,7 +4192,7 @@
    ],
    "ask": "What boat should go electric next?",
    "yt": {
-    "views": 7,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4979,7 +5068,7 @@
     "ig_reels_avg_watch_time": 1429
    },
    "yt": {
-    "views": 12,
+    "views": 15,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -5629,7 +5718,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -7473,7 +7562,7 @@
     "ig_reels_avg_watch_time": 1493
    },
    "yt": {
-    "views": 9,
+    "views": 10,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
