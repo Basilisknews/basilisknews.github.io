@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:51:02.367Z",
+ "updated": "2026-12-30T00:57:55.044Z",
  "networks": {
   "youtube": {
    "ok": true,
@@ -9,8 +9,8 @@
    "followersLabel": "subscribers",
    "posts": 387,
    "week": {
-    "posts": 253,
-    "views": 1587,
+    "posts": 250,
+    "views": 1604,
     "likes": 1,
     "comments": 0
    }
@@ -23,11 +23,11 @@
    "followersLabel": "followers",
    "posts": 517,
    "week": {
-    "posts": 172,
+    "posts": 166,
     "likes": 2,
     "comments": 1,
     "reach": 819,
-    "views": 953,
+    "views": 956,
     "profileViews": 3
    }
   },
@@ -52,12 +52,12 @@
    "url": "https://bsky.app/profile/serpentinenews.bsky.social",
    "followers": 20,
    "followersLabel": "followers",
-   "posts": 649,
+   "posts": 650,
    "week": {
-    "posts": 310,
-    "likes": 175,
-    "reposts": 80,
-    "comments": 83
+    "posts": 307,
+    "likes": 174,
+    "reposts": 79,
+    "comments": 80
    }
   },
   "mastodon": {
@@ -68,9 +68,9 @@
    "followersLabel": "followers",
    "posts": 366,
    "week": {
-    "posts": 192,
-    "likes": 35,
-    "reposts": 23,
+    "posts": 189,
+    "likes": 34,
+    "reposts": 22,
     "comments": 7
    }
   }
