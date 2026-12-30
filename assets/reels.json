@@ -1,6 +1,152 @@
 {
- "updated": "2026-12-30T11:53:38.191Z",
+ "updated": "2026-12-30T14:02:19.086Z",
  "reels": [
+  {
+   "key": "9ef7a5e29102-q",
+   "day": "2026-12-30",
+   "headline": "Over 300 driverless electric haul trucks work at China's Yimin mine",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you work beside a driverless giant? It never stops to charge.",
+   "lines": [
+    "Battery empty.",
+    "A robot swaps it.",
+    "Back to work."
+   ],
+   "ask": "Cool or creepy?",
+   "igTags": 5
+  },
+  {
+   "key": "02caa6177727-q",
+   "day": "2026-12-30",
+   "headline": "Atlanta family of four saved almost $30,000 living with one car",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Could your family live with one car? One in Atlanta did the math.",
+   "lines": [
+    "Insurance.",
+    "Gas.",
+    "Car payments."
+   ],
+   "ask": "Could you live with one car?",
+   "igTags": 3
+  },
+  {
+   "key": "43bdb46d4867-q",
+   "day": "2026-12-30",
+   "headline": "China coal plant uses 7,300 tons of molten salt to make room for wind",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Can a coal plant go silent and still heat homes? This one can.",
+   "lines": [
+    "Grid power: zero.",
+    "Radiators: on.",
+    "Thanks to hot salt."
+   ],
+   "ask": "Smart fix or should it close?",
+   "igTags": 3
+  },
+  {
+   "key": "02caa6177727-f",
+   "day": "2026-12-30",
+   "headline": "Atlanta family of four saved almost $30,000 living with one car",
+   "kind": "film",
+   "opening": "sentence",
+   "hook": "A family of four kept just one car and saved almost $30,000.",
+   "lines": [
+    "A family of four saved almost $30,000 by living with one car.",
+    "That's insurance, gas and car payments.",
+    "They didn't quit driving. They just swapped a few short trips a week.",
+    "And they did it in Atlanta, with e-bikes and public transit."
+   ],
+   "ask": "Could you do it?",
+   "bsky": true,
+   "igTags": 5,
+   "arms": {
+    "open": "title",
+    "voice": "af_bella",
+    "pace": "1.25",
+    "ending": "loop",
+    "tags": "popular",
+    "ytTags": "15"
+   },
+   "topic": "money",
+   "ig": {
+    "views": 1,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "43e71168b00e-q",
+   "day": "2026-12-30",
+   "headline": "U.S. solar plants fall 8.6% short of energy forecasts on average",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Who's to blame when a solar farm falls short? Maybe not the panels.",
+   "lines": [
+    "The weather?",
+    "The grid?",
+    "The machines?"
+   ],
+   "ask": "What would you blame first?",
+   "igTags": 3
+  },
+  {
+   "key": "2b041933a04c-q",
+   "day": "2026-12-30",
+   "headline": "Two-sided solar panels may lose more power than models show",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you buy a panel that works on both sides? Check the fine print.",
+   "lines": [
+    "Front: sunlight.",
+    "Back: reflections.",
+    "Uneven light."
+   ],
+   "ask": "One side or two?",
+   "igTags": 3
+  },
+  {
+   "key": "9ef7a5e29102",
+   "day": "2026-12-30",
+   "headline": "Over 300 driverless electric haul trucks work at China's Yimin mine",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "A mine is full of trucks with no drivers. Guess how many.",
+   "lines": [
+    "One open pit.",
+    "Running day and night.",
+    "Batteries, not diesel."
+   ],
+   "style": "reveal",
+   "igTags": 3
+  },
+  {
+   "key": "02caa6177727",
+   "day": "2026-12-30",
+   "headline": "Atlanta family of four saved almost $30,000 living with one car",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "An Atlanta family skipped the second car. What did it save?",
+   "lines": [
+    "Family of four.",
+    "A few trips by bike.",
+    "No second payment."
+   ],
+   "style": "stakes",
+   "igTags": 5
+  },
   {
    "key": "aa81b7d7d9bc-q",
    "day": "2026-12-29",
@@ -81,7 +227,7 @@
     "ig_reels_avg_watch_time": 3808
    },
    "yt": {
-    "views": 51,
+    "views": 52,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -183,7 +329,7 @@
     "ig_reels_avg_watch_time": 2920
    },
    "yt": {
-    "views": 53,
+    "views": 58,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -336,13 +482,13 @@
    },
    "topic": "giant",
    "ig": {
-    "views": 7,
-    "reach": 7,
+    "views": 10,
+    "reach": 9,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1463
+    "ig_reels_avg_watch_time": 2271
    },
    "yt": {
     "views": 39,
@@ -561,7 +707,7 @@
    "bsky": true,
    "igTags": 3,
    "yt": {
-    "views": 16,
+    "views": 15,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2774,7 +2920,7 @@
     "ig_reels_avg_watch_time": 803
    },
    "yt": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3296,7 +3442,7 @@
     "ig_reels_avg_watch_time": 1750
    },
    "yt": {
-    "views": 7,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -6362,7 +6508,7 @@
    "ask": "Would you put solar on a snowy roof?",
    "bsky": true,
    "yt": {
-    "views": 9,
+    "views": 10,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -7980,7 +8126,7 @@
     "ig_reels_avg_watch_time": 1200
    },
    "yt": {
-    "views": 7,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
