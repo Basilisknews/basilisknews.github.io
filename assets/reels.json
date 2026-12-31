@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:03:43.885Z",
+ "updated": "2026-12-31T03:00:47.445Z",
  "reels": [
   {
    "key": "9ef7a5e29102-q",
@@ -243,7 +243,7 @@
     "ig_reels_avg_watch_time": 1112
    },
    "yt": {
-    "views": 142,
+    "views": 154,
     "likes": 2,
     "comments": 0,
     "privacy": "public"
@@ -316,7 +316,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 89,
+    "views": 100,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -412,6 +412,38 @@
    }
   },
   {
+   "key": "0b1179de93bb",
+   "day": "2026-12-30",
+   "headline": "March Air Reserve Base in California gets a 70 kW solar array",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "The Air Force just put up solar panels. What's the contract worth?",
+   "lines": [
+    "A California air base.",
+    "New kind of panel.",
+    "Electronics inside."
+   ],
+   "style": "question",
+   "bsky": true,
+   "igTags": 5
+  },
+  {
+   "key": "12846e545aa2-q",
+   "day": "2026-12-30",
+   "headline": "China brings back EV subsidies for 2027 and drops gas cars",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Should gas cars get a discount? China just cut them off.",
+   "lines": [
+    "Electric? Yes.",
+    "Plug-in hybrid? Yes.",
+    "Gas? No."
+   ],
+   "ask": "Fair or not?",
+   "bsky": true,
+   "igTags": 5
+  },
+  {
    "key": "aa81b7d7d9bc-q",
    "day": "2026-12-29",
    "headline": "Ireland breaks its wind power record, 10 months after the last one",
@@ -491,7 +523,7 @@
     "ig_reels_avg_watch_time": 3808
    },
    "yt": {
-    "views": 57,
+    "views": 58,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1075,7 +1107,7 @@
     "ig_reels_avg_watch_time": 2282
    },
    "yt": {
-    "views": 119,
+    "views": 120,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
