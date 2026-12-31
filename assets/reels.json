@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:46:31.943Z",
+ "updated": "2026-12-31T01:03:43.885Z",
  "reels": [
   {
    "key": "9ef7a5e29102-q",
@@ -72,13 +72,13 @@
    },
    "topic": "money",
    "ig": {
-    "views": 5,
-    "reach": 5,
+    "views": 12,
+    "reach": 8,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 3724
+    "ig_reels_avg_watch_time": 6310
    },
    "yt": {
     "views": 54,
@@ -243,8 +243,8 @@
     "ig_reels_avg_watch_time": 1112
    },
    "yt": {
-    "views": 127,
-    "likes": 1,
+    "views": 142,
+    "likes": 2,
     "comments": 0,
     "privacy": "public"
    }
@@ -316,7 +316,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 6,
+    "views": 89,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -337,6 +337,79 @@
    "style": "reveal",
    "bsky": true,
    "igTags": 3
+  },
+  {
+   "key": "7ceff70b39a1-q",
+   "day": "2026-12-30",
+   "headline": "U.S. has issued 97 emergency power orders since May 2025",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Does it feel like a power emergency? The U.S. says it is.",
+   "lines": [
+    "Lights are on.",
+    "Orders are too.",
+    "Right now."
+   ],
+   "ask": "Emergency or new normal?",
+   "bsky": true,
+   "igTags": 5
+  },
+  {
+   "key": "1ce3b7f6aff6-q",
+   "day": "2026-12-30",
+   "headline": "UK retailer Co-op tests a 19-tonne electric DAF delivery truck",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you want electric trucks behind your store? Co-op is testing one.",
+   "lines": [
+    "Many stops.",
+    "No exhaust.",
+    "One big truck."
+   ],
+   "ask": "Quieter street: worth it?",
+   "bsky": true,
+   "igTags": 5
+  },
+  {
+   "key": "26e4e4cb01bd-f",
+   "day": "2026-12-30",
+   "headline": "Microplastics can seed clouds and may affect the climate",
+   "kind": "film",
+   "opening": "sentence",
+   "hook": "Tiny bits of plastic can make clouds. What does that do to the climate?",
+   "lines": [
+    "Tiny bits of plastic can help make clouds.",
+    "Yes, plastic. The same stuff that washes up on beaches.",
+    "Those tiny bits can soak up sunlight, too.",
+    "What does that do to the climate? Scientists are only starting to find out."
+   ],
+   "ask": "Does that worry you?",
+   "bsky": true,
+   "igTags": 5,
+   "arms": {
+    "open": "title",
+    "voice": "af_bella",
+    "pace": "1.25",
+    "ending": "ask",
+    "tags": "story",
+    "ytTags": "30"
+   },
+   "topic": "nature",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 0,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
   },
   {
    "key": "aa81b7d7d9bc-q",
@@ -520,7 +593,7 @@
     "ig_reels_avg_watch_time": 2920
    },
    "yt": {
-    "views": 67,
+    "views": 76,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -673,13 +746,13 @@
    },
    "topic": "giant",
    "ig": {
-    "views": 13,
-    "reach": 11,
+    "views": 14,
+    "reach": 12,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2910
+    "ig_reels_avg_watch_time": 3166
    },
    "yt": {
     "views": 37,
@@ -1140,7 +1213,7 @@
     "ig_reels_avg_watch_time": 1221
    },
    "yt": {
-    "views": 7,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1492,7 +1565,7 @@
     "ig_reels_avg_watch_time": 680
    },
    "yt": {
-    "views": 14,
+    "views": 13,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2138,7 +2211,7 @@
     "ig_reels_avg_watch_time": 728
    },
    "yt": {
-    "views": 1,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -6627,7 +6700,7 @@
     "ig_reels_avg_watch_time": 1491
    },
    "yt": {
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -7105,7 +7178,7 @@
     "ig_reels_avg_watch_time": 1379
    },
    "yt": {
-    "views": 8,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -8257,7 +8330,7 @@
     "ig_reels_avg_watch_time": 3392
    },
    "yt": {
-    "views": 12,
+    "views": 13,
     "likes": 0,
     "comments": 0,
     "privacy": "public"

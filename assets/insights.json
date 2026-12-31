@@ -1,76 +1,76 @@
 {
- "updated": "2026-12-30T22:21:27.198Z",
- "sessions": 1337,
+ "updated": "2026-12-31T02:37:34.687Z",
+ "sessions": 1351,
  "multiPage": 25,
- "newVisitors": 1295,
- "returning": 42,
+ "newVisitors": 1308,
+ "returning": 43,
  "device": {
-  "mobile": 267,
-  "desktop": 1073
+  "mobile": 270,
+  "desktop": 1084
  },
  "sources": {
   "facebook": 23,
   "instagram": 0,
-  "bluesky": 215,
-  "mastodon": 140,
+  "bluesky": 218,
+  "mastodon": 144,
   "google": 9,
   "bing": 1,
   "duckduckgo": 0,
   "x": 0,
   "reddit": 0,
   "linkedin": 0,
-  "youtube": 528,
+  "youtube": 530,
   "groups": 0,
   "shares": 5,
   "ads": 0,
   "email": 0,
-  "direct": 276,
+  "direct": 281,
   "other": 184
  },
  "hours": [
   32,
-  43,
+  44,
   40,
   40,
   58,
   42,
-  56,
-  94,
-  88,
-  67,
+  57,
+  95,
+  91,
+  68,
   83,
   78,
   100,
   93,
-  80,
+  81,
   71,
-  96,
-  83,
+  97,
+  84,
   66,
-  46,
-  54,
-  64,
-  38,
+  48,
+  55,
+  65,
+  39,
   40
  ],
  "weekdays": [
   165,
   241,
   285,
-  228,
-  145,
+  235,
+  152,
   156,
   187
  ],
  "depth": {
-  "25": 186,
-  "50": 171,
-  "75": 124,
-  "100": 88
+  "25": 191,
+  "50": 176,
+  "75": 127,
+  "100": 91
  },
  "dwell": {
   "0-10": 80,
-  "10-30": 75,
+  "10-30": 78,
   "30-60": 17,
   "60-120": 6,
   "120+": 1
@@ -80,7 +80,7 @@
   "Energy": {
    "seen": 43,
    "clicked": 0,
-   "reads": 458,
+   "reads": 464,
    "engaged": 9,
    "rate": 0,
    "engagedShare": 2
@@ -88,7 +88,7 @@
   "Transport": {
    "seen": 22,
    "clicked": 0,
-   "reads": 399,
+   "reads": 400,
    "engaged": 13,
    "rate": 0,
    "engagedShare": 3
@@ -104,7 +104,7 @@
   "Nature": {
    "seen": 14,
    "clicked": 0,
-   "reads": 92,
+   "reads": 94,
    "engaged": 0,
    "rate": 0,
    "engagedShare": 0
@@ -112,7 +112,7 @@
   "Policy": {
    "seen": 9,
    "clicked": 0,
-   "reads": 134,
+   "reads": 135,
    "engaged": 1,
    "rate": 0,
    "engagedShare": 1
@@ -128,7 +128,7 @@
   "Science": {
    "seen": 12,
    "clicked": 0,
-   "reads": 90,
+   "reads": 94,
    "engaged": 1,
    "rate": 0,
    "engagedShare": 1

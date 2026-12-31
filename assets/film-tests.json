@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30T22:46:31.942Z",
- "posted": 11,
- "judged": 3,
+ "updated": "2026-12-31T01:03:43.884Z",
+ "posted": 12,
+ "judged": 4,
  "perSide": 8,
  "tests": {
   "open": {
@@ -16,8 +16,8 @@
     {
      "arm": "question",
      "label": "a question",
-     "films": 0,
-     "typical": null
+     "films": 1,
+     "typical": 42
     }
    ],
    "winner": null,
@@ -29,8 +29,8 @@
     {
      "arm": "af_heart",
      "label": "Heart",
-     "films": 3,
-     "typical": 7
+     "films": 4,
+     "typical": 11
     },
     {
      "arm": "af_bella",
@@ -48,8 +48,8 @@
     {
      "arm": "1.12",
      "label": "normal",
-     "films": 3,
-     "typical": 7
+     "films": 4,
+     "typical": 11
     },
     {
      "arm": "1.25",
@@ -73,8 +73,8 @@
     {
      "arm": "loop",
      "label": "straight back to the start",
-     "films": 0,
-     "typical": null
+     "films": 1,
+     "typical": 42
     }
    ],
    "winner": null,
@@ -92,8 +92,8 @@
     {
      "arm": "popular",
      "label": "the most popular",
-     "films": 0,
-     "typical": null
+     "films": 1,
+     "typical": 42
     }
    ],
    "winner": null,
@@ -105,8 +105,8 @@
     {
      "arm": "15",
      "label": "15",
-     "films": 3,
-     "typical": 7
+     "films": 4,
+     "typical": 11
     },
     {
      "arm": "30",
@@ -124,6 +124,11 @@
    "topic": "nature",
    "films": 1,
    "typical": 48
+  },
+  {
+   "topic": "car",
+   "films": 1,
+   "typical": 42
   },
   {
    "topic": "other",
