@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:00:47.445Z",
+ "updated": "2026-12-31T11:53:50.897Z",
  "reels": [
   {
    "key": "9ef7a5e29102-q",
@@ -243,7 +243,7 @@
     "ig_reels_avg_watch_time": 1112
    },
    "yt": {
-    "views": 154,
+    "views": 177,
     "likes": 2,
     "comments": 0,
     "privacy": "public"
@@ -307,16 +307,16 @@
    },
    "topic": "giant",
    "ig": {
-    "views": 0,
-    "reach": 0,
+    "views": 1,
+    "reach": 1,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 0
+    "ig_reels_avg_watch_time": 2940
    },
    "yt": {
-    "views": 100,
+    "views": 128,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -405,7 +405,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 0,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -625,7 +625,7 @@
     "ig_reels_avg_watch_time": 2920
    },
    "yt": {
-    "views": 76,
+    "views": 97,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -787,7 +787,7 @@
     "ig_reels_avg_watch_time": 3166
    },
    "yt": {
-    "views": 37,
+    "views": 40,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1129,7 +1129,7 @@
    "bsky": true,
    "igTags": 5,
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1503,7 +1503,7 @@
     "ig_reels_avg_watch_time": 1391
    },
    "yt": {
-    "views": 38,
+    "views": 40,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1687,7 +1687,7 @@
     "ig_reels_avg_watch_time": 0
    },
    "yt": {
-    "views": 17,
+    "views": 18,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2057,7 +2057,7 @@
     "ig_reels_avg_watch_time": 2134
    },
    "yt": {
-    "views": 9,
+    "views": 10,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2088,7 +2088,7 @@
     "ig_reels_avg_watch_time": 2651
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -2891,7 +2891,7 @@
     "ig_reels_avg_watch_time": 3102
    },
    "yt": {
-    "views": 13,
+    "views": 17,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -4663,7 +4663,7 @@
     "ig_reels_avg_watch_time": 607
    },
    "yt": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -5313,7 +5313,7 @@
     "ig_reels_avg_watch_time": 1111
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -5859,7 +5859,7 @@
    ],
    "style": "reveal",
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -12871,7 +12871,7 @@
     "ig_reels_avg_watch_time": 656
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -14009,42 +14009,6 @@
    "yt": {
     "views": 10,
     "likes": 0,
-    "comments": 0,
-    "privacy": "public"
-   }
-  },
-  {
-   "key": "38679689b8e5",
-   "day": "2026-12-09",
-   "headline": "U.S. passes 300 GW of solar capacity after 10.4 GW in Q3",
-   "kind": "fact",
-   "opening": "sentence",
-   "hook": "The U.S. just hit a solar milestone. Big one.",
-   "lines": [
-    "One quarter.",
-    "10.4 GW added.",
-    "Past 300 GW."
-   ],
-   "fb": {
-    "post_video_avg_time_watched": 26590,
-    "post_video_view_time": 26590,
-    "blue_reels_play_count": 1,
-    "fb_reels_total_plays": 3,
-    "fb_reels_replay_count": 2,
-    "post_video_followers": 0
-   },
-   "ig": {
-    "views": 0,
-    "reach": 0,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0,
-    "saved": 0,
-    "ig_reels_avg_watch_time": 0
-   },
-   "yt": {
-    "views": 3,
-    "likes": 1,
     "comments": 0,
     "privacy": "public"
    }
