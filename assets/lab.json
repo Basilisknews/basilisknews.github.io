@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-30T22:02:33.614Z",
+ "updated": "2026-12-31T00:15:00.540Z",
  "platforms": {
   "bluesky": {
    "posts": 223,
-   "scored": 187,
+   "scored": 193,
    "avg": 3,
    "dims": {
     "hook": [
@@ -14,8 +14,8 @@
      },
      {
       "arm": "curiosity",
-      "n": 13,
-      "avg": 2
+      "n": 14,
+      "avg": 1.9
      },
      {
       "arm": "number",
@@ -29,8 +29,8 @@
      },
      {
       "arm": "headline",
-      "n": 135,
-      "avg": 3.5
+      "n": 140,
+      "avg": 3.4
      },
      {
       "arm": "question",
@@ -41,27 +41,27 @@
     "tags": [
      {
       "arm": "max",
-      "n": 169,
+      "n": 175,
       "avg": 3.3
      }
     ],
     "cta": [
      {
       "arm": "none",
-      "n": 28,
-      "avg": 2.5
+      "n": 30,
+      "avg": 2.4
      },
      {
       "arm": "arrow",
-      "n": 159,
+      "n": 163,
       "avg": 3.1
      }
     ],
     "look": [
      {
       "arm": "dark",
-      "n": 96,
-      "avg": 3.4
+      "n": 102,
+      "avg": 3.3
      },
      {
       "arm": "bright",
@@ -72,8 +72,8 @@
     "format": [
      {
       "arm": "link",
-      "n": 108,
-      "avg": 3
+      "n": 114,
+      "avg": 2.9
      }
     ],
     "slot": [
@@ -84,8 +84,8 @@
      },
      {
       "arm": "noon",
-      "n": 26,
-      "avg": 2.8
+      "n": 32,
+      "avg": 2.6
      },
      {
       "arm": "evening",
@@ -112,6 +112,18 @@
      }
     },
     {
+     "headline": "Utah geothermal developers use fracking to tap underground heat",
+     "score": 12,
+     "arms": {
+      "hook": "headline",
+      "tags": "max",
+      "cta": "arrow",
+      "look": "dark",
+      "format": "link",
+      "slot": "noon"
+     }
+    },
+    {
      "headline": "U.S. passes 300 GW of solar capacity after 10.4 GW in Q3",
      "score": 11,
      "arms": {
@@ -121,30 +133,19 @@
       "look": "dark",
       "slot": "evening"
      }
-    },
-    {
-     "headline": "Arevon raises $566 million for 1 GWh California battery storage",
-     "score": 11,
-     "arms": {
-      "hook": "headline",
-      "tags": "max",
-      "cta": "arrow",
-      "look": "bright",
-      "slot": "noon"
-     }
     }
    ]
   },
   "mastodon": {
-   "posts": 203,
-   "scored": 155,
+   "posts": 209,
+   "scored": 161,
    "avg": 2.3,
    "dims": {
     "lead": [
      {
       "arm": "headline",
-      "n": 32,
-      "avg": 2.2
+      "n": 38,
+      "avg": 1.9
      },
      {
       "arm": "hook",
@@ -165,20 +166,20 @@
     "body": [
      {
       "arm": "short",
-      "n": 124,
-      "avg": 2.7
+      "n": 129,
+      "avg": 2.6
      },
      {
       "arm": "full",
-      "n": 31,
+      "n": 32,
       "avg": 1
      }
     ],
     "tags": [
      {
       "arm": "max",
-      "n": 137,
-      "avg": 2.5
+      "n": 143,
+      "avg": 2.4
      }
     ],
     "slot": [
@@ -189,8 +190,8 @@
      },
      {
       "arm": "noon",
-      "n": 32,
-      "avg": 1.2
+      "n": 38,
+      "avg": 1.1
      },
      {
       "arm": "evening",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:30:49.150Z",
+ "updated": "2026-12-30T22:46:31.943Z",
  "reels": [
   {
    "key": "9ef7a5e29102-q",
@@ -72,13 +72,13 @@
    },
    "topic": "money",
    "ig": {
-    "views": 4,
-    "reach": 4,
+    "views": 5,
+    "reach": 5,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2123
+    "ig_reels_avg_watch_time": 3724
    },
    "yt": {
     "views": 54,
@@ -234,13 +234,13 @@
    },
    "topic": "car",
    "ig": {
-    "views": 5,
-    "reach": 5,
+    "views": 7,
+    "reach": 7,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 1207
+    "ig_reels_avg_watch_time": 1112
    },
    "yt": {
     "views": 127,
@@ -264,6 +264,79 @@
    "bsky": true,
    "igTags": 5,
    "tracker": true
+  },
+  {
+   "key": "23a00438f8e9-q",
+   "day": "2026-12-30",
+   "headline": "Dutch greenhouse gets its heat from 2.3 km underground",
+   "kind": "question",
+   "opening": "sentence",
+   "hook": "Would you heat your home from underground? A greenhouse does.",
+   "lines": [
+    "Not from gas.",
+    "Not from the sun.",
+    "Straight down."
+   ],
+   "ask": "Would you want this at home?",
+   "bsky": true,
+   "igTags": 3
+  },
+  {
+   "key": "9ef7a5e29102-f",
+   "day": "2026-12-30",
+   "headline": "Over 300 driverless electric haul trucks work at China's Yimin mine",
+   "kind": "film",
+   "opening": "sentence",
+   "hook": "Hundreds of giant mine trucks now drive themselves, on batteries.",
+   "lines": [
+    "Giant mining trucks are losing their drivers.",
+    "At one mine in China, more than 300 now drive themselves.",
+    "They run on batteries, swapped in under six minutes.",
+    "And they're built to keep going at 40 below zero."
+   ],
+   "ask": "Cool or creepy?",
+   "bsky": true,
+   "igTags": 5,
+   "arms": {
+    "open": "question",
+    "voice": "af_bella",
+    "pace": "1.25",
+    "ending": "loop",
+    "tags": "popular",
+    "ytTags": "30"
+   },
+   "topic": "giant",
+   "ig": {
+    "views": 0,
+    "reach": 0,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0,
+    "saved": 0,
+    "ig_reels_avg_watch_time": 0
+   },
+   "yt": {
+    "views": 6,
+    "likes": 0,
+    "comments": 0,
+    "privacy": "public"
+   }
+  },
+  {
+   "key": "d5a28e9ee368",
+   "day": "2026-12-30",
+   "headline": "Solar on 1% of farmland could be 10 times today's global solar",
+   "kind": "fact",
+   "opening": "sentence",
+   "hook": "Farms could grow food and power at once. How much power?",
+   "lines": [
+    "Keep the crops.",
+    "Add panels.",
+    "Use 1% of farmland."
+   ],
+   "style": "reveal",
+   "bsky": true,
+   "igTags": 3
   },
   {
    "key": "aa81b7d7d9bc-q",
@@ -345,7 +418,7 @@
     "ig_reels_avg_watch_time": 3808
    },
    "yt": {
-    "views": 55,
+    "views": 57,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -447,7 +520,7 @@
     "ig_reels_avg_watch_time": 2920
    },
    "yt": {
-    "views": 64,
+    "views": 67,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -600,13 +673,13 @@
    },
    "topic": "giant",
    "ig": {
-    "views": 11,
-    "reach": 10,
+    "views": 13,
+    "reach": 11,
     "likes": 0,
     "comments": 0,
     "shares": 0,
     "saved": 0,
-    "ig_reels_avg_watch_time": 2209
+    "ig_reels_avg_watch_time": 2910
    },
    "yt": {
     "views": 37,
@@ -868,7 +941,7 @@
    "style": "question",
    "igTags": 5,
    "yt": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1325,7 +1398,7 @@
     "ig_reels_avg_watch_time": 1391
    },
    "yt": {
-    "views": 35,
+    "views": 38,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1724,7 +1797,7 @@
     "ig_reels_avg_watch_time": 666
    },
    "yt": {
-    "views": 1,
+    "views": 0,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -1879,7 +1952,7 @@
     "ig_reels_avg_watch_time": 2134
    },
    "yt": {
-    "views": 5,
+    "views": 9,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3183,7 +3256,7 @@
    "bsky": true,
    "ytDay": "2026-12-26",
    "yt": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -3980,7 +4053,7 @@
    ],
    "style": "record",
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -6914,7 +6987,7 @@
     "ig_reels_avg_watch_time": 1404
    },
    "yt": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -7945,7 +8018,7 @@
     "ig_reels_avg_watch_time": 3135
    },
    "yt": {
-    "views": 10,
+    "views": 12,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
@@ -7975,7 +8048,7 @@
     "ig_reels_avg_watch_time": 2827
    },
    "yt": {
-    "views": 6,
+    "views": 7,
     "likes": 0,
     "comments": 0,
     "privacy": "public"
